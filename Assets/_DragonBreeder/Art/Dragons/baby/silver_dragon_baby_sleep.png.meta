@@ -1,0 +1,582 @@
+fileFormatVersion: 2
+guid: 70f47c0303b119840a13a80bd469d219
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -154351653366002003
+    second: silver_dragon_baby_sleep_0
+  - first:
+      213: -7295301651473965092
+    second: silver_dragon_baby_sleep_1
+  - first:
+      213: 4571475483165262231
+    second: silver_dragon_baby_sleep_2
+  - first:
+      213: 4837768914108252839
+    second: silver_dragon_baby_sleep_3
+  - first:
+      213: 3040365892180884179
+    second: silver_dragon_baby_sleep_4
+  - first:
+      213: -8077051874495950902
+    second: silver_dragon_baby_sleep_5
+  - first:
+      213: 5953132944905853107
+    second: silver_dragon_baby_sleep_6
+  - first:
+      213: 6864102752635974720
+    second: silver_dragon_baby_sleep_7
+  - first:
+      213: -8340876459635964163
+    second: silver_dragon_baby_sleep_8
+  - first:
+      213: 7310115335903119524
+    second: silver_dragon_baby_sleep_9
+  - first:
+      213: -3152022608522664140
+    second: silver_dragon_baby_sleep_10
+  - first:
+      213: 5121772825350164068
+    second: silver_dragon_baby_sleep_11
+  - first:
+      213: -2573382742863738424
+    second: silver_dragon_baby_sleep_12
+  - first:
+      213: 5024686521986261126
+    second: silver_dragon_baby_sleep_13
+  - first:
+      213: -263404148170652946
+    second: silver_dragon_baby_sleep_14
+  - first:
+      213: -8265081393745653811
+    second: silver_dragon_baby_sleep_15
+  - first:
+      213: 935799533955519695
+    second: silver_dragon_baby_sleep_16
+  - first:
+      213: -7559503598322561276
+    second: silver_dragon_baby_sleep_17
+  - first:
+      213: 860055431814284038
+    second: silver_dragon_baby_sleep_18
+  - first:
+      213: 1342794538192072712
+    second: silver_dragon_baby_sleep_19
+  - first:
+      213: 7530895597625935915
+    second: silver_dragon_baby_sleep_20
+  - first:
+      213: -3317086582166817125
+    second: silver_dragon_baby_sleep_21
+  - first:
+      213: -6896208428737328757
+    second: silver_dragon_baby_sleep_22
+  - first:
+      213: 5620061155247022917
+    second: silver_dragon_baby_sleep_23
+  - first:
+      213: 6664949170939270398
+    second: silver_dragon_baby_sleep_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae00a23df1abddf0800000000000000
+      internalID: -154351653366002003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfd296dcc1e1ca90800000000000000
+      internalID: -7295301651473965092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79109713bb4217f30800000000000000
+      internalID: 4571475483165262231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a289de1235332340800000000000000
+      internalID: 4837768914108252839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dab7ae9bac813a20800000000000000
+      internalID: 3040365892180884179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf044c3d1c88ef80800000000000000
+      internalID: -8077051874495950902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8d9c15fd6cd9250800000000000000
+      internalID: 5953132944905853107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044f5a00611324f50800000000000000
+      internalID: 6864102752635974720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df60bf34d014f3c80800000000000000
+      internalID: -8340876459635964163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a804a7da2fb27560800000000000000
+      internalID: 7310115335903119524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437a10f3324c144d0800000000000000
+      internalID: -3152022608522664140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ece339f31341740800000000000000
+      internalID: 5121772825350164068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c98c7c9702894cd0800000000000000
+      internalID: -2573382742863738424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_13
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6802fa215c54bb540800000000000000
+      internalID: 5024686521986261126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee28ce3a253385cf0800000000000000
+      internalID: -263404148170652946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_baby_sleep_15
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf891e33488c4d80800000000000000
+      internalID: -8265081393745653811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      silver_dragon_baby_sleep_0: -154351653366002003
+      silver_dragon_baby_sleep_1: -7295301651473965092
+      silver_dragon_baby_sleep_10: -3152022608522664140
+      silver_dragon_baby_sleep_11: 5121772825350164068
+      silver_dragon_baby_sleep_12: -2573382742863738424
+      silver_dragon_baby_sleep_13: 5024686521986261126
+      silver_dragon_baby_sleep_14: -263404148170652946
+      silver_dragon_baby_sleep_15: -8265081393745653811
+      silver_dragon_baby_sleep_16: 935799533955519695
+      silver_dragon_baby_sleep_17: -7559503598322561276
+      silver_dragon_baby_sleep_18: 860055431814284038
+      silver_dragon_baby_sleep_19: 1342794538192072712
+      silver_dragon_baby_sleep_2: 4571475483165262231
+      silver_dragon_baby_sleep_20: 7530895597625935915
+      silver_dragon_baby_sleep_21: -3317086582166817125
+      silver_dragon_baby_sleep_22: -6896208428737328757
+      silver_dragon_baby_sleep_23: 5620061155247022917
+      silver_dragon_baby_sleep_24: 6664949170939270398
+      silver_dragon_baby_sleep_3: 4837768914108252839
+      silver_dragon_baby_sleep_4: 3040365892180884179
+      silver_dragon_baby_sleep_5: -8077051874495950902
+      silver_dragon_baby_sleep_6: 5953132944905853107
+      silver_dragon_baby_sleep_7: 6864102752635974720
+      silver_dragon_baby_sleep_8: -8340876459635964163
+      silver_dragon_baby_sleep_9: 7310115335903119524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

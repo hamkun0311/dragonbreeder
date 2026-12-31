@@ -1,0 +1,982 @@
+fileFormatVersion: 2
+guid: b65e0b4237fbe7e42a71437e55f8c36a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1589689480787027076
+    second: gold_dragon_baby_happy_0
+  - first:
+      213: 8830014038511687100
+    second: gold_dragon_baby_happy_1
+  - first:
+      213: 3357479551923871014
+    second: gold_dragon_baby_happy_2
+  - first:
+      213: 7808457161866652183
+    second: gold_dragon_baby_happy_3
+  - first:
+      213: 5363083907861986837
+    second: gold_dragon_baby_happy_4
+  - first:
+      213: -5140905565492136000
+    second: gold_dragon_baby_happy_5
+  - first:
+      213: -6298866697012205714
+    second: gold_dragon_baby_happy_6
+  - first:
+      213: 2618680971745631937
+    second: gold_dragon_baby_happy_7
+  - first:
+      213: 3138090345633999479
+    second: gold_dragon_baby_happy_8
+  - first:
+      213: 6813778964268107896
+    second: gold_dragon_baby_happy_9
+  - first:
+      213: 5528191429410274510
+    second: gold_dragon_baby_happy_10
+  - first:
+      213: -4488319319812293699
+    second: gold_dragon_baby_happy_11
+  - first:
+      213: -7691367256210488896
+    second: gold_dragon_baby_happy_12
+  - first:
+      213: 8734941113094468327
+    second: gold_dragon_baby_happy_13
+  - first:
+      213: 1979405728755749163
+    second: gold_dragon_baby_happy_14
+  - first:
+      213: 7580737223710562334
+    second: gold_dragon_baby_happy_15
+  - first:
+      213: 7722792708643172027
+    second: gold_dragon_baby_happy_16
+  - first:
+      213: -6264064438804975245
+    second: gold_dragon_baby_happy_17
+  - first:
+      213: 3381177289979994838
+    second: gold_dragon_baby_happy_18
+  - first:
+      213: -7555688051822643108
+    second: gold_dragon_baby_happy_19
+  - first:
+      213: -2806454850163474711
+    second: gold_dragon_baby_happy_20
+  - first:
+      213: -2754315631442524611
+    second: gold_dragon_baby_happy_21
+  - first:
+      213: -756475900588773360
+    second: gold_dragon_baby_happy_22
+  - first:
+      213: 7831939743403612380
+    second: gold_dragon_baby_happy_23
+  - first:
+      213: -8479613469518708222
+    second: gold_dragon_baby_happy_24
+  - first:
+      213: 7391314456122773830
+    second: gold_dragon_baby_happy_25
+  - first:
+      213: 7210753035656241507
+    second: gold_dragon_baby_happy_26
+  - first:
+      213: -4771032256659304195
+    second: gold_dragon_baby_happy_27
+  - first:
+      213: 6737627560207063919
+    second: gold_dragon_baby_happy_28
+  - first:
+      213: 6544860272786671410
+    second: gold_dragon_baby_happy_29
+  - first:
+      213: 490445851147004440
+    second: gold_dragon_baby_happy_30
+  - first:
+      213: -609431497396232711
+    second: gold_dragon_baby_happy_31
+  - first:
+      213: 8541472583928864350
+    second: gold_dragon_baby_happy_32
+  - first:
+      213: 5052425367005347690
+    second: gold_dragon_baby_happy_33
+  - first:
+      213: -8332844096514473249
+    second: gold_dragon_baby_happy_34
+  - first:
+      213: -6509699546208861667
+    second: gold_dragon_baby_happy_35
+  - first:
+      213: -8377896561183381534
+    second: gold_dragon_baby_happy_36
+  - first:
+      213: 3447817052383326384
+    second: gold_dragon_baby_happy_37
+  - first:
+      213: 4022259316293451406
+    second: gold_dragon_baby_happy_38
+  - first:
+      213: 3388371708348792932
+    second: gold_dragon_baby_happy_39
+  - first:
+      213: -8197011260612594458
+    second: gold_dragon_baby_happy_40
+  - first:
+      213: -8723258244016175436
+    second: gold_dragon_baby_happy_41
+  - first:
+      213: 5571603940791414190
+    second: gold_dragon_baby_happy_42
+  - first:
+      213: 2363793702308603214
+    second: gold_dragon_baby_happy_43
+  - first:
+      213: -7101612861506680062
+    second: gold_dragon_baby_happy_44
+  - first:
+      213: -6069917480004568385
+    second: gold_dragon_baby_happy_45
+  - first:
+      213: 3218431063582184656
+    second: gold_dragon_baby_happy_46
+  - first:
+      213: -5524170326600080519
+    second: gold_dragon_baby_happy_47
+  - first:
+      213: -5701534357521732035
+    second: gold_dragon_baby_happy_48
+  - first:
+      213: -1066353376666013296
+    second: gold_dragon_baby_happy_49
+  - first:
+      213: 5094019017040485287
+    second: gold_dragon_baby_happy_50
+  - first:
+      213: -9050812817420774398
+    second: gold_dragon_baby_happy_51
+  - first:
+      213: 5889662640104212386
+    second: gold_dragon_baby_happy_52
+  - first:
+      213: 9084669430929119187
+    second: gold_dragon_baby_happy_53
+  - first:
+      213: -2813635033249161519
+    second: gold_dragon_baby_happy_54
+  - first:
+      213: 3721198128679353331
+    second: gold_dragon_baby_happy_55
+  - first:
+      213: -3394629483497638566
+    second: gold_dragon_baby_happy_56
+  - first:
+      213: 725472236812214466
+    second: gold_dragon_baby_happy_57
+  - first:
+      213: -5154789028616273494
+    second: gold_dragon_baby_happy_58
+  - first:
+      213: -7965678078249915143
+    second: gold_dragon_baby_happy_59
+  - first:
+      213: 3342256153807658585
+    second: gold_dragon_baby_happy_60
+  - first:
+      213: -6438973813443926670
+    second: gold_dragon_baby_happy_61
+  - first:
+      213: 6848559093461260330
+    second: gold_dragon_baby_happy_62
+  - first:
+      213: -5369312627018250257
+    second: gold_dragon_baby_happy_63
+  - first:
+      213: 4683588661647344229
+    second: gold_dragon_baby_happy_64
+  - first:
+      213: -4913122080394161316
+    second: gold_dragon_baby_happy_65
+  - first:
+      213: 4106571643722228286
+    second: gold_dragon_baby_happy_66
+  - first:
+      213: 8311796583488323752
+    second: gold_dragon_baby_happy_67
+  - first:
+      213: 4316515957054055577
+    second: gold_dragon_baby_happy_68
+  - first:
+      213: 3810544856456916092
+    second: gold_dragon_baby_happy_69
+  - first:
+      213: 3524993384637706358
+    second: gold_dragon_baby_happy_70
+  - first:
+      213: 4379799492580204830
+    second: gold_dragon_baby_happy_71
+  - first:
+      213: 1769359781036397598
+    second: gold_dragon_baby_happy_72
+  - first:
+      213: 1599305695639782927
+    second: gold_dragon_baby_happy_73
+  - first:
+      213: 6392745649058372715
+    second: gold_dragon_baby_happy_74
+  - first:
+      213: -3664661883847077959
+    second: gold_dragon_baby_happy_75
+  - first:
+      213: 3987018344418876426
+    second: gold_dragon_baby_happy_76
+  - first:
+      213: 6453220434556065803
+    second: gold_dragon_baby_happy_77
+  - first:
+      213: -2072900469870366379
+    second: gold_dragon_baby_happy_78
+  - first:
+      213: 4053843588489793707
+    second: gold_dragon_baby_happy_79
+  - first:
+      213: -3970603424994591205
+    second: gold_dragon_baby_happy_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4846c750926bf0610800000000000000
+      internalID: 1589689480787027076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5933f0cf28a8a70800000000000000
+      internalID: 8830014038511687100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d5f012dd9289e20800000000000000
+      internalID: 3357479551923871014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71aaae0fa663d5c60800000000000000
+      internalID: 7808457161866652183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e3abc36608d6a40800000000000000
+      internalID: 5363083907861986837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7330930a5d7a8b0800000000000000
+      internalID: -5140905565492136000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67ac05ac1ee598a0800000000000000
+      internalID: -6298866697012205714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce19fc287c675420800000000000000
+      internalID: 2618680971745631937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ae8940b8cbc8b20800000000000000
+      internalID: 3138090345633999479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878ca37fdd76f8e50800000000000000
+      internalID: 6813778964268107896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccbb50c0d418bc40800000000000000
+      internalID: 5528191429410274510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbb018db5946b1c0800000000000000
+      internalID: -4488319319812293699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1c0882b36c24590800000000000000
+      internalID: -7691367256210488896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e273f3a9aeb83970800000000000000
+      internalID: 8734941113094468327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b211cd0e503487b10800000000000000
+      internalID: 1979405728755749163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1859da2750343960800000000000000
+      internalID: 7580737223710562334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe27a82d0fdc2b60800000000000000
+      internalID: 7722792708643172027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3717fd2d4929119a0800000000000000
+      internalID: -6264064438804975245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d220ebb4da5cee20800000000000000
+      internalID: 3381177289979994838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58b275afbdc42790800000000000000
+      internalID: -7555688051822643108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee75d9de287d09d0800000000000000
+      internalID: -2806454850163474711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d360094b684b6c9d0800000000000000
+      internalID: -2754315631442524611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01033482d257085f0800000000000000
+      internalID: -756475900588773360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gold_dragon_baby_happy_23
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd816d383b3a0bc60800000000000000
+      internalID: 7831939743403612380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gold_dragon_baby_happy_0: 1589689480787027076
+      gold_dragon_baby_happy_1: 8830014038511687100
+      gold_dragon_baby_happy_10: 5528191429410274510
+      gold_dragon_baby_happy_11: -4488319319812293699
+      gold_dragon_baby_happy_12: -7691367256210488896
+      gold_dragon_baby_happy_13: 8734941113094468327
+      gold_dragon_baby_happy_14: 1979405728755749163
+      gold_dragon_baby_happy_15: 7580737223710562334
+      gold_dragon_baby_happy_16: 7722792708643172027
+      gold_dragon_baby_happy_17: -6264064438804975245
+      gold_dragon_baby_happy_18: 3381177289979994838
+      gold_dragon_baby_happy_19: -7555688051822643108
+      gold_dragon_baby_happy_2: 3357479551923871014
+      gold_dragon_baby_happy_20: -2806454850163474711
+      gold_dragon_baby_happy_21: -2754315631442524611
+      gold_dragon_baby_happy_22: -756475900588773360
+      gold_dragon_baby_happy_23: 7831939743403612380
+      gold_dragon_baby_happy_24: -8479613469518708222
+      gold_dragon_baby_happy_25: 7391314456122773830
+      gold_dragon_baby_happy_26: 7210753035656241507
+      gold_dragon_baby_happy_27: -4771032256659304195
+      gold_dragon_baby_happy_28: 6737627560207063919
+      gold_dragon_baby_happy_29: 6544860272786671410
+      gold_dragon_baby_happy_3: 7808457161866652183
+      gold_dragon_baby_happy_30: 490445851147004440
+      gold_dragon_baby_happy_31: -609431497396232711
+      gold_dragon_baby_happy_32: 8541472583928864350
+      gold_dragon_baby_happy_33: 5052425367005347690
+      gold_dragon_baby_happy_34: -8332844096514473249
+      gold_dragon_baby_happy_35: -6509699546208861667
+      gold_dragon_baby_happy_36: -8377896561183381534
+      gold_dragon_baby_happy_37: 3447817052383326384
+      gold_dragon_baby_happy_38: 4022259316293451406
+      gold_dragon_baby_happy_39: 3388371708348792932
+      gold_dragon_baby_happy_4: 5363083907861986837
+      gold_dragon_baby_happy_40: -8197011260612594458
+      gold_dragon_baby_happy_41: -8723258244016175436
+      gold_dragon_baby_happy_42: 5571603940791414190
+      gold_dragon_baby_happy_43: 2363793702308603214
+      gold_dragon_baby_happy_44: -7101612861506680062
+      gold_dragon_baby_happy_45: -6069917480004568385
+      gold_dragon_baby_happy_46: 3218431063582184656
+      gold_dragon_baby_happy_47: -5524170326600080519
+      gold_dragon_baby_happy_48: -5701534357521732035
+      gold_dragon_baby_happy_49: -1066353376666013296
+      gold_dragon_baby_happy_5: -5140905565492136000
+      gold_dragon_baby_happy_50: 5094019017040485287
+      gold_dragon_baby_happy_51: -9050812817420774398
+      gold_dragon_baby_happy_52: 5889662640104212386
+      gold_dragon_baby_happy_53: 9084669430929119187
+      gold_dragon_baby_happy_54: -2813635033249161519
+      gold_dragon_baby_happy_55: 3721198128679353331
+      gold_dragon_baby_happy_56: -3394629483497638566
+      gold_dragon_baby_happy_57: 725472236812214466
+      gold_dragon_baby_happy_58: -5154789028616273494
+      gold_dragon_baby_happy_59: -7965678078249915143
+      gold_dragon_baby_happy_6: -6298866697012205714
+      gold_dragon_baby_happy_60: 3342256153807658585
+      gold_dragon_baby_happy_61: -6438973813443926670
+      gold_dragon_baby_happy_62: 6848559093461260330
+      gold_dragon_baby_happy_63: -5369312627018250257
+      gold_dragon_baby_happy_64: 4683588661647344229
+      gold_dragon_baby_happy_65: -4913122080394161316
+      gold_dragon_baby_happy_66: 4106571643722228286
+      gold_dragon_baby_happy_67: 8311796583488323752
+      gold_dragon_baby_happy_68: 4316515957054055577
+      gold_dragon_baby_happy_69: 3810544856456916092
+      gold_dragon_baby_happy_7: 2618680971745631937
+      gold_dragon_baby_happy_70: 3524993384637706358
+      gold_dragon_baby_happy_71: 4379799492580204830
+      gold_dragon_baby_happy_72: 1769359781036397598
+      gold_dragon_baby_happy_73: 1599305695639782927
+      gold_dragon_baby_happy_74: 6392745649058372715
+      gold_dragon_baby_happy_75: -3664661883847077959
+      gold_dragon_baby_happy_76: 3987018344418876426
+      gold_dragon_baby_happy_77: 6453220434556065803
+      gold_dragon_baby_happy_78: -2072900469870366379
+      gold_dragon_baby_happy_79: 4053843588489793707
+      gold_dragon_baby_happy_8: 3138090345633999479
+      gold_dragon_baby_happy_80: -3970603424994591205
+      gold_dragon_baby_happy_9: 6813778964268107896
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

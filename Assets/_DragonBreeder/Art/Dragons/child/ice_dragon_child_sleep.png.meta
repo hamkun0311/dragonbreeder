@@ -1,0 +1,726 @@
+fileFormatVersion: 2
+guid: 521ac142f07e0cc4ba8eaf08ff557930
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 908203629379452730
+    second: ice_dragon_child_sleep_0
+  - first:
+      213: -6265420401496035871
+    second: ice_dragon_child_sleep_1
+  - first:
+      213: -5604796006667000197
+    second: ice_dragon_child_sleep_2
+  - first:
+      213: 7224843260612538998
+    second: ice_dragon_child_sleep_3
+  - first:
+      213: -4606796231176285858
+    second: ice_dragon_child_sleep_4
+  - first:
+      213: 7792803973074921234
+    second: ice_dragon_child_sleep_5
+  - first:
+      213: -2999210348716059069
+    second: ice_dragon_child_sleep_6
+  - first:
+      213: 2920803007121505637
+    second: ice_dragon_child_sleep_7
+  - first:
+      213: -2505298653065876988
+    second: ice_dragon_child_sleep_8
+  - first:
+      213: -3306166377910624138
+    second: ice_dragon_child_sleep_9
+  - first:
+      213: 2788381923722425337
+    second: ice_dragon_child_sleep_10
+  - first:
+      213: 3056853041641752959
+    second: ice_dragon_child_sleep_11
+  - first:
+      213: -7986910746822902411
+    second: ice_dragon_child_sleep_12
+  - first:
+      213: 4548135799179733057
+    second: ice_dragon_child_sleep_13
+  - first:
+      213: 7950229969516133222
+    second: ice_dragon_child_sleep_14
+  - first:
+      213: 7015376376721772108
+    second: ice_dragon_child_sleep_15
+  - first:
+      213: -6316271749854003348
+    second: ice_dragon_child_sleep_16
+  - first:
+      213: 1721302869381160602
+    second: ice_dragon_child_sleep_17
+  - first:
+      213: 6751474410897735733
+    second: ice_dragon_child_sleep_18
+  - first:
+      213: -2669022084205223310
+    second: ice_dragon_child_sleep_19
+  - first:
+      213: 8878662501704265532
+    second: ice_dragon_child_sleep_20
+  - first:
+      213: 4215313174706898257
+    second: ice_dragon_child_sleep_21
+  - first:
+      213: 8733353124929959009
+    second: ice_dragon_child_sleep_22
+  - first:
+      213: 6193286829078058249
+    second: ice_dragon_child_sleep_23
+  - first:
+      213: 5575304414527160394
+    second: ice_dragon_child_sleep_24
+  - first:
+      213: 9145401332570931424
+    second: ice_dragon_child_sleep_25
+  - first:
+      213: 2994156871689842469
+    second: ice_dragon_child_sleep_26
+  - first:
+      213: -6923970441167717249
+    second: ice_dragon_child_sleep_27
+  - first:
+      213: 2348902763694786186
+    second: ice_dragon_child_sleep_28
+  - first:
+      213: 4778431280380684938
+    second: ice_dragon_child_sleep_29
+  - first:
+      213: 3641979352377583695
+    second: ice_dragon_child_sleep_30
+  - first:
+      213: -2176004288058510755
+    second: ice_dragon_child_sleep_31
+  - first:
+      213: -1507036109725997566
+    second: ice_dragon_child_sleep_32
+  - first:
+      213: -1594127552946640653
+    second: ice_dragon_child_sleep_33
+  - first:
+      213: -5592580022399229104
+    second: ice_dragon_child_sleep_34
+  - first:
+      213: 3419110179777712969
+    second: ice_dragon_child_sleep_35
+  - first:
+      213: -6289597020619131734
+    second: ice_dragon_child_sleep_36
+  - first:
+      213: -7696072522697165350
+    second: ice_dragon_child_sleep_37
+  - first:
+      213: 7327554579714483872
+    second: ice_dragon_child_sleep_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ff1e893669a9c00800000000000000
+      internalID: 908203629379452730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ede7582751cc09a0800000000000000
+      internalID: -6265420401496035871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76e5183ab3c732b0800000000000000
+      internalID: -5604796006667000197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6727faaaaacc34460800000000000000
+      internalID: 7224843260612538998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5111205c3f5110c0800000000000000
+      internalID: -4606796231176285858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217226bece9952c60800000000000000
+      internalID: 7792803973074921234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3469a1e041aa066d0800000000000000
+      internalID: -2999210348716059069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dbe522cd6c88820800000000000000
+      internalID: 2920803007121505637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a6ebf06246b3dd0800000000000000
+      internalID: -2505298653065876988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6702c4432332e12d0800000000000000
+      internalID: -3306166377910624138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3789d069252b620800000000000000
+      internalID: 2788381923722425337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7901ad35af1c6a20800000000000000
+      internalID: 3056853041641752959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dfed20efac82190800000000000000
+      internalID: -7986910746822902411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148685c89693e1f30800000000000000
+      internalID: 4548135799179733057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b7caff804e45e60800000000000000
+      internalID: 7950229969516133222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_15
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e0b2445af9b5160800000000000000
+      internalID: 7015376376721772108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ffd1dfe481858a0800000000000000
+      internalID: -6316271749854003348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_17
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e135007db43e710800000000000000
+      internalID: 1721302869381160602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53003b3b43e02bd50800000000000000
+      internalID: 6751474410897735733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_child_sleep_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27266453e8ab5fad0800000000000000
+      internalID: -2669022084205223310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ice_dragon_child_sleep_0: 908203629379452730
+      ice_dragon_child_sleep_1: -6265420401496035871
+      ice_dragon_child_sleep_10: 2788381923722425337
+      ice_dragon_child_sleep_11: 3056853041641752959
+      ice_dragon_child_sleep_12: -7986910746822902411
+      ice_dragon_child_sleep_13: 4548135799179733057
+      ice_dragon_child_sleep_14: 7950229969516133222
+      ice_dragon_child_sleep_15: 7015376376721772108
+      ice_dragon_child_sleep_16: -6316271749854003348
+      ice_dragon_child_sleep_17: 1721302869381160602
+      ice_dragon_child_sleep_18: 6751474410897735733
+      ice_dragon_child_sleep_19: -2669022084205223310
+      ice_dragon_child_sleep_2: -5604796006667000197
+      ice_dragon_child_sleep_20: 8878662501704265532
+      ice_dragon_child_sleep_21: 4215313174706898257
+      ice_dragon_child_sleep_22: 8733353124929959009
+      ice_dragon_child_sleep_23: 6193286829078058249
+      ice_dragon_child_sleep_24: 5575304414527160394
+      ice_dragon_child_sleep_25: 9145401332570931424
+      ice_dragon_child_sleep_26: 2994156871689842469
+      ice_dragon_child_sleep_27: -6923970441167717249
+      ice_dragon_child_sleep_28: 2348902763694786186
+      ice_dragon_child_sleep_29: 4778431280380684938
+      ice_dragon_child_sleep_3: 7224843260612538998
+      ice_dragon_child_sleep_30: 3641979352377583695
+      ice_dragon_child_sleep_31: -2176004288058510755
+      ice_dragon_child_sleep_32: -1507036109725997566
+      ice_dragon_child_sleep_33: -1594127552946640653
+      ice_dragon_child_sleep_34: -5592580022399229104
+      ice_dragon_child_sleep_35: 3419110179777712969
+      ice_dragon_child_sleep_36: -6289597020619131734
+      ice_dragon_child_sleep_37: -7696072522697165350
+      ice_dragon_child_sleep_38: 7327554579714483872
+      ice_dragon_child_sleep_4: -4606796231176285858
+      ice_dragon_child_sleep_5: 7792803973074921234
+      ice_dragon_child_sleep_6: -2999210348716059069
+      ice_dragon_child_sleep_7: 2920803007121505637
+      ice_dragon_child_sleep_8: -2505298653065876988
+      ice_dragon_child_sleep_9: -3306166377910624138
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

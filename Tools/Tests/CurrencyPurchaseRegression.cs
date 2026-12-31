@@ -1,0 +1,94 @@
+if (UnityEngine.Application.isPlaying) throw new System.Exception("Edit Mode only");
+int checks = 0;
+void Check(bool ok, string message) { checks++; if (!ok) throw new System.Exception(message); }
+var flags = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic;
+foreach (var code in new[] { "SHOP_UNAVAILABLE", "SHOP_QUOTE_EXPIRED", "INSUFFICIENT_CURRENCY", "SHOP_NOT_READY", "LOCAL_SAVE_REJECTED", "INVALID_SHOP_COMMAND" })
+    Check(DragonBreeder.Backend.DragonBreederPlayerDataService.IsDefinitiveShopRejection(code), "Definite rejection: " + code);
+foreach (var code in new[] { null, "SERVER_ERROR", "NETWORK_ERROR", "TRANSACTION_PENDING", "ACCOUNT_CHANGED", "RATE_LIMITED" })
+    Check(!DragonBreeder.Backend.DragonBreederPlayerDataService.IsDefinitiveShopRejection(code), "Uncertain response: " + code);
+int completed = 0, recovered = 0;
+DragonBreeder.Lobby.ShopPurchaseResult final = null;
+var rejected = new DragonBreeder.Lobby.CurrencyPurchaseFlow("original", 0, (id, done) => recovered++, r => { completed++; final = r; });
+rejected.Receive(new DragonBreeder.Lobby.ShopPurchaseResult { message = "insufficient" });
+rejected.Tick(30, true);
+Check(completed == 1 && recovered == 0 && !final.needsRecovery && !final.success, "Definite failure ends once without recovery");
+completed = 0; final = null;
+System.Action<DragonBreeder.Lobby.ShopRecoveryResult> recoveryResponse = null;
+var receipt = new DragonBreeder.Lobby.ShopPurchaseResult { success = true, productId = "gold", transactionId = "original", rewards = new[] { new DragonBreeder.Lobby.ShopReward { name = "Gold", quantity = 100 } } };
+var uncertain = new DragonBreeder.Lobby.CurrencyPurchaseFlow("original", 0, (id, done) => { Check(id == "original", "Recovery preserves request ID"); recovered++; recoveryResponse = done; }, r => { completed++; final = r; });
+uncertain.Receive(new DragonBreeder.Lobby.ShopPurchaseResult { needsRecovery = true, message = "intermediate error" });
+uncertain.Tick(1, false);
+Check(completed == 0 && recovered == 0, "No intermediate failure while service recovers");
+uncertain.Tick(2, true); uncertain.Tick(3, true);
+Check(completed == 0 && recovered == 1, "One query holds original loading");
+recoveryResponse(new DragonBreeder.Lobby.ShopRecoveryResult { resolved = true, result = receipt });
+recoveryResponse(new DragonBreeder.Lobby.ShopRecoveryResult { resolved = true, result = receipt });
+uncertain.Receive(receipt); uncertain.Tick(20, true);
+Check(completed == 1 && final == receipt, "Recovery/late duplicate completes once");
+completed = 0;
+var timeout = new DragonBreeder.Lobby.CurrencyPurchaseFlow("slow", 5, (id, done) => recoveryResponse = done, r => { completed++; final = r; });
+timeout.Receive(null); timeout.Tick(6, true); timeout.Tick(15, true);
+Check(completed == 0 && timeout.IsPending, "Ten seconds must not dismiss an uncertain purchase");
+recoveryResponse(new DragonBreeder.Lobby.ShopRecoveryResult { resolved = false });
+timeout.Tick(16, true);
+Check(completed == 0 && timeout.IsPending, "Failed recovery keeps the original loading pending");
+timeout.Tick(20, true);
+recoveryResponse(new DragonBreeder.Lobby.ShopRecoveryResult { resolved = true, result = receipt });
+Check(completed == 1 && final == receipt && !timeout.IsPending, "Retry success completes the original loading once");
+completed = 0;
+var missing = new DragonBreeder.Lobby.CurrencyPurchaseFlow("missing", 0, (id, done) => done(new DragonBreeder.Lobby.ShopRecoveryResult { resolved = true, result = new DragonBreeder.Lobby.ShopPurchaseResult { message = "not processed" } }), r => { completed++; final = r; });
+missing.Receive(null); missing.Tick(1, true);
+Check(completed == 1 && !final.needsRecovery && !final.success, "Confirmed absent transaction ends without purchase resubmission");
+
+var preview = UnityEditor.SceneManagement.EditorSceneManager.NewPreviewScene();
+var catalog = UnityEngine.ScriptableObject.CreateInstance<DragonBreeder.Lobby.ShopCatalog>();
+string temporaryPending = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "currency-regression-" + System.Guid.NewGuid().ToString("N") + ".json");
+try {
+    var host = new UnityEngine.GameObject("Currency model fixture"); host.SetActive(false);
+    UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(host, preview);
+    var controller = host.AddComponent<DragonBreeder.Lobby.ShopScreenController>();
+    controller.screen = host; controller.catalog = catalog;
+    var product = new DragonBreeder.Lobby.ShopProduct { id = "gold", category = DragonBreeder.Lobby.ShopCategory.Currency, rewardType = DragonBreeder.Lobby.ShopRewardType.Currency };
+    catalog.products = new[] { product };
+    controller.GetType().GetField("<CurrentCategory>k__BackingField", flags).SetValue(controller, DragonBreeder.Lobby.ShopCategory.Currency);
+    var offline = host.AddComponent<DragonBreeder.Testing.OfflineShopOperations>();
+    var state = (DragonBreeder.Lobby.ShopState)offline.GetType().GetField("state", flags).GetValue(offline);
+    state.pendingResult = receipt;
+    controller.GetType().GetField("executing", flags).SetValue(controller, true);
+    int presented = 0; DragonBreeder.Lobby.OperationDialogResult dialogResult = null;
+    System.Action<DragonBreeder.Lobby.OperationDialogResult> present = r => { presented++; dialogResult = r; };
+    var complete = controller.GetType().GetMethod("CompleteCurrencyPurchase", flags);
+    complete.Invoke(controller, new object[] { product, receipt, offline, present });
+    Check(presented == 1 && dialogResult.success && !controller.IsBusy, "Confirmed result closes original processing once");
+    Check(state.pendingResult == null && controller.GetType().GetField("receipt", flags).GetValue(controller) == null, "Acknowledgment clears seen receipt without a second result dialog");
+    Check(dialogResult.messageText.Contains("100"), "Message contains returned reward");
+    // Seen-marker failure does not turn an already confirmed purchase into failure.
+    complete.Invoke(controller, new object[] { product, receipt, offline, present });
+    Check(dialogResult.success && controller.GetType().GetField("receipt", flags).GetValue(controller) == receipt && !controller.IsBusy, "Failed acknowledgment retains receipt and confirmed success");
+    var wrong = new DragonBreeder.Lobby.ShopProduct { id = "different", category = product.category, rewardType = product.rewardType };
+    state.pendingResult = receipt;
+    complete.Invoke(controller, new object[] { wrong, receipt, offline, present });
+    Check(!dialogResult.success && dialogResult.displayOutcome == null && state.pendingResult == receipt, "Mismatched receipt is uncertain and never acknowledged");
+    var production = host.AddComponent<DragonBreeder.Lobby.PlayFabShopOperations>();
+    var productionType = production.GetType();
+    var pendingType = productionType.GetNestedType("PendingPurchase", System.Reflection.BindingFlags.NonPublic);
+    var pending = System.Activator.CreateInstance(pendingType);
+    pendingType.GetField("currencyMessageOnly").SetValue(pending, true);
+    pendingType.GetField("requestId").SetValue(pending, "missing");
+    productionType.GetField("pending", flags).SetValue(production, pending);
+    productionType.GetField("pendingPath", flags).SetValue(production, temporaryPending);
+    System.IO.File.WriteAllText(temporaryPending, "{}");
+    DragonBreeder.Lobby.ShopRecoveryResult recoveredMissing = null;
+    System.Action<DragonBreeder.Lobby.ShopRecoveryResult> receive = r => recoveredMissing = r;
+    productionType.GetMethod("CompleteRecovery", flags).Invoke(production, new object[] { new DragonBreeder.Backend.DragonBreederCommandResult { ok = true, shopRequestFound = false }, receive });
+    Check(recoveredMissing.resolved && !recoveredMissing.result.success && !recoveredMissing.result.needsRecovery, "Production missing purchase resolves as definite failure without SendPurchase");
+    Check(!System.IO.File.Exists(temporaryPending) && productionType.GetField("pending", flags).GetValue(production) == null, "Only fixture pending data cleared");
+    var report = new { passed = true, checks, liveAccountRequests = 0, playModeEntered = false, savedUiChanged = false };
+    System.IO.Directory.CreateDirectory("Docs/ShopMenu/20261110_CurrencyPurchase");
+    System.IO.File.WriteAllText("Docs/ShopMenu/20261110_CurrencyPurchase/validation.json", Newtonsoft.Json.JsonConvert.SerializeObject(report, Newtonsoft.Json.Formatting.Indented));
+    return report;
+} finally {
+    if (System.IO.File.Exists(temporaryPending)) System.IO.File.Delete(temporaryPending);
+    UnityEditor.SceneManagement.EditorSceneManager.ClosePreviewScene(preview);
+    UnityEngine.Object.DestroyImmediate(catalog);
+}

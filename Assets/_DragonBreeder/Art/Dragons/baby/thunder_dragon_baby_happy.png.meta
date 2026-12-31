@@ -1,0 +1,982 @@
+fileFormatVersion: 2
+guid: da17ebdbf5f5bbb4999947311318cb64
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2088056358235920734
+    second: thunder_dragon_baby_happy_0
+  - first:
+      213: 8617037900643995370
+    second: thunder_dragon_baby_happy_1
+  - first:
+      213: 5399784749150375635
+    second: thunder_dragon_baby_happy_2
+  - first:
+      213: -5594226888936941070
+    second: thunder_dragon_baby_happy_3
+  - first:
+      213: -3214670897112940910
+    second: thunder_dragon_baby_happy_4
+  - first:
+      213: 7842532850531878989
+    second: thunder_dragon_baby_happy_5
+  - first:
+      213: 7183620955056031549
+    second: thunder_dragon_baby_happy_6
+  - first:
+      213: 8933037173961371450
+    second: thunder_dragon_baby_happy_7
+  - first:
+      213: 4101473517585659073
+    second: thunder_dragon_baby_happy_8
+  - first:
+      213: 4647679495855891558
+    second: thunder_dragon_baby_happy_9
+  - first:
+      213: -867255091697562573
+    second: thunder_dragon_baby_happy_10
+  - first:
+      213: 6209072605562385850
+    second: thunder_dragon_baby_happy_11
+  - first:
+      213: -2360840399058511504
+    second: thunder_dragon_baby_happy_12
+  - first:
+      213: 2319664168137572009
+    second: thunder_dragon_baby_happy_13
+  - first:
+      213: 245457634843370326
+    second: thunder_dragon_baby_happy_14
+  - first:
+      213: 8053869786061023178
+    second: thunder_dragon_baby_happy_15
+  - first:
+      213: 1731359362950894664
+    second: thunder_dragon_baby_happy_16
+  - first:
+      213: -6056856625059217116
+    second: thunder_dragon_baby_happy_17
+  - first:
+      213: -6129736997071647495
+    second: thunder_dragon_baby_happy_18
+  - first:
+      213: 1983401110945166840
+    second: thunder_dragon_baby_happy_19
+  - first:
+      213: 3152850424431069418
+    second: thunder_dragon_baby_happy_20
+  - first:
+      213: 5837628727386415011
+    second: thunder_dragon_baby_happy_21
+  - first:
+      213: -7432887844296159601
+    second: thunder_dragon_baby_happy_22
+  - first:
+      213: -749664456671034378
+    second: thunder_dragon_baby_happy_23
+  - first:
+      213: 2742281225277394803
+    second: thunder_dragon_baby_happy_24
+  - first:
+      213: 5852860100674386223
+    second: thunder_dragon_baby_happy_25
+  - first:
+      213: -3372055683676847030
+    second: thunder_dragon_baby_happy_26
+  - first:
+      213: -2690689412244175555
+    second: thunder_dragon_baby_happy_27
+  - first:
+      213: 1591938178463698814
+    second: thunder_dragon_baby_happy_28
+  - first:
+      213: 2563323885078674649
+    second: thunder_dragon_baby_happy_29
+  - first:
+      213: -6474667631074519194
+    second: thunder_dragon_baby_happy_30
+  - first:
+      213: -8995910212198667845
+    second: thunder_dragon_baby_happy_31
+  - first:
+      213: -660601685269245803
+    second: thunder_dragon_baby_happy_32
+  - first:
+      213: 6837673201590993330
+    second: thunder_dragon_baby_happy_33
+  - first:
+      213: 6985341023103714772
+    second: thunder_dragon_baby_happy_34
+  - first:
+      213: 2309669891362771755
+    second: thunder_dragon_baby_happy_35
+  - first:
+      213: 2088053123208368754
+    second: thunder_dragon_baby_happy_36
+  - first:
+      213: -4559415223318629606
+    second: thunder_dragon_baby_happy_37
+  - first:
+      213: -6232223916690643278
+    second: thunder_dragon_baby_happy_38
+  - first:
+      213: -3227875660971873815
+    second: thunder_dragon_baby_happy_39
+  - first:
+      213: -757705931162660050
+    second: thunder_dragon_baby_happy_40
+  - first:
+      213: -8120689133814804195
+    second: thunder_dragon_baby_happy_41
+  - first:
+      213: -8794358284895292030
+    second: thunder_dragon_baby_happy_42
+  - first:
+      213: 281949406624434624
+    second: thunder_dragon_baby_happy_43
+  - first:
+      213: -1186998785917269430
+    second: thunder_dragon_baby_happy_44
+  - first:
+      213: -5165284181768657501
+    second: thunder_dragon_baby_happy_45
+  - first:
+      213: -4849872170130277264
+    second: thunder_dragon_baby_happy_46
+  - first:
+      213: -1790564832027099431
+    second: thunder_dragon_baby_happy_47
+  - first:
+      213: 1344182408348198924
+    second: thunder_dragon_baby_happy_48
+  - first:
+      213: 5776149445867648823
+    second: thunder_dragon_baby_happy_49
+  - first:
+      213: -4657806666138827351
+    second: thunder_dragon_baby_happy_50
+  - first:
+      213: -5477937672421509127
+    second: thunder_dragon_baby_happy_51
+  - first:
+      213: 9114342840101411075
+    second: thunder_dragon_baby_happy_52
+  - first:
+      213: -726609960626378766
+    second: thunder_dragon_baby_happy_53
+  - first:
+      213: 5673222049456003975
+    second: thunder_dragon_baby_happy_54
+  - first:
+      213: 4156430460866727757
+    second: thunder_dragon_baby_happy_55
+  - first:
+      213: -2503872844483270022
+    second: thunder_dragon_baby_happy_56
+  - first:
+      213: -4958009218413043127
+    second: thunder_dragon_baby_happy_57
+  - first:
+      213: 1498094562933176067
+    second: thunder_dragon_baby_happy_58
+  - first:
+      213: -1115523324696056965
+    second: thunder_dragon_baby_happy_59
+  - first:
+      213: -976550137055774118
+    second: thunder_dragon_baby_happy_60
+  - first:
+      213: -6117486420216365793
+    second: thunder_dragon_baby_happy_61
+  - first:
+      213: -335092055307888385
+    second: thunder_dragon_baby_happy_62
+  - first:
+      213: 2208779299730461065
+    second: thunder_dragon_baby_happy_63
+  - first:
+      213: -8985142323251518592
+    second: thunder_dragon_baby_happy_64
+  - first:
+      213: -6796189618465778372
+    second: thunder_dragon_baby_happy_65
+  - first:
+      213: 8095442013076521088
+    second: thunder_dragon_baby_happy_66
+  - first:
+      213: -2952479268605796934
+    second: thunder_dragon_baby_happy_67
+  - first:
+      213: 4292664915485405554
+    second: thunder_dragon_baby_happy_68
+  - first:
+      213: 7948124835539206452
+    second: thunder_dragon_baby_happy_69
+  - first:
+      213: 5302436882970966377
+    second: thunder_dragon_baby_happy_70
+  - first:
+      213: -2143793810195491818
+    second: thunder_dragon_baby_happy_71
+  - first:
+      213: 4142723024603520059
+    second: thunder_dragon_baby_happy_72
+  - first:
+      213: -4388828250927981976
+    second: thunder_dragon_baby_happy_73
+  - first:
+      213: -1264497211332342521
+    second: thunder_dragon_baby_happy_74
+  - first:
+      213: -3703622233284761189
+    second: thunder_dragon_baby_happy_75
+  - first:
+      213: 5435141908391724587
+    second: thunder_dragon_baby_happy_76
+  - first:
+      213: -3716585365450157267
+    second: thunder_dragon_baby_happy_77
+  - first:
+      213: 442760699482893692
+    second: thunder_dragon_baby_happy_78
+  - first:
+      213: -4622215000631502253
+    second: thunder_dragon_baby_happy_79
+  - first:
+      213: -8152571277307941335
+    second: thunder_dragon_baby_happy_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59d5afd1344afc10800000000000000
+      internalID: 2088056358235920734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee86fbc05ed59770800000000000000
+      internalID: 8617037900643995370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de0eacbe93efea40800000000000000
+      internalID: 5399784749150375635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f999f3b8405d52b0800000000000000
+      internalID: -5594226888936941070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29efbc3e9d13363d0800000000000000
+      internalID: -3214670897112940910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48c847731646dc60800000000000000
+      internalID: 7842532850531878989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37ca2bb23951b360800000000000000
+      internalID: 7183620955056031549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fa35ffaf588fb70800000000000000
+      internalID: 8933037173961371450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c47d570f6c5be830800000000000000
+      internalID: 4101473517585659073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6646b5480efdf7040800000000000000
+      internalID: 4647679495855891558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cc7b9c614e6f3f0800000000000000
+      internalID: -867255091697562573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5b72f33ae0b2650800000000000000
+      internalID: 6209072605562385850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079d9b25a2c9c3fd0800000000000000
+      internalID: -2360840399058511504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aeba04554a113020800000000000000
+      internalID: 2319664168137572009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6532f3c1b6a086300800000000000000
+      internalID: 245457634843370326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac72b6136e715cf60800000000000000
+      internalID: 8053869786061023178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8441c3fda26070810800000000000000
+      internalID: 1731359362950894664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421cfd77df8b1fba0800000000000000
+      internalID: -6056856625059217116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc89fa8dacceeaa0800000000000000
+      internalID: -6129736997071647495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f570094dc4768b10800000000000000
+      internalID: 1983401110945166840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8472aa1cc21cb20800000000000000
+      internalID: 3152850424431069418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af9b72066c630150800000000000000
+      internalID: 5837628727386415011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e886103e319d890800000000000000
+      internalID: -7432887844296159601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_happy_23
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f303670628a895f0800000000000000
+      internalID: -749664456671034378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      thunder_dragon_baby_happy_0: 2088056358235920734
+      thunder_dragon_baby_happy_1: 8617037900643995370
+      thunder_dragon_baby_happy_10: -867255091697562573
+      thunder_dragon_baby_happy_11: 6209072605562385850
+      thunder_dragon_baby_happy_12: -2360840399058511504
+      thunder_dragon_baby_happy_13: 2319664168137572009
+      thunder_dragon_baby_happy_14: 245457634843370326
+      thunder_dragon_baby_happy_15: 8053869786061023178
+      thunder_dragon_baby_happy_16: 1731359362950894664
+      thunder_dragon_baby_happy_17: -6056856625059217116
+      thunder_dragon_baby_happy_18: -6129736997071647495
+      thunder_dragon_baby_happy_19: 1983401110945166840
+      thunder_dragon_baby_happy_2: 5399784749150375635
+      thunder_dragon_baby_happy_20: 3152850424431069418
+      thunder_dragon_baby_happy_21: 5837628727386415011
+      thunder_dragon_baby_happy_22: -7432887844296159601
+      thunder_dragon_baby_happy_23: -749664456671034378
+      thunder_dragon_baby_happy_24: 2742281225277394803
+      thunder_dragon_baby_happy_25: 5852860100674386223
+      thunder_dragon_baby_happy_26: -3372055683676847030
+      thunder_dragon_baby_happy_27: -2690689412244175555
+      thunder_dragon_baby_happy_28: 1591938178463698814
+      thunder_dragon_baby_happy_29: 2563323885078674649
+      thunder_dragon_baby_happy_3: -5594226888936941070
+      thunder_dragon_baby_happy_30: -6474667631074519194
+      thunder_dragon_baby_happy_31: -8995910212198667845
+      thunder_dragon_baby_happy_32: -660601685269245803
+      thunder_dragon_baby_happy_33: 6837673201590993330
+      thunder_dragon_baby_happy_34: 6985341023103714772
+      thunder_dragon_baby_happy_35: 2309669891362771755
+      thunder_dragon_baby_happy_36: 2088053123208368754
+      thunder_dragon_baby_happy_37: -4559415223318629606
+      thunder_dragon_baby_happy_38: -6232223916690643278
+      thunder_dragon_baby_happy_39: -3227875660971873815
+      thunder_dragon_baby_happy_4: -3214670897112940910
+      thunder_dragon_baby_happy_40: -757705931162660050
+      thunder_dragon_baby_happy_41: -8120689133814804195
+      thunder_dragon_baby_happy_42: -8794358284895292030
+      thunder_dragon_baby_happy_43: 281949406624434624
+      thunder_dragon_baby_happy_44: -1186998785917269430
+      thunder_dragon_baby_happy_45: -5165284181768657501
+      thunder_dragon_baby_happy_46: -4849872170130277264
+      thunder_dragon_baby_happy_47: -1790564832027099431
+      thunder_dragon_baby_happy_48: 1344182408348198924
+      thunder_dragon_baby_happy_49: 5776149445867648823
+      thunder_dragon_baby_happy_5: 7842532850531878989
+      thunder_dragon_baby_happy_50: -4657806666138827351
+      thunder_dragon_baby_happy_51: -5477937672421509127
+      thunder_dragon_baby_happy_52: 9114342840101411075
+      thunder_dragon_baby_happy_53: -726609960626378766
+      thunder_dragon_baby_happy_54: 5673222049456003975
+      thunder_dragon_baby_happy_55: 4156430460866727757
+      thunder_dragon_baby_happy_56: -2503872844483270022
+      thunder_dragon_baby_happy_57: -4958009218413043127
+      thunder_dragon_baby_happy_58: 1498094562933176067
+      thunder_dragon_baby_happy_59: -1115523324696056965
+      thunder_dragon_baby_happy_6: 7183620955056031549
+      thunder_dragon_baby_happy_60: -976550137055774118
+      thunder_dragon_baby_happy_61: -6117486420216365793
+      thunder_dragon_baby_happy_62: -335092055307888385
+      thunder_dragon_baby_happy_63: 2208779299730461065
+      thunder_dragon_baby_happy_64: -8985142323251518592
+      thunder_dragon_baby_happy_65: -6796189618465778372
+      thunder_dragon_baby_happy_66: 8095442013076521088
+      thunder_dragon_baby_happy_67: -2952479268605796934
+      thunder_dragon_baby_happy_68: 4292664915485405554
+      thunder_dragon_baby_happy_69: 7948124835539206452
+      thunder_dragon_baby_happy_7: 8933037173961371450
+      thunder_dragon_baby_happy_70: 5302436882970966377
+      thunder_dragon_baby_happy_71: -2143793810195491818
+      thunder_dragon_baby_happy_72: 4142723024603520059
+      thunder_dragon_baby_happy_73: -4388828250927981976
+      thunder_dragon_baby_happy_74: -1264497211332342521
+      thunder_dragon_baby_happy_75: -3703622233284761189
+      thunder_dragon_baby_happy_76: 5435141908391724587
+      thunder_dragon_baby_happy_77: -3716585365450157267
+      thunder_dragon_baby_happy_78: 442760699482893692
+      thunder_dragon_baby_happy_79: -4622215000631502253
+      thunder_dragon_baby_happy_8: 4101473517585659073
+      thunder_dragon_baby_happy_80: -8152571277307941335
+      thunder_dragon_baby_happy_9: 4647679495855891558
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

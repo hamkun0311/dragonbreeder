@@ -1,0 +1,330 @@
+{
+  "frames": [
+    {
+      "filename": "lottery-silver-dust 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 1",
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 2",
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 3",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 4",
+      "frame": {
+        "x": 0,
+        "y": 50,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 5",
+      "frame": {
+        "x": 64,
+        "y": 50,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 6",
+      "frame": {
+        "x": 128,
+        "y": 50,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 7",
+      "frame": {
+        "x": 192,
+        "y": 50,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 8",
+      "frame": {
+        "x": 0,
+        "y": 100,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 9",
+      "frame": {
+        "x": 64,
+        "y": 100,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 10",
+      "frame": {
+        "x": 128,
+        "y": 100,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 11",
+      "frame": {
+        "x": 192,
+        "y": 100,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    },
+    {
+      "filename": "lottery-silver-dust 12",
+      "frame": {
+        "x": 0,
+        "y": 150,
+        "w": 64,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 50
+      },
+      "duration": 33
+    }
+  ],
+  "meta": {
+    "app": "https://github.com/patch-gg/pixelfx",
+    "version": "1",
+    "image": "lottery-silver-dust.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 200
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "lottery-silver-dust",
+        "from": 0,
+        "to": 12,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "custom/lottery-silver-dust",
+      "name": "Lottery silver dust",
+      "fps": 30,
+      "loop": false,
+      "frames": 13,
+      "frameSize": [
+        64,
+        50
+      ],
+      "pivot": [
+        32,
+        13
+      ],
+      "columns": 4,
+      "provenance": {
+        "commit": "a84159688af3ca37a4be05a0d422b94451b2e24e",
+        "version": "0.3.0",
+        "options": {}
+      }
+    }
+  }
+}

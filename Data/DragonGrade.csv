@@ -1,0 +1,6 @@
+﻿grade,hpIncreasePercentPerLevel,attackIncreasePercentPerLevel,growthFormula,description,skillEffectIncreasePercentPerLevel
+D,1,1,LINEAR_BASE_STAT,레벨 1 기본 능력치 및 보유 스킬 효과에 대해 레벨업 1회당 1% 선형 증가,1
+C,2,2,LINEAR_BASE_STAT,레벨 1 기본 능력치 및 보유 스킬 효과에 대해 레벨업 1회당 2% 선형 증가,2
+B,3,3,LINEAR_BASE_STAT,레벨 1 기본 능력치 및 보유 스킬 효과에 대해 레벨업 1회당 3% 선형 증가,3
+A,4,4,LINEAR_BASE_STAT,레벨 1 기본 능력치 및 보유 스킬 효과에 대해 레벨업 1회당 4% 선형 증가,4
+S,5,5,LINEAR_BASE_STAT,레벨 1 기본 능력치 및 보유 스킬 효과에 대해 레벨업 1회당 5% 선형 증가,5

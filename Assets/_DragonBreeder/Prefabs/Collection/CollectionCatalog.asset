@@ -1,0 +1,246 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec46f5a343ebdb34494114144699fb20, type: 3}
+  m_Name: CollectionCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBreeder.Lobby.CollectionCatalog
+  entries:
+  - id: DRG_001
+    species: fire
+    stage: baby
+    displayName: "\uD53C\uB8E8"
+    number: 1
+    thumbnail: {fileID: -7380807179886817094, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: d46d5746684936d449926c9fb6b95b7d, type: 3}
+  - id: DRG_002
+    species: fire
+    stage: child
+    displayName: "\uD53C\uB77C\uACE4"
+    number: 2
+    thumbnail: {fileID: -4500352111409814414, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 6eb8aec6514c337429c57906a3bdd1b6, type: 3}
+  - id: DRG_003
+    species: fire
+    stage: adult
+    displayName: "\uD53C\uB77C\uADF8\uB2C8\uC628"
+    number: 3
+    thumbnail: {fileID: 7501820253851317401, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: b78c25c5250b9914baf78defcf9a68f5, type: 3}
+  - id: DRG_004
+    species: ice
+    stage: baby
+    displayName: "\uD504\uB9AC"
+    number: 4
+    thumbnail: {fileID: -5323552865899933307, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: a062a1ee0f5537748a7c1f1288043e03, type: 3}
+  - id: DRG_005
+    species: ice
+    stage: child
+    displayName: "\uD504\uB9AC\uC820"
+    number: 5
+    thumbnail: {fileID: -8379645032370107133, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 41283fb1e28cf654e8d4c2235e38bc70, type: 3}
+  - id: DRG_006
+    species: ice
+    stage: adult
+    displayName: "\uD504\uB9AC\uC81C\uB9AC\uC628"
+    number: 6
+    thumbnail: {fileID: 8029639114559962253, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: f0cd1b6e7ce91394096fbfa35738a9bd, type: 3}
+  - id: DRG_007
+    species: thunder
+    stage: baby
+    displayName: "\uBCFC\uD2B8"
+    number: 7
+    thumbnail: {fileID: 1067096065853983936, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 270c9f10379721149940f6799e84ae28, type: 3}
+  - id: DRG_008
+    species: thunder
+    stage: child
+    displayName: "\uBCFC\uD14C\uC628"
+    number: 8
+    thumbnail: {fileID: -7266977680374097480, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 5eea4fb78d04e7547b5b69ab4d0f2b1f, type: 3}
+  - id: DRG_009
+    species: thunder
+    stage: adult
+    displayName: "\uBCFC\uD2B8\uB77C\uACE4"
+    number: 9
+    thumbnail: {fileID: 8794265360315323822, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: ec9dfef7f0f479d4fb91aa366a5833bb, type: 3}
+  - id: DRG_010
+    species: gold
+    stage: baby
+    displayName: "\uACE8\uB514"
+    number: 10
+    thumbnail: {fileID: -6373073248066159688, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: e6d72039ca246f34f9763dd9991c97d7, type: 3}
+  - id: DRG_011
+    species: gold
+    stage: child
+    displayName: "\uACE8\uB4DC\uB780"
+    number: 11
+    thumbnail: {fileID: 8869959177689493469, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 1bbea6a32c7502444ac2184e93bea600, type: 3}
+  - id: DRG_012
+    species: gold
+    stage: adult
+    displayName: "\uC544\uC6B0\uB808\uACE4"
+    number: 12
+    thumbnail: {fileID: -2131611631, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: e4eff0484f8bee740bc6c3a0c1edc745, type: 3}
+  - id: DRG_013
+    species: wind
+    stage: baby
+    displayName: "\uC708\uB514"
+    number: 13
+    thumbnail: {fileID: -1605502276, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 2cbec3749a001ee4488ab5bda2ab0a2c, type: 3}
+  - id: DRG_014
+    species: wind
+    stage: child
+    displayName: "\uC708\uB4DC\uB780"
+    number: 14
+    thumbnail: {fileID: -1322018377, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: f230c43df1bba6d4c947cbc460ae7ef9, type: 3}
+  - id: DRG_015
+    species: wind
+    stage: adult
+    displayName: "\uC708\uB4DC\uB9AC\uC628"
+    number: 15
+    thumbnail: {fileID: 1213736639, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 78269705bfca4064c99e01aeea491dc3, type: 3}
+  - id: DRG_016
+    species: water
+    stage: baby
+    displayName: "\uC544\uCFE0"
+    number: 16
+    thumbnail: {fileID: 779151827, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 4e36a181377c87e4f897dbd2f720d5a1, type: 3}
+  - id: DRG_017
+    species: water
+    stage: child
+    displayName: "\uC544\uCFE0\uB9B0"
+    number: 17
+    thumbnail: {fileID: 36966296, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 4de351036ec883840888ae644f7463f3, type: 3}
+  - id: DRG_018
+    species: water
+    stage: adult
+    displayName: "\uC544\uCFE0\uC544\uB9AC\uC628"
+    number: 18
+    thumbnail: {fileID: 769703712, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: e60c61024d992f442acf002890187c95, type: 3}
+  - id: DRG_019
+    species: earth
+    stage: baby
+    displayName: "\uD1A0\uB9AC"
+    number: 19
+    thumbnail: {fileID: -1555392822, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: d80ebe97611a3544b99214326b3a6063, type: 3}
+  - id: DRG_020
+    species: earth
+    stage: child
+    displayName: "\uD14C\uB77C\uACE4"
+    number: 20
+    thumbnail: {fileID: -1415063995, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: dacd813ee7d9a184991c826b4cd1a086, type: 3}
+  - id: DRG_021
+    species: earth
+    stage: adult
+    displayName: "\uD14C\uB77C\uADF8\uB780"
+    number: 21
+    thumbnail: {fileID: -1107526697, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 4a9db9dbd9fc8fb44bcacfee698b154f, type: 3}
+  - id: DRG_022
+    species: dark
+    stage: baby
+    displayName: "\uB179\uD2F0"
+    number: 22
+    thumbnail: {fileID: -1827102372, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: d0eced748da63ec4c93b938d78693713, type: 3}
+  - id: DRG_023
+    species: dark
+    stage: child
+    displayName: "\uB179\uD14C\uB978"
+    number: 23
+    thumbnail: {fileID: 93563044, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: f018f4f5c54df454c9cce5255a493943, type: 3}
+  - id: DRG_024
+    species: dark
+    stage: adult
+    displayName: "\uB179\uD130\uB2C8\uC628"
+    number: 24
+    thumbnail: {fileID: -865852571, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 57b2bd30a78623f4fb07bcb4957632f3, type: 3}
+  - id: DRG_025
+    species: silver
+    stage: baby
+    displayName: "\uC2E4\uBE44"
+    number: 25
+    thumbnail: {fileID: 668668367, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 43b7350433f26714689e2a831da321f5, type: 3}
+  - id: DRG_026
+    species: silver
+    stage: child
+    displayName: "\uC2E4\uBCA0\uB978"
+    number: 26
+    thumbnail: {fileID: 954209643, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 1296fae8dcda9fe48bbdfea9e29b4a0e, type: 3}
+  - id: DRG_027
+    species: silver
+    stage: adult
+    displayName: "\uC2E4\uBCA0\uB9AC\uC628"
+    number: 27
+    thumbnail: {fileID: -1736914005, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 80ce2a3a92e0e914cb45860c66961964, type: 3}
+  - id: DRG_028
+    species: fog
+    stage: baby
+    displayName: "\uBBF8\uC2A4\uD2F0"
+    number: 28
+    thumbnail: {fileID: -660448418, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: b8a2f9998c435d14c964b5463ad6ea26, type: 3}
+  - id: DRG_029
+    species: fog
+    stage: child
+    displayName: "\uBBF8\uC2A4\uD2B8\uB780"
+    number: 29
+    thumbnail: {fileID: 647162451, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: 6f76fdc8948a17047b05859cfd59f071, type: 3}
+  - id: DRG_030
+    species: fog
+    stage: adult
+    displayName: "\uBBF8\uC2A4\uD2B8\uB9AC\uC628"
+    number: 30
+    thumbnail: {fileID: 1496786563, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: e4466650c0ad3304f929a2f082e563b9, type: 3}
+  - id: DRG_031
+    species: time
+    stage: baby
+    displayName: "\uD06C\uB85C\uBBF8"
+    number: 31
+    thumbnail: {fileID: 1685999310, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: e198ddacb1abcc5419eca14a28bf092c, type: 3}
+  - id: DRG_032
+    species: time
+    stage: child
+    displayName: "\uD06C\uB85C\uB178\uC2A4"
+    number: 32
+    thumbnail: {fileID: 1721914141, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: d4915b77cd4a3a740b0bfdfe3b335cee, type: 3}
+  - id: DRG_033
+    species: time
+    stage: adult
+    displayName: "\uD06C\uB85C\uB178\uB9AC\uC628"
+    number: 33
+    thumbnail: {fileID: -956972605, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+    illustration: {fileID: 21300000, guid: ce91e8bc806c2884eadbb74abea435ef, type: 3}

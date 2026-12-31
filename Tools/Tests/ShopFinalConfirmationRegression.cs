@@ -1,0 +1,31 @@
+if (UnityEditor.EditorApplication.isPlaying) throw new System.Exception("Edit Mode only");
+int checks = 0;
+void Check(bool ok, string reason) { checks++; if (!ok) throw new System.Exception(reason); }
+Check(DragonBreeder.Lobby.ShopItemTable.TryLoad(out var table, out var error), error);
+var product = table.products.First(p => p.id == "gold_5000");
+var item = new DragonBreeder.Lobby.ShopProductState { productId = product.id, available = true, hasPrice = true, price = product.referencePrice };
+var state = new DragonBreeder.Lobby.ShopState { ready = true, revision = "server-revision", products = new[] { item } };
+var before = UnityEngine.JsonUtility.ToJson(state);
+var quote = DragonBreeder.Lobby.ShopConfirmationQuote.FromSnapshot(product, item, state, "display-revision");
+Check(quote.canExecute && quote.price == 20 && quote.currency == DragonBreeder.Lobby.ShopCurrency.Ruby, "Cached gold quote differs from CSV");
+Check(quote.revision == "display-revision" && quote.quoteId == "server-revision:gold_5000", "Cached display revision changed");
+Check(UnityEngine.JsonUtility.ToJson(state) == before, "Confirmation mutated cached server state");
+bool Matches(DragonBreeder.Lobby.ShopQuote q, DragonBreeder.Lobby.ShopProductState s) =>
+    DragonBreeder.Lobby.ShopConfirmationQuote.Matches(q, s, 20, DragonBreeder.Lobby.ShopCurrency.Ruby, null, false, 0, false);
+var fresh = new DragonBreeder.Lobby.ShopQuote { canExecute = true, quoteId = "fresh-quote-after-save", price = 20, currency = DragonBreeder.Lobby.ShopCurrency.Ruby };
+Check(Matches(fresh, item), "Final server quote rejected unchanged terms after a wallet save");
+fresh.price = 21; Check(!Matches(fresh, item), "Changed server price accepted"); fresh.price = 20;
+fresh.currency = DragonBreeder.Lobby.ShopCurrency.Gold; Check(!Matches(fresh, item), "Changed payment currency accepted"); fresh.currency = DragonBreeder.Lobby.ShopCurrency.Ruby;
+fresh.canExecute = false; Check(!Matches(fresh, item), "Server denial ignored"); fresh.canExecute = true;
+item.firstPurchase = true; Check(!Matches(fresh, item), "Changed first-purchase bonus accepted"); item.firstPurchase = false;
+item.claimableRuby = 20; Check(!Matches(fresh, item), "Changed pass-claim action accepted"); item.claimableRuby = 0;
+item.useTicket = true; Check(!Matches(fresh, item), "Changed ticket consumption accepted"); item.useTicket = false;
+state.needsRecovery = true; Check(!DragonBreeder.Lobby.ShopConfirmationQuote.FromSnapshot(product, item, state, "display").canExecute, "Recovery guard removed"); state.needsRecovery = false;
+state.pendingResult = new DragonBreeder.Lobby.ShopPurchaseResult { success = true }; Check(!DragonBreeder.Lobby.ShopConfirmationQuote.FromSnapshot(product, item, state, "display").canExecute, "Unseen result guard removed");
+var source = System.IO.File.ReadAllText("Assets/_DragonBreeder/Scripts/Lobby/PlayFabShopOperations.cs");
+var preview = source.Split(new[] { "public override void Preview(" }, System.StringSplitOptions.None)[1].Split(new[] { "public override void Execute(" }, System.StringSplitOptions.None)[0];
+Check(!preview.Contains("Command("), "Opening a purchase confirmation still submits a shop command");
+Check(source.Contains("pending?.quotePending == true"), "Confirmed unsent intent cannot be recovered");
+var result = new { passed = true, checks };
+System.IO.File.WriteAllText("Docs/ShopMenu/20261110_FinalConfirmation/validation.json", Newtonsoft.Json.JsonConvert.SerializeObject(result));
+return result;

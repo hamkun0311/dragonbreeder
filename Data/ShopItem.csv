@@ -1,0 +1,20 @@
+﻿itemId,category,itemName,priceCurrency,price,rewardType,rewardGold,rewardRuby,drawCount,chestElevenTicketCount,firstPurchaseMultiplier,dailyLimit,accountPurchaseLimit,durationDays,dailyRuby,totalRuby,guaranteedMinGrade,guaranteedMinCount,lotteryGold1,lotteryGold2,lotteryGold3,lotteryGold4,description
+chest_daily,Chest,매일 무료 만물상자,Advertisement,0,Draw,0,0,1,0,1,1,,,0,0,,,,,,,광고 완료 후 1회 지급; 광고 제거 패스는 광고 없이 이용; 일일 제한 유지
+chest_one,Chest,고대 유물 만물상자 1회,Ruby,60,Draw,0,0,1,0,1,,,,0,0,,,,,,,장비 30%/순정 알 25%/광석 묶음 25%/스크롤 20%; 등급 D 50%/C 33%/B 14%/A 2.8%/S 0.2%
+chest_eleven,Chest,고대 유물 만물상자 10+1회,Ruby,500,Draw,0,0,11,0,1,,,,0,0,A,1,,,,,총 11개 지급; A/S가 없으면 11번째 결과를 A등급으로 교체; S등급 확정 천장 없음
+lottery_bronze,Lottery,동빛 행운 복권,Gold,500,Lottery,0,0,0,0,1,,,,0,0,,,5000,1500,400,100,1~4등 확률 1%/5%/30%/64%; 30% 이상 긁으면 공개 후 당첨금 지급
+lottery_silver,Lottery,은빛 대박 복권,Gold,3000,Lottery,0,0,0,0,1,,,,0,0,,,30000,10000,2500,500,1~4등 확률 1%/5%/30%/64%; 30% 이상 긁으면 공개 후 당첨금 지급
+lottery_gold,Lottery,황금 신화 복권,Gold,15000,Lottery,0,0,0,0,1,,,,0,0,,,150000,40000,10000,3000,1~4등 확률 1%/5%/30%/64%; 30% 이상 긁으면 공개 후 당첨금 지급
+gold_ad,Currency,무료 골드,Advertisement,0,Currency,3000,0,0,0,1,3,,,0,0,,,,,,,골드/루비 광고 횟수 독립; 매일 00:00 KST 초기화; 광고 제거 패스도 횟수 제한 유지
+gold_5000,Currency,한 줌의 골드,Ruby,20,Currency,5000,0,0,0,1,,,,0,0,,,,,,,루비를 골드로 교환; UI 기획서 채택 가격이며 추후 조정 가능
+gold_15000,Currency,주머니 골드,Ruby,50,Currency,15000,0,0,0,1,,,,0,0,,,,,,,루비를 골드로 교환; UI 기획서 채택 가격이며 추후 조정 가능
+gold_40000,Currency,보따리 골드,Ruby,100,Currency,40000,0,0,0,1,,,,0,0,,,,,,,루비를 골드로 교환; UI 기획서 채택 가격이며 추후 조정 가능
+gold_100000,Currency,궤짝 골드,Ruby,200,Currency,100000,0,0,0,1,,,,0,0,,,,,,,루비를 골드로 교환; UI 기획서 채택 가격이며 추후 조정 가능
+ruby_ad,Currency,무료 루비,Advertisement,0,Currency,0,5,0,0,1,3,,,0,5,,,,,,,골드/루비 광고 횟수 독립; 매일 00:00 KST 초기화; 광고 제거 패스도 횟수 제한 유지
+ruby_80,Currency,한 줌의 루비,Cash,1100,Currency,0,80,0,0,2,,,,0,80,,,,,,,현금 가격 단위 KRW; 상품별 최초 구매 160루비; 이후 기본 수량
+ruby_250,Currency,주머니 루비,Cash,3300,Currency,0,250,0,0,2,,,,0,250,,,,,,,현금 가격 단위 KRW; 상품별 최초 구매 500루비; 이후 기본 수량
+ruby_500,Currency,보따리 루비,Cash,5500,Currency,0,500,0,0,2,,,,0,500,,,,,,,현금 가격 단위 KRW; 상품별 최초 구매 1000루비; 이후 기본 수량
+ruby_1200,Currency,궤짝 루비,Cash,12000,Currency,0,1200,0,0,2,,,,0,1200,,,,,,,현금 가격 단위 KRW; 상품별 최초 구매 2400루비; 이후 기본 수량
+starter,Special,스타터 패키지,Cash,3300,Package,10000,300,0,1,1,,1,,0,300,,,,,,,현금 가격 단위 KRW; 만물상자 10+1회 이용권 1장 지급; 즉시 11회 추첨하지 않음
+ruby_pass,Special,루비 패스,Cash,5500,Pass,0,300,0,0,1,,,30,20,900,,,,,,,현금 가격 단위 KRW; 구매 즉시 300루비; 구매 당일부터 KST 날짜별 20루비 해금; 활성 중 재구매 불가; 해금된 미수령 보상 만료 후 보존
+ad_removal,Special,광고 제거 패스,Cash,9900,Entitlement,0,500,0,0,1,,1,,0,500,,,,,,,현금 가격 단위 KRW; 영구 광고 제거와 즉시 500루비; 보상형 광고 혜택은 시청 없이 이용하되 기존 횟수 제한 유지

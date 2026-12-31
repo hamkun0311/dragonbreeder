@@ -1,0 +1,76 @@
+﻿itemId,equipmentId,grade,itemName,equipSlot,equipmentType,allowedJobs,iconId,defaultOptionId,isEnabled,sortOrder
+EQ_HELMET_D,EQ_HELMET,D,가죽 투구,Helmet,Helmet,Warrior|Archer,spritesheet_48x48_187,CRIT_DAMAGE,TRUE,10
+EQ_HELMET_C,EQ_HELMET,C,강철 투구,Helmet,Helmet,Warrior|Archer,spritesheet_48x48_188,CRIT_DAMAGE,TRUE,11
+EQ_HELMET_B,EQ_HELMET,B,미스릴 투구,Helmet,Helmet,Warrior|Archer,spritesheet_48x48_189,CRIT_DAMAGE,TRUE,12
+EQ_HELMET_A,EQ_HELMET,A,황금 투구,Helmet,Helmet,Warrior|Archer,spritesheet_48x48_190,CRIT_DAMAGE,TRUE,13
+EQ_HELMET_S,EQ_HELMET,S,왕실 투구,Helmet,Helmet,Warrior|Archer,spritesheet_48x48_191,CRIT_DAMAGE,TRUE,14
+EQ_HAT_D,EQ_HAT,D,천 모자,Helmet,Hat,Mage|Priest,spritesheet_48x48_176,COOLDOWN_HASTE,TRUE,20
+EQ_HAT_C,EQ_HAT,C,견습 모자,Helmet,Hat,Mage|Priest,spritesheet_48x48_181,COOLDOWN_HASTE,TRUE,21
+EQ_HAT_B,EQ_HAT,B,비단 모자,Helmet,Hat,Mage|Priest,spritesheet_48x48_178,COOLDOWN_HASTE,TRUE,22
+EQ_HAT_A,EQ_HAT,A,귀족 모자,Helmet,Hat,Mage|Priest,spritesheet_48x48_179,COOLDOWN_HASTE,TRUE,23
+EQ_HAT_S,EQ_HAT,S,왕실 모자,Helmet,Hat,Mage|Priest,spritesheet_48x48_180,COOLDOWN_HASTE,TRUE,24
+EQ_ARMOR_D,EQ_ARMOR,D,가죽 갑옷,Armor,Armor,All,spritesheet_48x48_0,HP_PERCENT,TRUE,30
+EQ_ARMOR_C,EQ_ARMOR,C,강철 갑옷,Armor,Armor,All,spritesheet_48x48_1,HP_PERCENT,TRUE,31
+EQ_ARMOR_B,EQ_ARMOR,B,미스릴 갑옷,Armor,Armor,All,spritesheet_48x48_2,HP_PERCENT,TRUE,32
+EQ_ARMOR_A,EQ_ARMOR,A,황금 갑옷,Armor,Armor,All,spritesheet_48x48_3,HP_PERCENT,TRUE,33
+EQ_ARMOR_S,EQ_ARMOR,S,붉은 합금 갑옷,Armor,Armor,All,spritesheet_48x48_4,HP_PERCENT,TRUE,34
+EQ_SWORD_D,EQ_SWORD,D,나무검,Weapon,Sword,Warrior,spritesheet_48x48_339,ATK_PERCENT,TRUE,40
+EQ_SWORD_C,EQ_SWORD,C,철검,Weapon,Sword,Warrior,spritesheet_48x48_340,ATK_PERCENT,TRUE,41
+EQ_SWORD_B,EQ_SWORD,B,강철검,Weapon,Sword,Warrior,spritesheet_48x48_341,ATK_PERCENT,TRUE,42
+EQ_SWORD_A,EQ_SWORD,A,황금검,Weapon,Sword,Warrior,spritesheet_48x48_342,ATK_PERCENT,TRUE,43
+EQ_SWORD_S,EQ_SWORD,S,왕실검,Weapon,Sword,Warrior,spritesheet_48x48_343,ATK_PERCENT,TRUE,44
+EQ_BOW_D,EQ_BOW,D,나무활,Weapon,Bow,Archer,spritesheet_48x48_73,RANGE_PERCENT,TRUE,50
+EQ_BOW_C,EQ_BOW,C,장궁,Weapon,Bow,Archer,spritesheet_48x48_74,RANGE_PERCENT,TRUE,51
+EQ_BOW_B,EQ_BOW,B,복합궁,Weapon,Bow,Archer,spritesheet_48x48_75,RANGE_PERCENT,TRUE,52
+EQ_BOW_A,EQ_BOW,A,황금활,Weapon,Bow,Archer,spritesheet_48x48_76,RANGE_PERCENT,TRUE,53
+EQ_BOW_S,EQ_BOW,S,왕실 장궁,Weapon,Bow,Archer,spritesheet_48x48_77,RANGE_PERCENT,TRUE,54
+EQ_STAFF_D,EQ_STAFF,D,나무 지팡이,Weapon,Staff,Priest,spritesheet_48x48_323,DRAGON_ATTACK_HASTE,TRUE,60
+EQ_STAFF_C,EQ_STAFF,C,은빛 지팡이,Weapon,Staff,Priest,spritesheet_48x48_324,DRAGON_ATTACK_HASTE,TRUE,61
+EQ_STAFF_B,EQ_STAFF,B,미스릴 지팡이,Weapon,Staff,Priest,spritesheet_48x48_325,DRAGON_ATTACK_HASTE,TRUE,62
+EQ_STAFF_A,EQ_STAFF,A,황금 지팡이,Weapon,Staff,Priest,spritesheet_48x48_326,DRAGON_ATTACK_HASTE,TRUE,63
+EQ_STAFF_S,EQ_STAFF,S,왕실 지팡이,Weapon,Staff,Priest,spritesheet_48x48_327,DRAGON_ATTACK_HASTE,TRUE,64
+EQ_WAND_D,EQ_WAND,D,견습 마법봉,Weapon,Wand,Mage,spritesheet_48x48_328,EXTRA_PROJECTILE_CHANCE,TRUE,70
+EQ_WAND_C,EQ_WAND,C,수정 마법봉,Weapon,Wand,Mage,spritesheet_48x48_332,EXTRA_PROJECTILE_CHANCE,TRUE,71
+EQ_WAND_B,EQ_WAND,B,푸른 마법봉,Weapon,Wand,Mage,spritesheet_48x48_330,EXTRA_PROJECTILE_CHANCE,TRUE,72
+EQ_WAND_A,EQ_WAND,A,황금 마법봉,Weapon,Wand,Mage,spritesheet_48x48_329,EXTRA_PROJECTILE_CHANCE,TRUE,73
+EQ_WAND_S,EQ_WAND,S,왕실 마법봉,Weapon,Wand,Mage,spritesheet_48x48_331,EXTRA_PROJECTILE_CHANCE,TRUE,74
+EQ_SHIELD_D,EQ_SHIELD,D,나무 방패,Offhand,Shield,Warrior,spritesheet_48x48_291,DAMAGE_REFLECT,TRUE,80
+EQ_SHIELD_C,EQ_SHIELD,C,철제 방패,Offhand,Shield,Warrior,spritesheet_48x48_292,DAMAGE_REFLECT,TRUE,81
+EQ_SHIELD_B,EQ_SHIELD,B,강철 방패,Offhand,Shield,Warrior,spritesheet_48x48_294,DAMAGE_REFLECT,TRUE,82
+EQ_SHIELD_A,EQ_SHIELD,A,미스릴 방패,Offhand,Shield,Warrior,spritesheet_48x48_293,DAMAGE_REFLECT,TRUE,83
+EQ_SHIELD_S,EQ_SHIELD,S,왕실 방패,Offhand,Shield,Warrior,spritesheet_48x48_295,DAMAGE_REFLECT,TRUE,84
+EQ_ARROW_D,EQ_ARROW,D,나무 화살,Offhand,Arrow,Archer,spritesheet_48x48_5,EXTRA_PIERCE_CHANCE,TRUE,90
+EQ_ARROW_C,EQ_ARROW,C,철촉 화살,Offhand,Arrow,Archer,spritesheet_48x48_9,EXTRA_PIERCE_CHANCE,TRUE,91
+EQ_ARROW_B,EQ_ARROW,B,강철 화살,Offhand,Arrow,Archer,spritesheet_48x48_7,EXTRA_PIERCE_CHANCE,TRUE,92
+EQ_ARROW_A,EQ_ARROW,A,미스릴 화살,Offhand,Arrow,Archer,spritesheet_48x48_6,EXTRA_PIERCE_CHANCE,TRUE,93
+EQ_ARROW_S,EQ_ARROW,S,왕실 화살,Offhand,Arrow,Archer,spritesheet_48x48_8,EXTRA_PIERCE_CHANCE,TRUE,94
+EQ_BOOK_D,EQ_BOOK,D,낡은 마법서,Offhand,MagicBook,Priest,spritesheet_48x48_303,HP_SHIELD_PERCENT,TRUE,100
+EQ_BOOK_C,EQ_BOOK,C,견습 마법서,Offhand,MagicBook,Priest,spritesheet_48x48_305,HP_SHIELD_PERCENT,TRUE,101
+EQ_BOOK_B,EQ_BOOK,B,고급 마법서,Offhand,MagicBook,Priest,spritesheet_48x48_304,HP_SHIELD_PERCENT,TRUE,102
+EQ_BOOK_A,EQ_BOOK,A,황금 마법서,Offhand,MagicBook,Priest,spritesheet_48x48_306,HP_SHIELD_PERCENT,TRUE,103
+EQ_BOOK_S,EQ_BOOK,S,왕실 마법서,Offhand,MagicBook,Priest,spritesheet_48x48_307,HP_SHIELD_PERCENT,TRUE,104
+EQ_ORB_D,EQ_ORB,D,유리 마법구,Offhand,MagicOrb,Mage,spritesheet_48x48_286,PROJECTILE_SIZE,TRUE,110
+EQ_ORB_C,EQ_ORB,C,수정 마법구,Offhand,MagicOrb,Mage,spritesheet_48x48_288,PROJECTILE_SIZE,TRUE,111
+EQ_ORB_B,EQ_ORB,B,푸른 마법구,Offhand,MagicOrb,Mage,spritesheet_48x48_287,PROJECTILE_SIZE,TRUE,112
+EQ_ORB_A,EQ_ORB,A,황금 마법구,Offhand,MagicOrb,Mage,spritesheet_48x48_289,PROJECTILE_SIZE,TRUE,113
+EQ_ORB_S,EQ_ORB,S,왕실 마법구,Offhand,MagicOrb,Mage,spritesheet_48x48_290,PROJECTILE_SIZE,TRUE,114
+EQ_GLOVES_D,EQ_GLOVES,D,가죽 장갑,Gloves,Gloves,All,spritesheet_48x48_171,ATTACK_HASTE,TRUE,120
+EQ_GLOVES_C,EQ_GLOVES,C,강철 장갑,Gloves,Gloves,All,spritesheet_48x48_172,ATTACK_HASTE,TRUE,121
+EQ_GLOVES_B,EQ_GLOVES,B,미스릴 장갑,Gloves,Gloves,All,spritesheet_48x48_173,ATTACK_HASTE,TRUE,122
+EQ_GLOVES_A,EQ_GLOVES,A,황금 장갑,Gloves,Gloves,All,spritesheet_48x48_174,ATTACK_HASTE,TRUE,123
+EQ_GLOVES_S,EQ_GLOVES,S,왕실 장갑,Gloves,Gloves,All,spritesheet_48x48_175,ATTACK_HASTE,TRUE,124
+EQ_BOOTS_D,EQ_BOOTS,D,가죽 장화,Boots,Boots,All,spritesheet_48x48_63,MOVE_HASTE,TRUE,130
+EQ_BOOTS_C,EQ_BOOTS,C,여행자 장화,Boots,Boots,All,spritesheet_48x48_64,MOVE_HASTE,TRUE,131
+EQ_BOOTS_B,EQ_BOOTS,B,미스릴 장화,Boots,Boots,All,spritesheet_48x48_65,MOVE_HASTE,TRUE,132
+EQ_BOOTS_A,EQ_BOOTS,A,황금 장화,Boots,Boots,All,spritesheet_48x48_66,MOVE_HASTE,TRUE,133
+EQ_BOOTS_S,EQ_BOOTS,S,왕실 장화,Boots,Boots,All,spritesheet_48x48_67,MOVE_HASTE,TRUE,134
+EQ_NECKLACE_D,EQ_NECKLACE,D,나무 목걸이,Necklace,Necklace,All,spritesheet_48x48_213,CRIT_CHANCE_HASTE,TRUE,140
+EQ_NECKLACE_C,EQ_NECKLACE,C,은 목걸이,Necklace,Necklace,All,spritesheet_48x48_214,CRIT_CHANCE_HASTE,TRUE,141
+EQ_NECKLACE_B,EQ_NECKLACE,B,수정 목걸이,Necklace,Necklace,All,spritesheet_48x48_215,CRIT_CHANCE_HASTE,TRUE,142
+EQ_NECKLACE_A,EQ_NECKLACE,A,황금 목걸이,Necklace,Necklace,All,spritesheet_48x48_216,CRIT_CHANCE_HASTE,TRUE,143
+EQ_NECKLACE_S,EQ_NECKLACE,S,왕실 목걸이,Necklace,Necklace,All,spritesheet_48x48_217,CRIT_CHANCE_HASTE,TRUE,144
+EQ_RING_D,EQ_RING,D,구리 반지,Ring,Ring,All,spritesheet_48x48_263,DODGE_CHANCE_HASTE,TRUE,150
+EQ_RING_C,EQ_RING,C,은 반지,Ring,Ring,All,spritesheet_48x48_264,DODGE_CHANCE_HASTE,TRUE,151
+EQ_RING_B,EQ_RING,B,수정 반지,Ring,Ring,All,spritesheet_48x48_265,DODGE_CHANCE_HASTE,TRUE,152
+EQ_RING_A,EQ_RING,A,황금 반지,Ring,Ring,All,spritesheet_48x48_266,DODGE_CHANCE_HASTE,TRUE,153
+EQ_RING_S,EQ_RING,S,왕실 반지,Ring,Ring,All,spritesheet_48x48_267,DODGE_CHANCE_HASTE,TRUE,154

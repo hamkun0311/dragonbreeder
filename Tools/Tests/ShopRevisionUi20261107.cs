@@ -1,0 +1,26 @@
+if(!EditorApplication.isPlaying||!DragonBreeder.Testing.OfflineUiSession.Enabled)throw new System.Exception("Offline Play required");
+var shop=UnityEngine.Object.FindFirstObjectByType<DragonBreeder.Lobby.ShopScreenController>();
+var session=DragonBreeder.Testing.OfflineUiSession.Instance;
+int checks=0;void Check(bool value,string reason){checks++;if(!value)throw new System.Exception(reason);}
+shop.Open();var label=shop.screen.transform.Find("Message/MessageText").GetComponent<TMPro.TMP_Text>();
+Check(label.text=="두근두근! 대박의 기운이 느껴져요!","Chest Message wrong");
+shop.SelectCategory(DragonBreeder.Lobby.ShopCategory.Lottery);Check(label.text=="두근두근! 대박의 기운이 느껴져요!","Lottery Message wrong");
+shop.RequestPurchase("lottery_bronze");var view=shop.receiptView;
+Check(view.lotteryProbability!=null&&view.lotteryProbability.text=="1등 1% · 2등 5% · 3등 30% · 4등 64%","Authored odds above ticket missing");
+Check(view.lotteryProbability.transform.parent==view.lotteryPanel.transform&&view.lotteryProbability.rectTransform.anchorMin.y==1&&view.lotteryProbability.rectTransform.anchoredPosition.y>0,"Odds label not above ticket");
+Check(!view.lotteryProbability.raycastTarget,"Odds label blocks scratching");
+Check(view.lotteryBackground!=null&&view.lotteryBackground.activeInHierarchy,"Gray lottery background missing");
+var background=view.lotteryBackground.GetComponent<UnityEngine.UI.Image>();Check(background.color==new Color(.35f,.35f,.35f,1)&&background.sprite==null,"Panel is not plain gray");
+Check(view.GetComponentsInChildren<TMPro.TMP_Text>(true).All(t=>t.color==Color.white),"Lottery text is not white");
+Check(view.lotteryPanel.GetComponent<UnityEngine.UI.Image>().color==Color.white,"Ticket art was tinted gray");
+view.scratch.Reveal();Check(label.text=="두근두근! 대박의 기운이 느껴져요!","Reveal overwrote greeting");
+shop.GetComponentsInChildren<DragonBreeder.Lobby.ForgeResultFeedback>(true).First().Stop();
+UnityEngine.ScreenCapture.CaptureScreenshot("Docs/ShopMenu/20261107_Revision/lottery-preview.png");
+var quest=UnityEngine.Object.FindFirstObjectByType<DragonBreeder.Lobby.QuestScreenController>();quest.Open();
+var slot=quest.GetComponentsInChildren<DragonBreeder.Lobby.QuestSlotView>(true).First();
+var state=new DragonBreeder.Backend.DragonBreederQuestSlot{unlocked=true,dragonId="offline-rate-fixture",hourlyGold=7200,productionSeconds=1800,accruedGold=3600};
+int before=session.Gold;slot.Render(0,state,null,quest,true,false,false);
+Check(slot.timer.text=="시간당 골드 7,200","Hourly rate divided into per-second value");Check(slot.gold.text=="3,600"&&session.Gold==before,"Rate rendering changed accumulated gold");
+state.dragonId=null;slot.Render(0,state,null,quest,true,false,false);Check(slot.timer.text=="시간당 골드 0","Empty slot shows stale hourly rate");
+System.IO.File.WriteAllText("Docs/ShopMenu/20261107_Revision/ui-validation.json",Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=true,checks}));
+return new{passed=true,checks};

@@ -1,0 +1,562 @@
+fileFormatVersion: 2
+guid: 42e53fedfe4f2434faad54eb719516e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6219464104846452049
+    second: earth_dragon_adult_happy_0
+  - first:
+      213: 8486112959082894669
+    second: earth_dragon_adult_happy_1
+  - first:
+      213: -6707651932936807763
+    second: earth_dragon_adult_happy_2
+  - first:
+      213: -5695888509107542921
+    second: earth_dragon_adult_happy_3
+  - first:
+      213: 8651710962371257855
+    second: earth_dragon_adult_happy_4
+  - first:
+      213: 6075234810075195646
+    second: earth_dragon_adult_happy_5
+  - first:
+      213: 6098821798117887844
+    second: earth_dragon_adult_happy_6
+  - first:
+      213: 4694806224160635873
+    second: earth_dragon_adult_happy_7
+  - first:
+      213: 7810131513391265296
+    second: earth_dragon_adult_happy_8
+  - first:
+      213: 3240507005391256115
+    second: earth_dragon_adult_happy_9
+  - first:
+      213: -4069670392127349754
+    second: earth_dragon_adult_happy_10
+  - first:
+      213: -6576788838436094362
+    second: earth_dragon_adult_happy_11
+  - first:
+      213: 8191794658308601491
+    second: earth_dragon_adult_happy_12
+  - first:
+      213: 8594629164062039703
+    second: earth_dragon_adult_happy_13
+  - first:
+      213: 7397776159765356125
+    second: earth_dragon_adult_happy_14
+  - first:
+      213: -5601759452100457485
+    second: earth_dragon_adult_happy_15
+  - first:
+      213: -2166633733124174769
+    second: earth_dragon_adult_happy_16
+  - first:
+      213: -8468609521993903463
+    second: earth_dragon_adult_happy_17
+  - first:
+      213: -3924430182379596719
+    second: earth_dragon_adult_happy_18
+  - first:
+      213: 2008291700810863977
+    second: earth_dragon_adult_happy_19
+  - first:
+      213: -5303436657674918377
+    second: earth_dragon_adult_happy_20
+  - first:
+      213: 8400469207131151652
+    second: earth_dragon_adult_happy_21
+  - first:
+      213: 1818380112603278739
+    second: earth_dragon_adult_happy_22
+  - first:
+      213: -8736482575052380701
+    second: earth_dragon_adult_happy_23
+  - first:
+      213: -3715168325999512115
+    second: earth_dragon_adult_happy_24
+  - first:
+      213: -7830630654751983066
+    second: earth_dragon_adult_happy_25
+  - first:
+      213: -4033472138235437906
+    second: earth_dragon_adult_happy_26
+  - first:
+      213: 1513408396098519364
+    second: earth_dragon_adult_happy_27
+  - first:
+      213: 2990674817950216155
+    second: earth_dragon_adult_happy_28
+  - first:
+      213: 793116645662640374
+    second: earth_dragon_adult_happy_29
+  - first:
+      213: 4296352965329718711
+    second: earth_dragon_adult_happy_30
+  - first:
+      213: 7694368455434671550
+    second: earth_dragon_adult_happy_31
+  - first:
+      213: 1798659911804205791
+    second: earth_dragon_adult_happy_32
+  - first:
+      213: -5247925566456917285
+    second: earth_dragon_adult_happy_33
+  - first:
+      213: -8433355289414036678
+    second: earth_dragon_adult_happy_34
+  - first:
+      213: -4071643327211295282
+    second: earth_dragon_adult_happy_35
+  - first:
+      213: 814808942222039287
+    second: earth_dragon_adult_happy_36
+  - first:
+      213: 6388922704716340640
+    second: earth_dragon_adult_happy_37
+  - first:
+      213: -3037145945355755063
+    second: earth_dragon_adult_happy_38
+  - first:
+      213: -9188935791723674455
+    second: earth_dragon_adult_happy_39
+  - first:
+      213: -6768301703685720654
+    second: earth_dragon_adult_happy_40
+  - first:
+      213: -8914990687674908698
+    second: earth_dragon_adult_happy_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1556aa6b6a9ff4650800000000000000
+      internalID: 6219464104846452049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4599f166cab4c570800000000000000
+      internalID: 8486112959082894669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daad65c0b12a9e2a0800000000000000
+      internalID: -6707651932936807763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7746a6e349324f0b0800000000000000
+      internalID: -5695888509107542921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5ed73184d011870800000000000000
+      internalID: 8651710962371257855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8ae9d2fd19f4450800000000000000
+      internalID: 6075234810075195646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fc939cc1e53a450800000000000000
+      internalID: 6098821798117887844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb3360036d472140800000000000000
+      internalID: 4694806224160635873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01635c84b39236c60800000000000000
+      internalID: 7810131513391265296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ab284d3f798fc20800000000000000
+      internalID: 3240507005391256115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c13542750a587c0800000000000000
+      internalID: -4069670392127349754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_adult_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e3342956d8ab4a0800000000000000
+      internalID: -6576788838436094362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      earth_dragon_adult_happy_0: 6219464104846452049
+      earth_dragon_adult_happy_1: 8486112959082894669
+      earth_dragon_adult_happy_10: -4069670392127349754
+      earth_dragon_adult_happy_11: -6576788838436094362
+      earth_dragon_adult_happy_12: 8191794658308601491
+      earth_dragon_adult_happy_13: 8594629164062039703
+      earth_dragon_adult_happy_14: 7397776159765356125
+      earth_dragon_adult_happy_15: -5601759452100457485
+      earth_dragon_adult_happy_16: -2166633733124174769
+      earth_dragon_adult_happy_17: -8468609521993903463
+      earth_dragon_adult_happy_18: -3924430182379596719
+      earth_dragon_adult_happy_19: 2008291700810863977
+      earth_dragon_adult_happy_2: -6707651932936807763
+      earth_dragon_adult_happy_20: -5303436657674918377
+      earth_dragon_adult_happy_21: 8400469207131151652
+      earth_dragon_adult_happy_22: 1818380112603278739
+      earth_dragon_adult_happy_23: -8736482575052380701
+      earth_dragon_adult_happy_24: -3715168325999512115
+      earth_dragon_adult_happy_25: -7830630654751983066
+      earth_dragon_adult_happy_26: -4033472138235437906
+      earth_dragon_adult_happy_27: 1513408396098519364
+      earth_dragon_adult_happy_28: 2990674817950216155
+      earth_dragon_adult_happy_29: 793116645662640374
+      earth_dragon_adult_happy_3: -5695888509107542921
+      earth_dragon_adult_happy_30: 4296352965329718711
+      earth_dragon_adult_happy_31: 7694368455434671550
+      earth_dragon_adult_happy_32: 1798659911804205791
+      earth_dragon_adult_happy_33: -5247925566456917285
+      earth_dragon_adult_happy_34: -8433355289414036678
+      earth_dragon_adult_happy_35: -4071643327211295282
+      earth_dragon_adult_happy_36: 814808942222039287
+      earth_dragon_adult_happy_37: 6388922704716340640
+      earth_dragon_adult_happy_38: -3037145945355755063
+      earth_dragon_adult_happy_39: -9188935791723674455
+      earth_dragon_adult_happy_4: 8651710962371257855
+      earth_dragon_adult_happy_40: -6768301703685720654
+      earth_dragon_adult_happy_41: -8914990687674908698
+      earth_dragon_adult_happy_5: 6075234810075195646
+      earth_dragon_adult_happy_6: 6098821798117887844
+      earth_dragon_adult_happy_7: 4694806224160635873
+      earth_dragon_adult_happy_8: 7810131513391265296
+      earth_dragon_adult_happy_9: 3240507005391256115
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

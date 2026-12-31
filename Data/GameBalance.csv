@@ -1,0 +1,21 @@
+key,value,valueType,unit,description
+CHARACTER_BASE_ATTACK,100,INT,attack,모든 클래스 공통 초기 공격력
+CHARACTER_BASE_HP,1000,INT,hp,모든 클래스 공통 초기 체력
+CHARACTER_BASE_ATTACK_INTERVAL,1.0,FLOAT,second,캐릭터 기본 공격 간격
+CHARACTER_MIN_ATTACK_INTERVAL,0.3,FLOAT,second,캐릭터 최소 공격 간격
+DRAGON_BASE_ATTACK_INTERVAL,3.0,FLOAT,second,드래곤 기본 공격 간격
+DRAGON_MIN_ATTACK_INTERVAL,0.5,FLOAT,second,드래곤 최소 공격 간격
+DRAGON_FREEZE_DURATION,3.0,FLOAT,second,얼음 속성 기본 공격 및 스킬 빙결 지속시간
+DRAGON_WATER_SLOW_PERCENT,30,FLOAT,percent,물 속성 기본 공격 및 물웅덩이 이동속도 감소율
+DRAGON_WIND_KNOCKBACK_DISTANCE,2.0,FLOAT,unity_unit,바람 속성 기본 공격 및 회오리 넉백 거리
+DRAGON_BASE_HP,1000,INT,hp,드래곤 레벨 1 기본 체력
+DRAGON_BASE_ATTACK,100,INT,attack,드래곤 레벨 1 기본 공격력
+DRAGON_SKILL_COOLDOWN,10.0,FLOAT,second,드래곤 속성 고유 스킬 공통 쿨타임
+MAX_MOVE_SPEED_MULTIPLIER,2.0,FLOAT,multiplier,기본 이동속도 대비 최대 2배; 2f를 배율로 해석
+SHIELD_AUTO_REGEN,FALSE,BOOL,boolean,전투 중 보호막 자동 재생 없음
+MAX_CRIT_CHANCE,100,FLOAT,percent,최종 치명타 확률 상한
+MAX_DODGE_CHANCE,75,FLOAT,percent,최종 회피 확률 상한
+MAX_EXTRA_PROJECTILES,30,INT,count,"마법봉 발동 시 추가 투사체 수 상한; min(강화레벨,30)"
+MAX_EXTRA_PIERCE,30,INT,count,"화살 발동 시 추가 관통 횟수 상한; min(강화레벨,30)"
+CHARACTER_TRAINING_PERCENT_PER_LEVEL,1,INT,percent,캐릭터 강화 1회당 초기 능력치 기준 선형 증가율
+CHARACTER_TRAINING_COST_GRADE,D,STRING,grade,캐릭터 강화 비용에 공용 참조할 드래곤 성장 등급; 강화 0단계는 드래곤 Lv.1에 대응

@@ -1,0 +1,982 @@
+fileFormatVersion: 2
+guid: c69e4d9abdf453e488fdfd266a8f9db6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7829041205198061017
+    second: earth_dragon_baby_happy_0
+  - first:
+      213: -7498841675094101168
+    second: earth_dragon_baby_happy_1
+  - first:
+      213: -7789778949552953821
+    second: earth_dragon_baby_happy_2
+  - first:
+      213: -429176581552982760
+    second: earth_dragon_baby_happy_3
+  - first:
+      213: 6214267805803006446
+    second: earth_dragon_baby_happy_4
+  - first:
+      213: 3916270952692522451
+    second: earth_dragon_baby_happy_5
+  - first:
+      213: 7998695274620054190
+    second: earth_dragon_baby_happy_6
+  - first:
+      213: -166886142618278236
+    second: earth_dragon_baby_happy_7
+  - first:
+      213: -5098929621525552556
+    second: earth_dragon_baby_happy_8
+  - first:
+      213: -4673652078948810537
+    second: earth_dragon_baby_happy_9
+  - first:
+      213: -1812307767676785106
+    second: earth_dragon_baby_happy_10
+  - first:
+      213: -4415361650595960669
+    second: earth_dragon_baby_happy_11
+  - first:
+      213: -3365240300232678799
+    second: earth_dragon_baby_happy_12
+  - first:
+      213: 3399077548340648713
+    second: earth_dragon_baby_happy_13
+  - first:
+      213: -2947460740559503775
+    second: earth_dragon_baby_happy_14
+  - first:
+      213: -1947047803376499561
+    second: earth_dragon_baby_happy_15
+  - first:
+      213: -4954512605067772252
+    second: earth_dragon_baby_happy_16
+  - first:
+      213: -2804074819742373313
+    second: earth_dragon_baby_happy_17
+  - first:
+      213: -5479666866751591704
+    second: earth_dragon_baby_happy_18
+  - first:
+      213: -996860125667672694
+    second: earth_dragon_baby_happy_19
+  - first:
+      213: 5884182320261465990
+    second: earth_dragon_baby_happy_20
+  - first:
+      213: 5774851492655088710
+    second: earth_dragon_baby_happy_21
+  - first:
+      213: -8132842408602633312
+    second: earth_dragon_baby_happy_22
+  - first:
+      213: -7715061642648753864
+    second: earth_dragon_baby_happy_23
+  - first:
+      213: 2094425239287632444
+    second: earth_dragon_baby_happy_24
+  - first:
+      213: 5613427516115199800
+    second: earth_dragon_baby_happy_25
+  - first:
+      213: -3496863750651526714
+    second: earth_dragon_baby_happy_26
+  - first:
+      213: 8942251099627810900
+    second: earth_dragon_baby_happy_27
+  - first:
+      213: -1132324147184292667
+    second: earth_dragon_baby_happy_28
+  - first:
+      213: -7850612723653497799
+    second: earth_dragon_baby_happy_29
+  - first:
+      213: -4653125820191469186
+    second: earth_dragon_baby_happy_30
+  - first:
+      213: -3067623973401669480
+    second: earth_dragon_baby_happy_31
+  - first:
+      213: 4475887193247711844
+    second: earth_dragon_baby_happy_32
+  - first:
+      213: 6476062629807861830
+    second: earth_dragon_baby_happy_33
+  - first:
+      213: -8535546299784308907
+    second: earth_dragon_baby_happy_34
+  - first:
+      213: 5642042019429614240
+    second: earth_dragon_baby_happy_35
+  - first:
+      213: 8540442289598037247
+    second: earth_dragon_baby_happy_36
+  - first:
+      213: 8854411704690642263
+    second: earth_dragon_baby_happy_37
+  - first:
+      213: 6035288030019598080
+    second: earth_dragon_baby_happy_38
+  - first:
+      213: 9088322196030590864
+    second: earth_dragon_baby_happy_39
+  - first:
+      213: -6770905576866632629
+    second: earth_dragon_baby_happy_40
+  - first:
+      213: -8189313082915867860
+    second: earth_dragon_baby_happy_41
+  - first:
+      213: 8124797704513388121
+    second: earth_dragon_baby_happy_42
+  - first:
+      213: -1503930337779370459
+    second: earth_dragon_baby_happy_43
+  - first:
+      213: 2815141830700725517
+    second: earth_dragon_baby_happy_44
+  - first:
+      213: 5214650466043389480
+    second: earth_dragon_baby_happy_45
+  - first:
+      213: -2929692096799284316
+    second: earth_dragon_baby_happy_46
+  - first:
+      213: -389882213988283513
+    second: earth_dragon_baby_happy_47
+  - first:
+      213: 7993800535898119478
+    second: earth_dragon_baby_happy_48
+  - first:
+      213: -3861195220765832812
+    second: earth_dragon_baby_happy_49
+  - first:
+      213: 4807650951018084818
+    second: earth_dragon_baby_happy_50
+  - first:
+      213: -2029660976250660221
+    second: earth_dragon_baby_happy_51
+  - first:
+      213: -7089645075112846999
+    second: earth_dragon_baby_happy_52
+  - first:
+      213: 2485086255340146335
+    second: earth_dragon_baby_happy_53
+  - first:
+      213: -2767832010912654427
+    second: earth_dragon_baby_happy_54
+  - first:
+      213: 572233598900433726
+    second: earth_dragon_baby_happy_55
+  - first:
+      213: 7379716006777431996
+    second: earth_dragon_baby_happy_56
+  - first:
+      213: -8749747043694651533
+    second: earth_dragon_baby_happy_57
+  - first:
+      213: 3308202669831682408
+    second: earth_dragon_baby_happy_58
+  - first:
+      213: 3398324631737131711
+    second: earth_dragon_baby_happy_59
+  - first:
+      213: -4646975689323714598
+    second: earth_dragon_baby_happy_60
+  - first:
+      213: 6142573408582644428
+    second: earth_dragon_baby_happy_61
+  - first:
+      213: -4224785472624156422
+    second: earth_dragon_baby_happy_62
+  - first:
+      213: -6388122745751049710
+    second: earth_dragon_baby_happy_63
+  - first:
+      213: -1252590447522057789
+    second: earth_dragon_baby_happy_64
+  - first:
+      213: 2634032553150347755
+    second: earth_dragon_baby_happy_65
+  - first:
+      213: -5624000597455315419
+    second: earth_dragon_baby_happy_66
+  - first:
+      213: 5311332144560805269
+    second: earth_dragon_baby_happy_67
+  - first:
+      213: 5174029177363438402
+    second: earth_dragon_baby_happy_68
+  - first:
+      213: 1950522125308757826
+    second: earth_dragon_baby_happy_69
+  - first:
+      213: 7215674855455086898
+    second: earth_dragon_baby_happy_70
+  - first:
+      213: -4054048171879379511
+    second: earth_dragon_baby_happy_71
+  - first:
+      213: 6240583402694284502
+    second: earth_dragon_baby_happy_72
+  - first:
+      213: -8046883397459405995
+    second: earth_dragon_baby_happy_73
+  - first:
+      213: 2838335965566674829
+    second: earth_dragon_baby_happy_74
+  - first:
+      213: -1155761717455909627
+    second: earth_dragon_baby_happy_75
+  - first:
+      213: 7852901990885133829
+    second: earth_dragon_baby_happy_76
+  - first:
+      213: 4873506515162292244
+    second: earth_dragon_baby_happy_77
+  - first:
+      213: 3403447388788898643
+    second: earth_dragon_baby_happy_78
+  - first:
+      213: -7813761855977775519
+    second: earth_dragon_baby_happy_79
+  - first:
+      213: 8689663018790249366
+    second: earth_dragon_baby_happy_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddf9bffe7756ac60800000000000000
+      internalID: 7829041205198061017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053fe112a33cee790800000000000000
+      internalID: -7498841675094101168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326a411415525e390800000000000000
+      internalID: -7789778949552953821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8153e964c224b0af0800000000000000
+      internalID: -429176581552982760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9c80015a38d3650800000000000000
+      internalID: 6214267805803006446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd1b63aea3695630800000000000000
+      internalID: 3916270952692522451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaae25e29f2110f60800000000000000
+      internalID: 7998695274620054190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a66d4fffe91fadf0800000000000000
+      internalID: -166886142618278236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452a0464686fc39b0800000000000000
+      internalID: -5098929621525552556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d08d7e323ad32fb0800000000000000
+      internalID: -4673652078948810537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ea1f3ffa369d6e0800000000000000
+      internalID: -1812307767676785106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8685de8fb79b2c0800000000000000
+      internalID: -4415361650595960669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1726dc8d6c34c41d0800000000000000
+      internalID: -3365240300232678799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b99d86503fb2f20800000000000000
+      internalID: 3399077548340648713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e7a81a2148817d0800000000000000
+      internalID: -2947460740559503775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7940a07b652baf4e0800000000000000
+      internalID: -1947047803376499561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae7dbb29090e3bb0800000000000000
+      internalID: -4954512605067772252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a63addecce519d0800000000000000
+      internalID: -2804074819742373313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea2bc7640054f3b0800000000000000
+      internalID: -5479666866751591704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8db3de4ff07a22f0800000000000000
+      internalID: -996860125667672694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68781d005a0d8a150800000000000000
+      internalID: 5884182320261465990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644475a06d4642050800000000000000
+      internalID: 5774851492655088710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abf1054be6522f80800000000000000
+      internalID: -8132842408602633312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_baby_happy_23
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839eda9ef489ee490800000000000000
+      internalID: -7715061642648753864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      earth_dragon_baby_happy_0: 7829041205198061017
+      earth_dragon_baby_happy_1: -7498841675094101168
+      earth_dragon_baby_happy_10: -1812307767676785106
+      earth_dragon_baby_happy_11: -4415361650595960669
+      earth_dragon_baby_happy_12: -3365240300232678799
+      earth_dragon_baby_happy_13: 3399077548340648713
+      earth_dragon_baby_happy_14: -2947460740559503775
+      earth_dragon_baby_happy_15: -1947047803376499561
+      earth_dragon_baby_happy_16: -4954512605067772252
+      earth_dragon_baby_happy_17: -2804074819742373313
+      earth_dragon_baby_happy_18: -5479666866751591704
+      earth_dragon_baby_happy_19: -996860125667672694
+      earth_dragon_baby_happy_2: -7789778949552953821
+      earth_dragon_baby_happy_20: 5884182320261465990
+      earth_dragon_baby_happy_21: 5774851492655088710
+      earth_dragon_baby_happy_22: -8132842408602633312
+      earth_dragon_baby_happy_23: -7715061642648753864
+      earth_dragon_baby_happy_24: 2094425239287632444
+      earth_dragon_baby_happy_25: 5613427516115199800
+      earth_dragon_baby_happy_26: -3496863750651526714
+      earth_dragon_baby_happy_27: 8942251099627810900
+      earth_dragon_baby_happy_28: -1132324147184292667
+      earth_dragon_baby_happy_29: -7850612723653497799
+      earth_dragon_baby_happy_3: -429176581552982760
+      earth_dragon_baby_happy_30: -4653125820191469186
+      earth_dragon_baby_happy_31: -3067623973401669480
+      earth_dragon_baby_happy_32: 4475887193247711844
+      earth_dragon_baby_happy_33: 6476062629807861830
+      earth_dragon_baby_happy_34: -8535546299784308907
+      earth_dragon_baby_happy_35: 5642042019429614240
+      earth_dragon_baby_happy_36: 8540442289598037247
+      earth_dragon_baby_happy_37: 8854411704690642263
+      earth_dragon_baby_happy_38: 6035288030019598080
+      earth_dragon_baby_happy_39: 9088322196030590864
+      earth_dragon_baby_happy_4: 6214267805803006446
+      earth_dragon_baby_happy_40: -6770905576866632629
+      earth_dragon_baby_happy_41: -8189313082915867860
+      earth_dragon_baby_happy_42: 8124797704513388121
+      earth_dragon_baby_happy_43: -1503930337779370459
+      earth_dragon_baby_happy_44: 2815141830700725517
+      earth_dragon_baby_happy_45: 5214650466043389480
+      earth_dragon_baby_happy_46: -2929692096799284316
+      earth_dragon_baby_happy_47: -389882213988283513
+      earth_dragon_baby_happy_48: 7993800535898119478
+      earth_dragon_baby_happy_49: -3861195220765832812
+      earth_dragon_baby_happy_5: 3916270952692522451
+      earth_dragon_baby_happy_50: 4807650951018084818
+      earth_dragon_baby_happy_51: -2029660976250660221
+      earth_dragon_baby_happy_52: -7089645075112846999
+      earth_dragon_baby_happy_53: 2485086255340146335
+      earth_dragon_baby_happy_54: -2767832010912654427
+      earth_dragon_baby_happy_55: 572233598900433726
+      earth_dragon_baby_happy_56: 7379716006777431996
+      earth_dragon_baby_happy_57: -8749747043694651533
+      earth_dragon_baby_happy_58: 3308202669831682408
+      earth_dragon_baby_happy_59: 3398324631737131711
+      earth_dragon_baby_happy_6: 7998695274620054190
+      earth_dragon_baby_happy_60: -4646975689323714598
+      earth_dragon_baby_happy_61: 6142573408582644428
+      earth_dragon_baby_happy_62: -4224785472624156422
+      earth_dragon_baby_happy_63: -6388122745751049710
+      earth_dragon_baby_happy_64: -1252590447522057789
+      earth_dragon_baby_happy_65: 2634032553150347755
+      earth_dragon_baby_happy_66: -5624000597455315419
+      earth_dragon_baby_happy_67: 5311332144560805269
+      earth_dragon_baby_happy_68: 5174029177363438402
+      earth_dragon_baby_happy_69: 1950522125308757826
+      earth_dragon_baby_happy_7: -166886142618278236
+      earth_dragon_baby_happy_70: 7215674855455086898
+      earth_dragon_baby_happy_71: -4054048171879379511
+      earth_dragon_baby_happy_72: 6240583402694284502
+      earth_dragon_baby_happy_73: -8046883397459405995
+      earth_dragon_baby_happy_74: 2838335965566674829
+      earth_dragon_baby_happy_75: -1155761717455909627
+      earth_dragon_baby_happy_76: 7852901990885133829
+      earth_dragon_baby_happy_77: 4873506515162292244
+      earth_dragon_baby_happy_78: 3403447388788898643
+      earth_dragon_baby_happy_79: -7813761855977775519
+      earth_dragon_baby_happy_8: -5098929621525552556
+      earth_dragon_baby_happy_80: 8689663018790249366
+      earth_dragon_baby_happy_9: -4673652078948810537
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

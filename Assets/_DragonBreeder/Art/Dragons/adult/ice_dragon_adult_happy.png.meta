@@ -1,0 +1,562 @@
+fileFormatVersion: 2
+guid: 7f74a3f4b3d2e2349aafdc693e4d3712
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7303594608627804352
+    second: ice_dragon_adult_happy_0
+  - first:
+      213: -6783822148957130753
+    second: ice_dragon_adult_happy_1
+  - first:
+      213: 2766384321688165876
+    second: ice_dragon_adult_happy_2
+  - first:
+      213: 6580766777112667934
+    second: ice_dragon_adult_happy_3
+  - first:
+      213: -183383892639026871
+    second: ice_dragon_adult_happy_4
+  - first:
+      213: 2144185744344403422
+    second: ice_dragon_adult_happy_5
+  - first:
+      213: 8791186689128172557
+    second: ice_dragon_adult_happy_6
+  - first:
+      213: -2724213687039694300
+    second: ice_dragon_adult_happy_7
+  - first:
+      213: 813871444092504956
+    second: ice_dragon_adult_happy_8
+  - first:
+      213: -3668048550110594439
+    second: ice_dragon_adult_happy_9
+  - first:
+      213: 850599371703957704
+    second: ice_dragon_adult_happy_10
+  - first:
+      213: 3056063757930111461
+    second: ice_dragon_adult_happy_11
+  - first:
+      213: -8248650526716873710
+    second: ice_dragon_adult_happy_12
+  - first:
+      213: -841300213440338287
+    second: ice_dragon_adult_happy_13
+  - first:
+      213: 1536369746355904507
+    second: ice_dragon_adult_happy_14
+  - first:
+      213: 5153981522451777666
+    second: ice_dragon_adult_happy_15
+  - first:
+      213: -4971585827255777532
+    second: ice_dragon_adult_happy_16
+  - first:
+      213: 8960274368146286212
+    second: ice_dragon_adult_happy_17
+  - first:
+      213: -5300301904364624133
+    second: ice_dragon_adult_happy_18
+  - first:
+      213: -2010183898461350790
+    second: ice_dragon_adult_happy_19
+  - first:
+      213: 4605128671487618822
+    second: ice_dragon_adult_happy_20
+  - first:
+      213: 779531404474570941
+    second: ice_dragon_adult_happy_21
+  - first:
+      213: -7069657886110532679
+    second: ice_dragon_adult_happy_22
+  - first:
+      213: 7646851038068983496
+    second: ice_dragon_adult_happy_23
+  - first:
+      213: -1584581611280428269
+    second: ice_dragon_adult_happy_24
+  - first:
+      213: 7613040997215987763
+    second: ice_dragon_adult_happy_25
+  - first:
+      213: 1319211460410591496
+    second: ice_dragon_adult_happy_26
+  - first:
+      213: -1195107485693995592
+    second: ice_dragon_adult_happy_27
+  - first:
+      213: 2661747106951102854
+    second: ice_dragon_adult_happy_28
+  - first:
+      213: 2021992590838338722
+    second: ice_dragon_adult_happy_29
+  - first:
+      213: 6388188035214529323
+    second: ice_dragon_adult_happy_30
+  - first:
+      213: -5690702307731334144
+    second: ice_dragon_adult_happy_31
+  - first:
+      213: -7005396097681997001
+    second: ice_dragon_adult_happy_32
+  - first:
+      213: 8599050394169028975
+    second: ice_dragon_adult_happy_33
+  - first:
+      213: 1100559735517772438
+    second: ice_dragon_adult_happy_34
+  - first:
+      213: -7903344124368551419
+    second: ice_dragon_adult_happy_35
+  - first:
+      213: 7843382418805369522
+    second: ice_dragon_adult_happy_36
+  - first:
+      213: 782974730693216459
+    second: ice_dragon_adult_happy_37
+  - first:
+      213: 9092332501302069694
+    second: ice_dragon_adult_happy_38
+  - first:
+      213: -2133855972920385358
+    second: ice_dragon_adult_happy_39
+  - first:
+      213: -4950936699751446741
+    second: ice_dragon_adult_happy_40
+  - first:
+      213: -6414140345923995118
+    second: ice_dragon_adult_happy_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8e7b6b9949b5560800000000000000
+      internalID: 7303594608627804352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffabff92b50bd1a0800000000000000
+      internalID: -6783822148957130753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fdde6632eb246620800000000000000
+      internalID: 2766384321688165876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e172e737484935b50800000000000000
+      internalID: 6580766777112667934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941f8bd325d747df0800000000000000
+      internalID: -183383892639026871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddca18f29da1cd10800000000000000
+      internalID: 2144185744344403422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c80af47b1900a70800000000000000
+      internalID: 8791186689128172557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42aedbbc516a13ad0800000000000000
+      internalID: -2724213687039694300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bc7fd24c37b4b00800000000000000
+      internalID: 813871444092504956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a75cf1749781dc0800000000000000
+      internalID: -3668048550110594439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8b5943f9fedcb00800000000000000
+      internalID: 850599371703957704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_dragon_adult_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1ae5ecbc1596a20800000000000000
+      internalID: 3056063757930111461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ice_dragon_adult_happy_0: 7303594608627804352
+      ice_dragon_adult_happy_1: -6783822148957130753
+      ice_dragon_adult_happy_10: 850599371703957704
+      ice_dragon_adult_happy_11: 3056063757930111461
+      ice_dragon_adult_happy_12: -8248650526716873710
+      ice_dragon_adult_happy_13: -841300213440338287
+      ice_dragon_adult_happy_14: 1536369746355904507
+      ice_dragon_adult_happy_15: 5153981522451777666
+      ice_dragon_adult_happy_16: -4971585827255777532
+      ice_dragon_adult_happy_17: 8960274368146286212
+      ice_dragon_adult_happy_18: -5300301904364624133
+      ice_dragon_adult_happy_19: -2010183898461350790
+      ice_dragon_adult_happy_2: 2766384321688165876
+      ice_dragon_adult_happy_20: 4605128671487618822
+      ice_dragon_adult_happy_21: 779531404474570941
+      ice_dragon_adult_happy_22: -7069657886110532679
+      ice_dragon_adult_happy_23: 7646851038068983496
+      ice_dragon_adult_happy_24: -1584581611280428269
+      ice_dragon_adult_happy_25: 7613040997215987763
+      ice_dragon_adult_happy_26: 1319211460410591496
+      ice_dragon_adult_happy_27: -1195107485693995592
+      ice_dragon_adult_happy_28: 2661747106951102854
+      ice_dragon_adult_happy_29: 2021992590838338722
+      ice_dragon_adult_happy_3: 6580766777112667934
+      ice_dragon_adult_happy_30: 6388188035214529323
+      ice_dragon_adult_happy_31: -5690702307731334144
+      ice_dragon_adult_happy_32: -7005396097681997001
+      ice_dragon_adult_happy_33: 8599050394169028975
+      ice_dragon_adult_happy_34: 1100559735517772438
+      ice_dragon_adult_happy_35: -7903344124368551419
+      ice_dragon_adult_happy_36: 7843382418805369522
+      ice_dragon_adult_happy_37: 782974730693216459
+      ice_dragon_adult_happy_38: 9092332501302069694
+      ice_dragon_adult_happy_39: -2133855972920385358
+      ice_dragon_adult_happy_4: -183383892639026871
+      ice_dragon_adult_happy_40: -4950936699751446741
+      ice_dragon_adult_happy_41: -6414140345923995118
+      ice_dragon_adult_happy_5: 2144185744344403422
+      ice_dragon_adult_happy_6: 8791186689128172557
+      ice_dragon_adult_happy_7: -2724213687039694300
+      ice_dragon_adult_happy_8: 813871444092504956
+      ice_dragon_adult_happy_9: -3668048550110594439
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

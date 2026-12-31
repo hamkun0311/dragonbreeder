@@ -1,0 +1,726 @@
+fileFormatVersion: 2
+guid: 4b921b0d6d2f5f243962e3dab48728a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2808684813601398114
+    second: earth_dragon_child_sleep_0
+  - first:
+      213: 7669452285858428670
+    second: earth_dragon_child_sleep_1
+  - first:
+      213: -7957458069133169568
+    second: earth_dragon_child_sleep_2
+  - first:
+      213: 1355025783202140437
+    second: earth_dragon_child_sleep_3
+  - first:
+      213: 8435042026573231232
+    second: earth_dragon_child_sleep_4
+  - first:
+      213: -2657595262074952109
+    second: earth_dragon_child_sleep_5
+  - first:
+      213: 2655286376356158973
+    second: earth_dragon_child_sleep_6
+  - first:
+      213: -8333714380768445746
+    second: earth_dragon_child_sleep_7
+  - first:
+      213: -1826121912068649771
+    second: earth_dragon_child_sleep_8
+  - first:
+      213: 597516908047086389
+    second: earth_dragon_child_sleep_9
+  - first:
+      213: -7384123391590378428
+    second: earth_dragon_child_sleep_10
+  - first:
+      213: 7335635983909828891
+    second: earth_dragon_child_sleep_11
+  - first:
+      213: 8694407540592039662
+    second: earth_dragon_child_sleep_12
+  - first:
+      213: -8586413203161183039
+    second: earth_dragon_child_sleep_13
+  - first:
+      213: 1076521699620900918
+    second: earth_dragon_child_sleep_14
+  - first:
+      213: 9091186431610462087
+    second: earth_dragon_child_sleep_15
+  - first:
+      213: -5866889942977613995
+    second: earth_dragon_child_sleep_16
+  - first:
+      213: -738496244206272935
+    second: earth_dragon_child_sleep_17
+  - first:
+      213: -1512433511952072845
+    second: earth_dragon_child_sleep_18
+  - first:
+      213: -2020804841705006763
+    second: earth_dragon_child_sleep_19
+  - first:
+      213: -1564716710537450795
+    second: earth_dragon_child_sleep_20
+  - first:
+      213: 8882745841295754094
+    second: earth_dragon_child_sleep_21
+  - first:
+      213: -3390870236116541363
+    second: earth_dragon_child_sleep_22
+  - first:
+      213: 7902302059575346922
+    second: earth_dragon_child_sleep_23
+  - first:
+      213: 5130051123309187794
+    second: earth_dragon_child_sleep_24
+  - first:
+      213: -3554695095489660617
+    second: earth_dragon_child_sleep_25
+  - first:
+      213: 1954819363802849645
+    second: earth_dragon_child_sleep_26
+  - first:
+      213: 6513895390636473352
+    second: earth_dragon_child_sleep_27
+  - first:
+      213: 2391552595110165783
+    second: earth_dragon_child_sleep_28
+  - first:
+      213: 3570265786037665021
+    second: earth_dragon_child_sleep_29
+  - first:
+      213: 3377095558659265399
+    second: earth_dragon_child_sleep_30
+  - first:
+      213: -3156989650830338668
+    second: earth_dragon_child_sleep_31
+  - first:
+      213: 6880379184815472823
+    second: earth_dragon_child_sleep_32
+  - first:
+      213: -7068997463511672110
+    second: earth_dragon_child_sleep_33
+  - first:
+      213: -7316074166121793165
+    second: earth_dragon_child_sleep_34
+  - first:
+      213: -8787567185989875849
+    second: earth_dragon_child_sleep_35
+  - first:
+      213: 9102664586598758574
+    second: earth_dragon_child_sleep_36
+  - first:
+      213: 375007114198428404
+    second: earth_dragon_child_sleep_37
+  - first:
+      213: -1557144379400430119
+    second: earth_dragon_child_sleep_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ddeb8f4f37af620800000000000000
+      internalID: 2808684813601398114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef63660383e5f6a60800000000000000
+      internalID: 7669452285858428670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c604aeb0e619190800000000000000
+      internalID: -7957458069133169568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511524545c40ec210800000000000000
+      internalID: 1355025783202140437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084736b480a4f0570800000000000000
+      internalID: 8435042026573231232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356e24f80335e1bd0800000000000000
+      internalID: -2657595262074952109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd94a714e879d420800000000000000
+      internalID: 2655286376356158973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca7bb2bce2b85c80800000000000000
+      internalID: -8333714380768445746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc4792dbcf48a6e0800000000000000
+      internalID: -1826121912068649771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533bf6b467eca4800800000000000000
+      internalID: 597516908047086389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4445a9ae5e2568990800000000000000
+      internalID: -7384123391590378428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19b48ebf0a6dc560800000000000000
+      internalID: 7335635983909828891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6577dd79db8a870800000000000000
+      internalID: 8694407540592039662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc8ada3faee6d880800000000000000
+      internalID: -8586413203161183039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63057ea38c290fe00800000000000000
+      internalID: 1076521699620900918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_15
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f1ef274e16a2e70800000000000000
+      internalID: 9091186431610462087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fe1845eae949ea0800000000000000
+      internalID: -5866889942977613995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_17
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95eff10249550c5f0800000000000000
+      internalID: -738496244206272935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f33bdebb1c20be0800000000000000
+      internalID: -1512433511952072845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: earth_dragon_child_sleep_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55998c104b8a4f3e0800000000000000
+      internalID: -2020804841705006763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      earth_dragon_child_sleep_0: 2808684813601398114
+      earth_dragon_child_sleep_1: 7669452285858428670
+      earth_dragon_child_sleep_10: -7384123391590378428
+      earth_dragon_child_sleep_11: 7335635983909828891
+      earth_dragon_child_sleep_12: 8694407540592039662
+      earth_dragon_child_sleep_13: -8586413203161183039
+      earth_dragon_child_sleep_14: 1076521699620900918
+      earth_dragon_child_sleep_15: 9091186431610462087
+      earth_dragon_child_sleep_16: -5866889942977613995
+      earth_dragon_child_sleep_17: -738496244206272935
+      earth_dragon_child_sleep_18: -1512433511952072845
+      earth_dragon_child_sleep_19: -2020804841705006763
+      earth_dragon_child_sleep_2: -7957458069133169568
+      earth_dragon_child_sleep_20: -1564716710537450795
+      earth_dragon_child_sleep_21: 8882745841295754094
+      earth_dragon_child_sleep_22: -3390870236116541363
+      earth_dragon_child_sleep_23: 7902302059575346922
+      earth_dragon_child_sleep_24: 5130051123309187794
+      earth_dragon_child_sleep_25: -3554695095489660617
+      earth_dragon_child_sleep_26: 1954819363802849645
+      earth_dragon_child_sleep_27: 6513895390636473352
+      earth_dragon_child_sleep_28: 2391552595110165783
+      earth_dragon_child_sleep_29: 3570265786037665021
+      earth_dragon_child_sleep_3: 1355025783202140437
+      earth_dragon_child_sleep_30: 3377095558659265399
+      earth_dragon_child_sleep_31: -3156989650830338668
+      earth_dragon_child_sleep_32: 6880379184815472823
+      earth_dragon_child_sleep_33: -7068997463511672110
+      earth_dragon_child_sleep_34: -7316074166121793165
+      earth_dragon_child_sleep_35: -8787567185989875849
+      earth_dragon_child_sleep_36: 9102664586598758574
+      earth_dragon_child_sleep_37: 375007114198428404
+      earth_dragon_child_sleep_38: -1557144379400430119
+      earth_dragon_child_sleep_4: 8435042026573231232
+      earth_dragon_child_sleep_5: -2657595262074952109
+      earth_dragon_child_sleep_6: 2655286376356158973
+      earth_dragon_child_sleep_7: -8333714380768445746
+      earth_dragon_child_sleep_8: -1826121912068649771
+      earth_dragon_child_sleep_9: 597516908047086389
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

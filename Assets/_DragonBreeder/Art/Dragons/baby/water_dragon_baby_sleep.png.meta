@@ -1,0 +1,582 @@
+fileFormatVersion: 2
+guid: ea2a17763648966418af18c7fac266f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4901635453179485288
+    second: water_dragon_baby_sleep_0
+  - first:
+      213: -8632369272829999720
+    second: water_dragon_baby_sleep_1
+  - first:
+      213: -2915847318523205339
+    second: water_dragon_baby_sleep_2
+  - first:
+      213: 7683151955073554435
+    second: water_dragon_baby_sleep_3
+  - first:
+      213: 562988991569757052
+    second: water_dragon_baby_sleep_4
+  - first:
+      213: -6298541708928464049
+    second: water_dragon_baby_sleep_5
+  - first:
+      213: -6442403621500600901
+    second: water_dragon_baby_sleep_6
+  - first:
+      213: -2239031355427642213
+    second: water_dragon_baby_sleep_7
+  - first:
+      213: 8266317891647607147
+    second: water_dragon_baby_sleep_8
+  - first:
+      213: 1629022507347154302
+    second: water_dragon_baby_sleep_9
+  - first:
+      213: 7627323422736802827
+    second: water_dragon_baby_sleep_10
+  - first:
+      213: -3305898153040091600
+    second: water_dragon_baby_sleep_11
+  - first:
+      213: -4931679579756307141
+    second: water_dragon_baby_sleep_12
+  - first:
+      213: 1705404662194757731
+    second: water_dragon_baby_sleep_13
+  - first:
+      213: -539568598063272359
+    second: water_dragon_baby_sleep_14
+  - first:
+      213: 3404752635782300285
+    second: water_dragon_baby_sleep_15
+  - first:
+      213: 2497927618063997620
+    second: water_dragon_baby_sleep_16
+  - first:
+      213: -4834568386083711984
+    second: water_dragon_baby_sleep_17
+  - first:
+      213: 792213951021656798
+    second: water_dragon_baby_sleep_18
+  - first:
+      213: -512460124118811467
+    second: water_dragon_baby_sleep_19
+  - first:
+      213: 8644228175432106802
+    second: water_dragon_baby_sleep_20
+  - first:
+      213: -9111752340758390910
+    second: water_dragon_baby_sleep_21
+  - first:
+      213: 3780938844724542966
+    second: water_dragon_baby_sleep_22
+  - first:
+      213: -5377154811579011907
+    second: water_dragon_baby_sleep_23
+  - first:
+      213: 773524979345578023
+    second: water_dragon_baby_sleep_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c5935897b160440800000000000000
+      internalID: 4901635453179485288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89588f2f1e9a33880800000000000000
+      internalID: -8632369272829999720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52926280054d887d0800000000000000
+      internalID: -2915847318523205339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308d18dfef900aa60800000000000000
+      internalID: 7683151955073554435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7388f6418320d700800000000000000
+      internalID: 562988991569757052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b4654dfa51798a0800000000000000
+      internalID: -6298541708928464049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd34c02a0cf796a0800000000000000
+      internalID: -6442403621500600901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9426ca58dc5de0e0800000000000000
+      internalID: -2239031355427642213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b619c1c535cd7b270800000000000000
+      internalID: 8266317891647607147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e751b89e6537b9610800000000000000
+      internalID: 1629022507347154302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b046e3fdd32b9d960800000000000000
+      internalID: 7627323422736802827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036ec6c25271f12d0800000000000000
+      internalID: -3305898153040091600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dd3962d872f8bb0800000000000000
+      internalID: -4931679579756307141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_13
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360e9603180daa710800000000000000
+      internalID: 1705404662194757731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95eab7408311388f0800000000000000
+      internalID: -539568598063272359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_baby_sleep_15
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7201ebab7c104f20800000000000000
+      internalID: 3404752635782300285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      water_dragon_baby_sleep_0: 4901635453179485288
+      water_dragon_baby_sleep_1: -8632369272829999720
+      water_dragon_baby_sleep_10: 7627323422736802827
+      water_dragon_baby_sleep_11: -3305898153040091600
+      water_dragon_baby_sleep_12: -4931679579756307141
+      water_dragon_baby_sleep_13: 1705404662194757731
+      water_dragon_baby_sleep_14: -539568598063272359
+      water_dragon_baby_sleep_15: 3404752635782300285
+      water_dragon_baby_sleep_16: 2497927618063997620
+      water_dragon_baby_sleep_17: -4834568386083711984
+      water_dragon_baby_sleep_18: 792213951021656798
+      water_dragon_baby_sleep_19: -512460124118811467
+      water_dragon_baby_sleep_2: -2915847318523205339
+      water_dragon_baby_sleep_20: 8644228175432106802
+      water_dragon_baby_sleep_21: -9111752340758390910
+      water_dragon_baby_sleep_22: 3780938844724542966
+      water_dragon_baby_sleep_23: -5377154811579011907
+      water_dragon_baby_sleep_24: 773524979345578023
+      water_dragon_baby_sleep_3: 7683151955073554435
+      water_dragon_baby_sleep_4: 562988991569757052
+      water_dragon_baby_sleep_5: -6298541708928464049
+      water_dragon_baby_sleep_6: -6442403621500600901
+      water_dragon_baby_sleep_7: -2239031355427642213
+      water_dragon_baby_sleep_8: 8266317891647607147
+      water_dragon_baby_sleep_9: 1629022507347154302
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

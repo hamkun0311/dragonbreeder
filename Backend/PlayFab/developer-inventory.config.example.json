@@ -1,0 +1,5 @@
+{
+  "enabled": false,
+  "allowedPlayFabIds": ["REPLACE_WITH_TEST_ACCOUNT_PLAYFAB_ID"],
+  "maxItemsPerRequest": 100
+}

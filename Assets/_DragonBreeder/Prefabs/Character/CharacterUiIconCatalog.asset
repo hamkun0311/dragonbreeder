@@ -1,0 +1,350 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96dc9932cde8ddb4f9d90cc50c1683e7, type: 3}
+  m_Name: CharacterUiIconCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBreeder.Lobby.CharacterUiIconCatalog
+  equipment:
+  - id: EQ_HELMET_D
+    iconId: spritesheet_48x48_187
+    sprite: {fileID: 1299788325, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HELMET_C
+    iconId: spritesheet_48x48_188
+    sprite: {fileID: -1929852127, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HELMET_B
+    iconId: spritesheet_48x48_189
+    sprite: {fileID: 759412369, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HELMET_A
+    iconId: spritesheet_48x48_190
+    sprite: {fileID: 697258303, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HELMET_S
+    iconId: spritesheet_48x48_191
+    sprite: {fileID: -212810509, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HAT_D
+    iconId: spritesheet_48x48_176
+    sprite: {fileID: -2119952401, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HAT_C
+    iconId: spritesheet_48x48_181
+    sprite: {fileID: -683267810, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HAT_B
+    iconId: spritesheet_48x48_178
+    sprite: {fileID: 1362557211, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HAT_A
+    iconId: spritesheet_48x48_179
+    sprite: {fileID: -673414574, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_HAT_S
+    iconId: spritesheet_48x48_180
+    sprite: {fileID: -1053756555, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARMOR_D
+    iconId: spritesheet_48x48_0
+    sprite: {fileID: 5648453489881498597, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARMOR_C
+    iconId: spritesheet_48x48_1
+    sprite: {fileID: -719184700983608576, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARMOR_B
+    iconId: spritesheet_48x48_2
+    sprite: {fileID: 520317504274953711, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARMOR_A
+    iconId: spritesheet_48x48_3
+    sprite: {fileID: -7251540728845445089, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARMOR_S
+    iconId: spritesheet_48x48_4
+    sprite: {fileID: 8232034954046805582, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SWORD_D
+    iconId: spritesheet_48x48_339
+    sprite: {fileID: -22427408, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SWORD_C
+    iconId: spritesheet_48x48_340
+    sprite: {fileID: -1190219502, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SWORD_B
+    iconId: spritesheet_48x48_341
+    sprite: {fileID: 1269513275, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SWORD_A
+    iconId: spritesheet_48x48_342
+    sprite: {fileID: 1658585128, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SWORD_S
+    iconId: spritesheet_48x48_343
+    sprite: {fileID: -1784707142, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOW_D
+    iconId: spritesheet_48x48_73
+    sprite: {fileID: 6932413231987278322, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOW_C
+    iconId: spritesheet_48x48_74
+    sprite: {fileID: 5342036283239957840, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOW_B
+    iconId: spritesheet_48x48_75
+    sprite: {fileID: 6110605635642496535, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOW_A
+    iconId: spritesheet_48x48_76
+    sprite: {fileID: 3519472335505022441, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOW_S
+    iconId: spritesheet_48x48_77
+    sprite: {fileID: 4752494571037114548, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_STAFF_D
+    iconId: spritesheet_48x48_323
+    sprite: {fileID: 1925970955, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_STAFF_C
+    iconId: spritesheet_48x48_324
+    sprite: {fileID: 844022026, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_STAFF_B
+    iconId: spritesheet_48x48_325
+    sprite: {fileID: 2072363413, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_STAFF_A
+    iconId: spritesheet_48x48_326
+    sprite: {fileID: -1647881943, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_STAFF_S
+    iconId: spritesheet_48x48_327
+    sprite: {fileID: 192324554, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_WAND_D
+    iconId: spritesheet_48x48_328
+    sprite: {fileID: 718463711, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_WAND_C
+    iconId: spritesheet_48x48_332
+    sprite: {fileID: -626447625, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_WAND_B
+    iconId: spritesheet_48x48_330
+    sprite: {fileID: 1356474281, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_WAND_A
+    iconId: spritesheet_48x48_329
+    sprite: {fileID: -1247749733, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_WAND_S
+    iconId: spritesheet_48x48_331
+    sprite: {fileID: -838724271, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SHIELD_D
+    iconId: spritesheet_48x48_291
+    sprite: {fileID: 1269914257, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SHIELD_C
+    iconId: spritesheet_48x48_292
+    sprite: {fileID: -1912335407, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SHIELD_B
+    iconId: spritesheet_48x48_294
+    sprite: {fileID: 981498705, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SHIELD_A
+    iconId: spritesheet_48x48_293
+    sprite: {fileID: -1432871326, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_SHIELD_S
+    iconId: spritesheet_48x48_295
+    sprite: {fileID: 1479700876, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARROW_D
+    iconId: spritesheet_48x48_5
+    sprite: {fileID: -5598754535464297250, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARROW_C
+    iconId: spritesheet_48x48_9
+    sprite: {fileID: 2488329122697786523, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARROW_B
+    iconId: spritesheet_48x48_7
+    sprite: {fileID: -2144626307009362942, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARROW_A
+    iconId: spritesheet_48x48_6
+    sprite: {fileID: 6327811792688339965, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ARROW_S
+    iconId: spritesheet_48x48_8
+    sprite: {fileID: -8459509684728299004, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOK_D
+    iconId: spritesheet_48x48_303
+    sprite: {fileID: 1757979881, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOK_C
+    iconId: spritesheet_48x48_305
+    sprite: {fileID: -1229628506, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOK_B
+    iconId: spritesheet_48x48_304
+    sprite: {fileID: -1338497901, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOK_A
+    iconId: spritesheet_48x48_306
+    sprite: {fileID: -1637301968, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOK_S
+    iconId: spritesheet_48x48_307
+    sprite: {fileID: -749058320, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ORB_D
+    iconId: spritesheet_48x48_286
+    sprite: {fileID: 272859641, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ORB_C
+    iconId: spritesheet_48x48_288
+    sprite: {fileID: -847080428, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ORB_B
+    iconId: spritesheet_48x48_287
+    sprite: {fileID: -1996186072, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ORB_A
+    iconId: spritesheet_48x48_289
+    sprite: {fileID: 771607913, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_ORB_S
+    iconId: spritesheet_48x48_290
+    sprite: {fileID: -1025899127, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_GLOVES_D
+    iconId: spritesheet_48x48_171
+    sprite: {fileID: -785692976, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_GLOVES_C
+    iconId: spritesheet_48x48_172
+    sprite: {fileID: -307512347, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_GLOVES_B
+    iconId: spritesheet_48x48_173
+    sprite: {fileID: 1593713347, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_GLOVES_A
+    iconId: spritesheet_48x48_174
+    sprite: {fileID: 609330062, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_GLOVES_S
+    iconId: spritesheet_48x48_175
+    sprite: {fileID: -531807492, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOTS_D
+    iconId: spritesheet_48x48_63
+    sprite: {fileID: 526621378034876639, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOTS_C
+    iconId: spritesheet_48x48_64
+    sprite: {fileID: -2450650125861534846, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOTS_B
+    iconId: spritesheet_48x48_65
+    sprite: {fileID: -3869671342528437585, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOTS_A
+    iconId: spritesheet_48x48_66
+    sprite: {fileID: -5365735751434911118, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_BOOTS_S
+    iconId: spritesheet_48x48_67
+    sprite: {fileID: -3326666040263549333, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_NECKLACE_D
+    iconId: spritesheet_48x48_213
+    sprite: {fileID: -463712844, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_NECKLACE_C
+    iconId: spritesheet_48x48_214
+    sprite: {fileID: 2028265465, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_NECKLACE_B
+    iconId: spritesheet_48x48_215
+    sprite: {fileID: -527172648, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_NECKLACE_A
+    iconId: spritesheet_48x48_216
+    sprite: {fileID: -399058368, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_NECKLACE_S
+    iconId: spritesheet_48x48_217
+    sprite: {fileID: -505948959, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_RING_D
+    iconId: spritesheet_48x48_263
+    sprite: {fileID: 328513457, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_RING_C
+    iconId: spritesheet_48x48_264
+    sprite: {fileID: 1970729920, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_RING_B
+    iconId: spritesheet_48x48_265
+    sprite: {fileID: -640832348, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_RING_A
+    iconId: spritesheet_48x48_266
+    sprite: {fileID: -333222601, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: EQ_RING_S
+    iconId: spritesheet_48x48_267
+    sprite: {fileID: -1273409060, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  dragons:
+  - id: fire_baby
+    iconId: dragon_slot_sheet_0
+    sprite: {fileID: -7380807179886817094, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: fire_child
+    iconId: dragon_slot_sheet_1
+    sprite: {fileID: -4500352111409814414, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: fire_adult
+    iconId: dragon_slot_sheet_2
+    sprite: {fileID: 7501820253851317401, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: ice_baby
+    iconId: dragon_slot_sheet_3
+    sprite: {fileID: -5323552865899933307, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: ice_child
+    iconId: dragon_slot_sheet_4
+    sprite: {fileID: -8379645032370107133, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: ice_adult
+    iconId: dragon_slot_sheet_5
+    sprite: {fileID: 8029639114559962253, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: thunder_baby
+    iconId: dragon_slot_sheet_6
+    sprite: {fileID: 1067096065853983936, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: thunder_child
+    iconId: dragon_slot_sheet_7
+    sprite: {fileID: -7266977680374097480, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: thunder_adult
+    iconId: dragon_slot_sheet_8
+    sprite: {fileID: 8794265360315323822, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: gold_baby
+    iconId: dragon_slot_sheet_9
+    sprite: {fileID: -6373073248066159688, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: gold_child
+    iconId: dragon_slot_sheet_10
+    sprite: {fileID: 8869959177689493469, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: gold_adult
+    iconId: dragon_slot_sheet_11
+    sprite: {fileID: -2131611631, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: wind_baby
+    iconId: dragon_slot_sheet_12
+    sprite: {fileID: -1605502276, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: wind_child
+    iconId: dragon_slot_sheet_13
+    sprite: {fileID: -1322018377, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: wind_adult
+    iconId: dragon_slot_sheet_14
+    sprite: {fileID: 1213736639, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: water_baby
+    iconId: dragon_slot_sheet_15
+    sprite: {fileID: 779151827, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: water_child
+    iconId: dragon_slot_sheet_16
+    sprite: {fileID: 36966296, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: water_adult
+    iconId: dragon_slot_sheet_17
+    sprite: {fileID: 769703712, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: earth_baby
+    iconId: dragon_slot_sheet_18
+    sprite: {fileID: -1555392822, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: earth_child
+    iconId: dragon_slot_sheet_19
+    sprite: {fileID: -1415063995, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: earth_adult
+    iconId: dragon_slot_sheet_20
+    sprite: {fileID: -1107526697, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: dark_baby
+    iconId: dragon_slot_sheet_21
+    sprite: {fileID: -1827102372, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: dark_child
+    iconId: dragon_slot_sheet_22
+    sprite: {fileID: 93563044, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: dark_adult
+    iconId: dragon_slot_sheet_23
+    sprite: {fileID: -865852571, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: silver_baby
+    iconId: dragon_slot_sheet_24
+    sprite: {fileID: 668668367, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: silver_child
+    iconId: dragon_slot_sheet_25
+    sprite: {fileID: 954209643, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: silver_adult
+    iconId: dragon_slot_sheet_26
+    sprite: {fileID: -1736914005, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: fog_baby
+    iconId: dragon_slot_sheet_27
+    sprite: {fileID: -660448418, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: fog_child
+    iconId: dragon_slot_sheet_28
+    sprite: {fileID: 647162451, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: fog_adult
+    iconId: dragon_slot_sheet_29
+    sprite: {fileID: 1496786563, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: time_baby
+    iconId: dragon_slot_sheet_30
+    sprite: {fileID: 1685999310, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: time_child
+    iconId: dragon_slot_sheet_31
+    sprite: {fileID: 1721914141, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  - id: time_adult
+    iconId: dragon_slot_sheet_32
+    sprite: {fileID: -956972605, guid: 956e6af47bd01414285d9ce9ee29ed2e, type: 3}
+  mineralD: {fileID: -1630825004, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  mineralC: {fileID: -1663719751, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  mineralB: {fileID: -1226446317, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  mineralA: {fileID: 1578780811, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  mineralS: {fileID: -1671323408, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  eggD: {fileID: -6601691336363857274, guid: 8f76955f5d18c064d8c526672a7acc57, type: 3}
+  eggC: {fileID: -4987337320017983735, guid: 185322b7f44914744b278f4ad8326e40, type: 3}
+  eggB: {fileID: -6429493399158520243, guid: 9c00f251353b0e649aa84a8a2fb4df5d, type: 3}
+  eggA: {fileID: -8923911374754931897, guid: 62520e21f656f1343b0457a86f31f41a, type: 3}
+  eggS: {fileID: 6358040702757662528, guid: 1316fdcf7f6436e4aa6e4a6bf7002a70, type: 3}

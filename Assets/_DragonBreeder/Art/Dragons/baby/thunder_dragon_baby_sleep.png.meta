@@ -1,0 +1,582 @@
+fileFormatVersion: 2
+guid: 4de4c61d113d7c74b9f7d28dbd5aa368
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7377759409829888240
+    second: thunder_dragon_baby_sleep_0
+  - first:
+      213: -7889767491607360790
+    second: thunder_dragon_baby_sleep_1
+  - first:
+      213: 3033104534599612778
+    second: thunder_dragon_baby_sleep_2
+  - first:
+      213: -5142103328743626021
+    second: thunder_dragon_baby_sleep_3
+  - first:
+      213: -8130546333491223207
+    second: thunder_dragon_baby_sleep_4
+  - first:
+      213: -4540886266755046074
+    second: thunder_dragon_baby_sleep_5
+  - first:
+      213: 2357785180659375747
+    second: thunder_dragon_baby_sleep_6
+  - first:
+      213: 169167100826609073
+    second: thunder_dragon_baby_sleep_7
+  - first:
+      213: -2714412409691488196
+    second: thunder_dragon_baby_sleep_8
+  - first:
+      213: -4180823078442021953
+    second: thunder_dragon_baby_sleep_9
+  - first:
+      213: 7602872079563042996
+    second: thunder_dragon_baby_sleep_10
+  - first:
+      213: 2194516859295364858
+    second: thunder_dragon_baby_sleep_11
+  - first:
+      213: -1273458083022473503
+    second: thunder_dragon_baby_sleep_12
+  - first:
+      213: 8418116862800538370
+    second: thunder_dragon_baby_sleep_13
+  - first:
+      213: 2766418613750260739
+    second: thunder_dragon_baby_sleep_14
+  - first:
+      213: 7561678753943339047
+    second: thunder_dragon_baby_sleep_15
+  - first:
+      213: -4608676185074384085
+    second: thunder_dragon_baby_sleep_16
+  - first:
+      213: -3926676130756317134
+    second: thunder_dragon_baby_sleep_17
+  - first:
+      213: 5793100737153142374
+    second: thunder_dragon_baby_sleep_18
+  - first:
+      213: -8355949062241015489
+    second: thunder_dragon_baby_sleep_19
+  - first:
+      213: -8200766221726189167
+    second: thunder_dragon_baby_sleep_20
+  - first:
+      213: -8287601045661313731
+    second: thunder_dragon_baby_sleep_21
+  - first:
+      213: 8210952288481574586
+    second: thunder_dragon_baby_sleep_22
+  - first:
+      213: -7702577036853975224
+    second: thunder_dragon_baby_sleep_23
+  - first:
+      213: 1910738098419790027
+    second: thunder_dragon_baby_sleep_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0c43d1811136660800000000000000
+      internalID: 7377759409829888240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea8156a44ae18290800000000000000
+      internalID: -7889767491607360790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69bf6f0180c71a20800000000000000
+      internalID: 3033104534599612778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdae1eb344493a8b0800000000000000
+      internalID: -5142103328743626021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955a66aef2f7a2f80800000000000000
+      internalID: -8130546333491223207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645ad90cff78bf0c0800000000000000
+      internalID: -4540886266755046074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ed1e5312988b020800000000000000
+      internalID: 2357785180659375747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5e378f490095200800000000000000
+      internalID: 169167100826609073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c304d628b48745ad0800000000000000
+      internalID: -2714412409691488196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_9
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb45b4af8bbaf5c0800000000000000
+      internalID: -4180823078442021953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b03717efd3d28960800000000000000
+      internalID: 7602872079563042996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6f7ebd47d747e10800000000000000
+      internalID: 2194516859295364858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6781dde94c35ee0800000000000000
+      internalID: -1273458083022473503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_13
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ba3f48fa823d470800000000000000
+      internalID: 8418116862800538370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304ec94721b446620800000000000000
+      internalID: 2766418613750260739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: thunder_dragon_baby_sleep_15
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720496263ca70f860800000000000000
+      internalID: 7561678753943339047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      thunder_dragon_baby_sleep_0: 7377759409829888240
+      thunder_dragon_baby_sleep_1: -7889767491607360790
+      thunder_dragon_baby_sleep_10: 7602872079563042996
+      thunder_dragon_baby_sleep_11: 2194516859295364858
+      thunder_dragon_baby_sleep_12: -1273458083022473503
+      thunder_dragon_baby_sleep_13: 8418116862800538370
+      thunder_dragon_baby_sleep_14: 2766418613750260739
+      thunder_dragon_baby_sleep_15: 7561678753943339047
+      thunder_dragon_baby_sleep_16: -4608676185074384085
+      thunder_dragon_baby_sleep_17: -3926676130756317134
+      thunder_dragon_baby_sleep_18: 5793100737153142374
+      thunder_dragon_baby_sleep_19: -8355949062241015489
+      thunder_dragon_baby_sleep_2: 3033104534599612778
+      thunder_dragon_baby_sleep_20: -8200766221726189167
+      thunder_dragon_baby_sleep_21: -8287601045661313731
+      thunder_dragon_baby_sleep_22: 8210952288481574586
+      thunder_dragon_baby_sleep_23: -7702577036853975224
+      thunder_dragon_baby_sleep_24: 1910738098419790027
+      thunder_dragon_baby_sleep_3: -5142103328743626021
+      thunder_dragon_baby_sleep_4: -8130546333491223207
+      thunder_dragon_baby_sleep_5: -4540886266755046074
+      thunder_dragon_baby_sleep_6: 2357785180659375747
+      thunder_dragon_baby_sleep_7: 169167100826609073
+      thunder_dragon_baby_sleep_8: -2714412409691488196
+      thunder_dragon_baby_sleep_9: -4180823078442021953
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

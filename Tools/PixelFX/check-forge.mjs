@@ -1,0 +1,3 @@
+import {renderFrames} from './vendor/tools/lib/fxlib.mjs';
+import assert from 'node:assert/strict';
+for(const id of ['forge-triumph','forge-fading-hope']){const mod=await import('./effects/'+id+'.js');const fx={id:'custom/'+id,mod,meta:mod.meta};const r=renderFrames(fx,{actor:false});assert(r.frames.slice(1,-2).some(f=>f.clear.some((v,i)=>i%4===3&&v>0)));assert(r.frames.at(-1).clear.every((v,i)=>i%4!==3||v===0),'must end empty');const b=renderFrames(fx,{actor:false});assert.deepEqual(r.frames.map(f=>f.clear),b.frames.map(f=>f.clear));console.log(id+' visible, ends empty, deterministic: PASS');}

@@ -1,0 +1,726 @@
+fileFormatVersion: 2
+guid: 5ac92afc0849a0047b5fb323a3bafbaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6190346954368049060
+    second: dark_dragon_child_sleep_0
+  - first:
+      213: 626498068063523140
+    second: dark_dragon_child_sleep_1
+  - first:
+      213: 6811761421289953142
+    second: dark_dragon_child_sleep_2
+  - first:
+      213: -3753921337507571497
+    second: dark_dragon_child_sleep_3
+  - first:
+      213: 1229581195154308148
+    second: dark_dragon_child_sleep_4
+  - first:
+      213: -2142742007420852348
+    second: dark_dragon_child_sleep_5
+  - first:
+      213: -2790995088447930260
+    second: dark_dragon_child_sleep_6
+  - first:
+      213: 441953151307702358
+    second: dark_dragon_child_sleep_7
+  - first:
+      213: -2699358736480836472
+    second: dark_dragon_child_sleep_8
+  - first:
+      213: 3498948092432314946
+    second: dark_dragon_child_sleep_9
+  - first:
+      213: 7818166904519032936
+    second: dark_dragon_child_sleep_10
+  - first:
+      213: -3294185171781159399
+    second: dark_dragon_child_sleep_11
+  - first:
+      213: -1884494277466143829
+    second: dark_dragon_child_sleep_12
+  - first:
+      213: -5075504443586580982
+    second: dark_dragon_child_sleep_13
+  - first:
+      213: 8100784882426183155
+    second: dark_dragon_child_sleep_14
+  - first:
+      213: -5688626614547903434
+    second: dark_dragon_child_sleep_15
+  - first:
+      213: -828044356610151015
+    second: dark_dragon_child_sleep_16
+  - first:
+      213: -8505147269746795409
+    second: dark_dragon_child_sleep_17
+  - first:
+      213: -3227905745980158309
+    second: dark_dragon_child_sleep_18
+  - first:
+      213: 3418560356016254676
+    second: dark_dragon_child_sleep_19
+  - first:
+      213: 3004184368143205773
+    second: dark_dragon_child_sleep_20
+  - first:
+      213: -6960546019689727193
+    second: dark_dragon_child_sleep_21
+  - first:
+      213: -5041746409064279924
+    second: dark_dragon_child_sleep_22
+  - first:
+      213: -4616878729127466161
+    second: dark_dragon_child_sleep_23
+  - first:
+      213: -6790037309714901975
+    second: dark_dragon_child_sleep_24
+  - first:
+      213: -647476526650193123
+    second: dark_dragon_child_sleep_25
+  - first:
+      213: 4604076924408759310
+    second: dark_dragon_child_sleep_26
+  - first:
+      213: 2955837163210838326
+    second: dark_dragon_child_sleep_27
+  - first:
+      213: -1716443845362163746
+    second: dark_dragon_child_sleep_28
+  - first:
+      213: 7025925896824775381
+    second: dark_dragon_child_sleep_29
+  - first:
+      213: 2747985802917855369
+    second: dark_dragon_child_sleep_30
+  - first:
+      213: 7409380295781421069
+    second: dark_dragon_child_sleep_31
+  - first:
+      213: 1870243440651722077
+    second: dark_dragon_child_sleep_32
+  - first:
+      213: 3905696009160044212
+    second: dark_dragon_child_sleep_33
+  - first:
+      213: -8880896098027697965
+    second: dark_dragon_child_sleep_34
+  - first:
+      213: 2519125440094323317
+    second: dark_dragon_child_sleep_35
+  - first:
+      213: 1252393381636417606
+    second: dark_dragon_child_sleep_36
+  - first:
+      213: -8354201053511183638
+    second: dark_dragon_child_sleep_37
+  - first:
+      213: 1539369776729116617
+    second: dark_dragon_child_sleep_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50a87c2e38771aa0800000000000000
+      internalID: -6190346954368049060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441156f6ca4c1b800800000000000000
+      internalID: 626498068063523140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67792b22cec388e50800000000000000
+      internalID: 6811761421289953142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d81a13ce6467ebc0800000000000000
+      internalID: -3753921337507571497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c3ca71599501110800000000000000
+      internalID: 1229581195154308148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4876f5a3f737342e0800000000000000
+      internalID: -2142742007420852348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60833f11c46449d0800000000000000
+      internalID: -2790995088447930260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6506f0fac02222600800000000000000
+      internalID: 441953151307702358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88466bee783f98ad0800000000000000
+      internalID: -2699358736480836472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24275f870c2ce8030800000000000000
+      internalID: 3498948092432314946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86082929065bf7c60800000000000000
+      internalID: 7818166904519032936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916ff932a04b842d0800000000000000
+      internalID: -3294185171781159399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3cf5a607ee8d5e0800000000000000
+      internalID: -1884494277466143829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0eea18899f2099b0800000000000000
+      internalID: -5075504443586580982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdfdd64ee4cb6070800000000000000
+      internalID: 8100784882426183155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_15
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c0a04db30fd01b0800000000000000
+      internalID: -5688626614547903434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d2cf97b023284f0800000000000000
+      internalID: -828044356610151015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_17
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cdb50de95a7f980800000000000000
+      internalID: -8505147269746795409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9e096283dc2433d0800000000000000
+      internalID: -3227905745980158309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_child_sleep_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dee49f088a217f20800000000000000
+      internalID: 3418560356016254676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dark_dragon_child_sleep_0: -6190346954368049060
+      dark_dragon_child_sleep_1: 626498068063523140
+      dark_dragon_child_sleep_10: 7818166904519032936
+      dark_dragon_child_sleep_11: -3294185171781159399
+      dark_dragon_child_sleep_12: -1884494277466143829
+      dark_dragon_child_sleep_13: -5075504443586580982
+      dark_dragon_child_sleep_14: 8100784882426183155
+      dark_dragon_child_sleep_15: -5688626614547903434
+      dark_dragon_child_sleep_16: -828044356610151015
+      dark_dragon_child_sleep_17: -8505147269746795409
+      dark_dragon_child_sleep_18: -3227905745980158309
+      dark_dragon_child_sleep_19: 3418560356016254676
+      dark_dragon_child_sleep_2: 6811761421289953142
+      dark_dragon_child_sleep_20: 3004184368143205773
+      dark_dragon_child_sleep_21: -6960546019689727193
+      dark_dragon_child_sleep_22: -5041746409064279924
+      dark_dragon_child_sleep_23: -4616878729127466161
+      dark_dragon_child_sleep_24: -6790037309714901975
+      dark_dragon_child_sleep_25: -647476526650193123
+      dark_dragon_child_sleep_26: 4604076924408759310
+      dark_dragon_child_sleep_27: 2955837163210838326
+      dark_dragon_child_sleep_28: -1716443845362163746
+      dark_dragon_child_sleep_29: 7025925896824775381
+      dark_dragon_child_sleep_3: -3753921337507571497
+      dark_dragon_child_sleep_30: 2747985802917855369
+      dark_dragon_child_sleep_31: 7409380295781421069
+      dark_dragon_child_sleep_32: 1870243440651722077
+      dark_dragon_child_sleep_33: 3905696009160044212
+      dark_dragon_child_sleep_34: -8880896098027697965
+      dark_dragon_child_sleep_35: 2519125440094323317
+      dark_dragon_child_sleep_36: 1252393381636417606
+      dark_dragon_child_sleep_37: -8354201053511183638
+      dark_dragon_child_sleep_38: 1539369776729116617
+      dark_dragon_child_sleep_4: 1229581195154308148
+      dark_dragon_child_sleep_5: -2142742007420852348
+      dark_dragon_child_sleep_6: -2790995088447930260
+      dark_dragon_child_sleep_7: 441953151307702358
+      dark_dragon_child_sleep_8: -2699358736480836472
+      dark_dragon_child_sleep_9: 3498948092432314946
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

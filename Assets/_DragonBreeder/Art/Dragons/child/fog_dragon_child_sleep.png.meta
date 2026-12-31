@@ -1,0 +1,726 @@
+fileFormatVersion: 2
+guid: 3edeb8af52bfc384da9b9d3ae02453fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7469447326493486149
+    second: fog_dragon_child_sleep_0
+  - first:
+      213: -4756724510402366821
+    second: fog_dragon_child_sleep_1
+  - first:
+      213: -7224895724636818665
+    second: fog_dragon_child_sleep_2
+  - first:
+      213: 1572914221604989680
+    second: fog_dragon_child_sleep_3
+  - first:
+      213: 8962757915850224712
+    second: fog_dragon_child_sleep_4
+  - first:
+      213: -3770023663703843248
+    second: fog_dragon_child_sleep_5
+  - first:
+      213: 6109410491694325070
+    second: fog_dragon_child_sleep_6
+  - first:
+      213: -3255620301084418969
+    second: fog_dragon_child_sleep_7
+  - first:
+      213: -8410276487607826637
+    second: fog_dragon_child_sleep_8
+  - first:
+      213: 5772945003055153879
+    second: fog_dragon_child_sleep_9
+  - first:
+      213: -8466442955653267585
+    second: fog_dragon_child_sleep_10
+  - first:
+      213: 7097365366114838211
+    second: fog_dragon_child_sleep_11
+  - first:
+      213: 8368054995153297204
+    second: fog_dragon_child_sleep_12
+  - first:
+      213: -4064050328267495411
+    second: fog_dragon_child_sleep_13
+  - first:
+      213: 7181915532112072909
+    second: fog_dragon_child_sleep_14
+  - first:
+      213: -127835363442262067
+    second: fog_dragon_child_sleep_15
+  - first:
+      213: 7805609818247302459
+    second: fog_dragon_child_sleep_16
+  - first:
+      213: -1829455057089090115
+    second: fog_dragon_child_sleep_17
+  - first:
+      213: -4524611995772924679
+    second: fog_dragon_child_sleep_18
+  - first:
+      213: 2723290543245408384
+    second: fog_dragon_child_sleep_19
+  - first:
+      213: -877195612421494160
+    second: fog_dragon_child_sleep_20
+  - first:
+      213: -4323319360816874863
+    second: fog_dragon_child_sleep_21
+  - first:
+      213: -4724399207009905312
+    second: fog_dragon_child_sleep_22
+  - first:
+      213: 7866071577477308654
+    second: fog_dragon_child_sleep_23
+  - first:
+      213: 2486044439900996438
+    second: fog_dragon_child_sleep_24
+  - first:
+      213: -7866596164401232270
+    second: fog_dragon_child_sleep_25
+  - first:
+      213: -2464901642173086109
+    second: fog_dragon_child_sleep_26
+  - first:
+      213: 5124241289167893538
+    second: fog_dragon_child_sleep_27
+  - first:
+      213: 3667584447267028090
+    second: fog_dragon_child_sleep_28
+  - first:
+      213: -641168041403994477
+    second: fog_dragon_child_sleep_29
+  - first:
+      213: 4438291684168679323
+    second: fog_dragon_child_sleep_30
+  - first:
+      213: 5498304440521678987
+    second: fog_dragon_child_sleep_31
+  - first:
+      213: -3757967993165207926
+    second: fog_dragon_child_sleep_32
+  - first:
+      213: -3820401332601172245
+    second: fog_dragon_child_sleep_33
+  - first:
+      213: -7630634143417800194
+    second: fog_dragon_child_sleep_34
+  - first:
+      213: 7914247902280346162
+    second: fog_dragon_child_sleep_35
+  - first:
+      213: -8000258802844319934
+    second: fog_dragon_child_sleep_36
+  - first:
+      213: 7347892313110798808
+    second: fog_dragon_child_sleep_37
+  - first:
+      213: -229261438886370627
+    second: fog_dragon_child_sleep_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ca224c4cec8a760800000000000000
+      internalID: 7469447326493486149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92b21f8248bcfdb0800000000000000
+      internalID: -4756724510402366821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713b8c91e930cbb90800000000000000
+      internalID: -7224895724636818665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0faece0a62d14d510800000000000000
+      internalID: 1572914221604989680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844b21676dc126c70800000000000000
+      internalID: 8962757915850224712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e9d1ac37f2eabc0800000000000000
+      internalID: -3770023663703843248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d1c70297cf8c450800000000000000
+      internalID: 6109410491694325070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c105ec596b1d2d0800000000000000
+      internalID: -3255620301084418969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337c0551812b84b80800000000000000
+      internalID: -8410276487607826637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d208f6d4ee9d1050800000000000000
+      internalID: 5772945003055153879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fbd2d2df6218a80800000000000000
+      internalID: -8466442955653267585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c66f607238ee7260800000000000000
+      internalID: 7097365366114838211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f9b07aead412470800000000000000
+      internalID: 8368054995153297204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d086e4a32c79997c0800000000000000
+      internalID: -4064050328267495411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc09662002a4ba360800000000000000
+      internalID: 7181915532112072909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_15
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf7a4c0a66d93ef0800000000000000
+      internalID: -127835363442262067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d8ee716c8135c60800000000000000
+      internalID: 7805609818247302459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_17
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbda9a581587c96e0800000000000000
+      internalID: -1829455057089090115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fccb7dbc595531c0800000000000000
+      internalID: -4524611995772924679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_child_sleep_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088b25a02521bc520800000000000000
+      internalID: 2723290543245408384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fog_dragon_child_sleep_0: 7469447326493486149
+      fog_dragon_child_sleep_1: -4756724510402366821
+      fog_dragon_child_sleep_10: -8466442955653267585
+      fog_dragon_child_sleep_11: 7097365366114838211
+      fog_dragon_child_sleep_12: 8368054995153297204
+      fog_dragon_child_sleep_13: -4064050328267495411
+      fog_dragon_child_sleep_14: 7181915532112072909
+      fog_dragon_child_sleep_15: -127835363442262067
+      fog_dragon_child_sleep_16: 7805609818247302459
+      fog_dragon_child_sleep_17: -1829455057089090115
+      fog_dragon_child_sleep_18: -4524611995772924679
+      fog_dragon_child_sleep_19: 2723290543245408384
+      fog_dragon_child_sleep_2: -7224895724636818665
+      fog_dragon_child_sleep_20: -877195612421494160
+      fog_dragon_child_sleep_21: -4323319360816874863
+      fog_dragon_child_sleep_22: -4724399207009905312
+      fog_dragon_child_sleep_23: 7866071577477308654
+      fog_dragon_child_sleep_24: 2486044439900996438
+      fog_dragon_child_sleep_25: -7866596164401232270
+      fog_dragon_child_sleep_26: -2464901642173086109
+      fog_dragon_child_sleep_27: 5124241289167893538
+      fog_dragon_child_sleep_28: 3667584447267028090
+      fog_dragon_child_sleep_29: -641168041403994477
+      fog_dragon_child_sleep_3: 1572914221604989680
+      fog_dragon_child_sleep_30: 4438291684168679323
+      fog_dragon_child_sleep_31: 5498304440521678987
+      fog_dragon_child_sleep_32: -3757967993165207926
+      fog_dragon_child_sleep_33: -3820401332601172245
+      fog_dragon_child_sleep_34: -7630634143417800194
+      fog_dragon_child_sleep_35: 7914247902280346162
+      fog_dragon_child_sleep_36: -8000258802844319934
+      fog_dragon_child_sleep_37: 7347892313110798808
+      fog_dragon_child_sleep_38: -229261438886370627
+      fog_dragon_child_sleep_4: 8962757915850224712
+      fog_dragon_child_sleep_5: -3770023663703843248
+      fog_dragon_child_sleep_6: 6109410491694325070
+      fog_dragon_child_sleep_7: -3255620301084418969
+      fog_dragon_child_sleep_8: -8410276487607826637
+      fog_dragon_child_sleep_9: 5772945003055153879
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

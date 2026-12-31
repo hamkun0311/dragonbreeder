@@ -1,0 +1,223 @@
+{
+  "frames": [
+    {
+      "filename": "orc_axe_thrower_attack 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 83
+    },
+    {
+      "filename": "orc_axe_thrower_attack 1",
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 83
+    },
+    {
+      "filename": "orc_axe_thrower_attack 2",
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 83
+    },
+    {
+      "filename": "orc_axe_thrower_attack 3",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 83
+    },
+    {
+      "filename": "orc_axe_thrower_attack 4",
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 83
+    },
+    {
+      "filename": "orc_axe_thrower_attack 5",
+      "frame": {
+        "x": 640,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 83
+    },
+    {
+      "filename": "orc_axe_thrower_attack 6",
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 83
+    },
+    {
+      "filename": "orc_axe_thrower_attack 7",
+      "frame": {
+        "x": 896,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "duration": 83
+    }
+  ],
+  "meta": {
+    "app": "https://github.com/patch-gg/pixelfx",
+    "version": "1",
+    "image": "orc_axe_thrower_attack.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 128
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "orc_axe_thrower_attack",
+        "from": 0,
+        "to": 7,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "custom/orc_axe_thrower_attack",
+      "name": "Female orc axe thrower attack",
+      "fps": 12,
+      "loop": false,
+      "frames": 8,
+      "frameSize": [
+        128,
+        128
+      ],
+      "pivot": [
+        64,
+        64
+      ],
+      "columns": 8,
+      "provenance": {
+        "commit": "a84159688af3ca37a4be05a0d422b94451b2e24e",
+        "version": "0.3.0",
+        "options": {},
+        "generation": "Built-in image_gen, Pixelart MCP; Tools/PixelFX/effects/orc-axe-thrower/prompt.txt"
+      },
+      "characterAnimation": true,
+      "holdLastFrame": true
+    }
+  }
+}

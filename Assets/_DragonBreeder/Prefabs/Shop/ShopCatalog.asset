@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 605efc3c186171f459193a7832890d25, type: 3}
+  m_Name: ShopCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::DragonBreeder.Lobby.ShopCatalog
+  products:
+  - id: chest_daily
+    displayName: "\uB9E4\uC77C \uBB34\uB8CC \uB9CC\uBB3C\uC0C1\uC790"
+    description: "\uAD11\uACE0 \uC2DC\uCCAD \uD6C4 1\uD68C \uC5F4\uAE30 \xB7 \uD558\uB8E8
+      1\uD68C"
+    category: 0
+    priceCurrency: 3
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 0
+    referenceCashPrice: 
+    drawCount: 1
+    icon: {fileID: 1067978677, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: chest_one
+    displayName: "\uACE0\uB300 \uC720\uBB3C \uB9CC\uBB3C\uC0C1\uC790 1\uD68C"
+    description: "\uC7A5\uBE44 \xB7 \uC21C\uC815 \uC54C \xB7 \uAD11\uC11D \xB7 \uC2A4\uD06C\uB864
+      \uC870\uAC01"
+    category: 0
+    priceCurrency: 1
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 60
+    referenceCashPrice: 
+    drawCount: 1
+    icon: {fileID: 1067978677, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: chest_eleven
+    displayName: "\uACE0\uB300 \uC720\uBB3C \uB9CC\uBB3C\uC0C1\uC790 10+1\uD68C"
+    description: "\uCD1D 11\uAC1C \uD68D\uB4DD \xB7 A\uB4F1\uAE09 \uC774\uC0C1 1\uAC1C
+      \uD655\uC815"
+    category: 0
+    priceCurrency: 1
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 500
+    referenceCashPrice: 
+    drawCount: 11
+    icon: {fileID: 1067978677, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: lottery_bronze
+    displayName: "\uB3D9\uBE5B \uD589\uC6B4 \uBCF5\uAD8C"
+    description: "\uCD5C\uACE0 15,000 \uACE8\uB4DC \xB7 \uAE01\uC5B4\uC11C \uB2F9\uCCA8
+      \uD655\uC778"
+    category: 1
+    priceCurrency: 0
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 500
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: 8452526076522146119, guid: 41a472c443bdd6c40aa93abc42504c02, type: 3}
+  - id: lottery_silver
+    displayName: "\uC740\uBE5B \uB300\uBC15 \uBCF5\uAD8C"
+    description: "\uCD5C\uACE0 100,000 \uACE8\uB4DC \xB7 \uAE01\uC5B4\uC11C \uB2F9\uCCA8
+      \uD655\uC778"
+    category: 1
+    priceCurrency: 0
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 3000
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: 8452526076522146119, guid: 41a472c443bdd6c40aa93abc42504c02, type: 3}
+  - id: lottery_gold
+    displayName: "\uD669\uAE08 \uC2E0\uD654 \uBCF5\uAD8C"
+    description: "\uCD5C\uACE0 500,000 \uACE8\uB4DC \xB7 \uAE01\uC5B4\uC11C \uB2F9\uCCA8
+      \uD655\uC778"
+    category: 1
+    priceCurrency: 0
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 15000
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: 8452526076522146119, guid: 41a472c443bdd6c40aa93abc42504c02, type: 3}
+  - id: gold_ad
+    displayName: "\uAD11\uACE0 \uBCF4\uC0C1 3,000 \uACE8\uB4DC"
+    description: "\uD558\uB8E8 3\uD68C \xB7 \uB8E8\uBE44 \uAD11\uACE0\uC640 \uD69F\uC218
+      \uBCC4\uB3C4"
+    category: 2
+    priceCurrency: 3
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 0
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: -3471378626864701790, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: gold_5000
+    displayName: "5,000 \uACE8\uB4DC"
+    description: "\uB8E8\uBE44\uB85C \uACE8\uB4DC \uAD6C\uB9E4"
+    category: 2
+    priceCurrency: 1
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 20
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: -3471378626864701790, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: gold_15000
+    displayName: "15,000 \uACE8\uB4DC"
+    description: "\uB8E8\uBE44\uB85C \uACE8\uB4DC \uAD6C\uB9E4"
+    category: 2
+    priceCurrency: 1
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 50
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: -3471378626864701790, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: gold_40000
+    displayName: "40,000 \uACE8\uB4DC"
+    description: "\uB8E8\uBE44\uB85C \uACE8\uB4DC \uAD6C\uB9E4"
+    category: 2
+    priceCurrency: 1
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 100
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: -3471378626864701790, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: gold_100000
+    displayName: "100,000 \uACE8\uB4DC"
+    description: "\uB8E8\uBE44\uB85C \uACE8\uB4DC \uAD6C\uB9E4"
+    category: 2
+    priceCurrency: 1
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 200
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: -3471378626864701790, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: ruby_ad
+    displayName: "\uAD11\uACE0 \uBCF4\uC0C1 5 \uB8E8\uBE44"
+    description: "\uD558\uB8E8 3\uD68C \xB7 \uACE8\uB4DC \uAD11\uACE0\uC640 \uD69F\uC218
+      \uBCC4\uB3C4"
+    category: 2
+    priceCurrency: 3
+    rubyPage: 1
+    oneTime: 0
+    referencePrice: 0
+    referenceCashPrice: 
+    drawCount: 0
+    icon: {fileID: -8787159335487811902, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: ruby_80
+    displayName: "80 \uB8E8\uBE44"
+    description: "\uC0C1\uD488\uBCC4 \uCCAB \uAD6C\uB9E4 \uC2DC \uC9C0\uAE09\uB7C9
+      2\uBC30"
+    category: 2
+    priceCurrency: 2
+    rubyPage: 1
+    oneTime: 0
+    referencePrice: 1100
+    referenceCashPrice: "\u20A91,100"
+    drawCount: 0
+    icon: {fileID: -8787159335487811902, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: ruby_250
+    displayName: "250 \uB8E8\uBE44"
+    description: "\uC0C1\uD488\uBCC4 \uCCAB \uAD6C\uB9E4 \uC2DC \uC9C0\uAE09\uB7C9
+      2\uBC30"
+    category: 2
+    priceCurrency: 2
+    rubyPage: 1
+    oneTime: 0
+    referencePrice: 3300
+    referenceCashPrice: "\u20A93,300"
+    drawCount: 0
+    icon: {fileID: -8787159335487811902, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: ruby_500
+    displayName: "500 \uB8E8\uBE44"
+    description: "\uC0C1\uD488\uBCC4 \uCCAB \uAD6C\uB9E4 \uC2DC \uC9C0\uAE09\uB7C9
+      2\uBC30"
+    category: 2
+    priceCurrency: 2
+    rubyPage: 1
+    oneTime: 0
+    referencePrice: 5500
+    referenceCashPrice: "\u20A95,500"
+    drawCount: 0
+    icon: {fileID: -8787159335487811902, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: ruby_1200
+    displayName: "1,200 \uB8E8\uBE44"
+    description: "\uC0C1\uD488\uBCC4 \uCCAB \uAD6C\uB9E4 \uC2DC \uC9C0\uAE09\uB7C9
+      2\uBC30"
+    category: 2
+    priceCurrency: 2
+    rubyPage: 1
+    oneTime: 0
+    referencePrice: 12000
+    referenceCashPrice: "\u20A912,000"
+    drawCount: 0
+    icon: {fileID: -8787159335487811902, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: starter
+    displayName: "\uC2A4\uD0C0\uD130 \uD328\uD0A4\uC9C0"
+    description: "300 \uB8E8\uBE44 + 11\uD68C \uBF51\uAE30\uAD8C + 10,000 \uACE8\uB4DC\n\uACC4\uC815\uB2F9
+      1\uD68C"
+    category: 3
+    priceCurrency: 2
+    rubyPage: 0
+    oneTime: 1
+    referencePrice: 3300
+    referenceCashPrice: "\u20A93,300"
+    drawCount: 0
+    icon: {fileID: 960946150, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: ruby_pass
+    displayName: "\uB8E8\uBE44 \uD328\uC2A4"
+    description: "\uC989\uC2DC 300 + \uB9E4\uC77C 20 \xD7 30\uC77C = \uCD1D 900 \uB8E8\uBE44\n\uC774\uC6A9
+      \uC911 \uC911\uBCF5 \uAD6C\uB9E4 \uBD88\uAC00"
+    category: 3
+    priceCurrency: 2
+    rubyPage: 0
+    oneTime: 0
+    referencePrice: 5500
+    referenceCashPrice: "\u20A95,500"
+    drawCount: 0
+    icon: {fileID: -8787159335487811902, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}
+  - id: ad_removal
+    displayName: "\uAD11\uACE0 \uC81C\uAC70 \uD328\uC2A4"
+    description: "\uC601\uAD6C \uAD11\uACE0 \uC81C\uAC70 + 500 \uB8E8\uBE44\n\uBB34\uB8CC
+      \uBCF4\uC0C1 \uD69F\uC218 \uC81C\uD55C\uC740 \uC720\uC9C0"
+    category: 3
+    priceCurrency: 2
+    rubyPage: 0
+    oneTime: 1
+    referencePrice: 9900
+    referenceCashPrice: "\u20A99,900"
+    drawCount: 0
+    icon: {fileID: 960946150, guid: 0809363332608d349acf8a0de8c81e0a, type: 3}

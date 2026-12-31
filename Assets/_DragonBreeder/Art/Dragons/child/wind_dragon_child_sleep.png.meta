@@ -1,0 +1,726 @@
+fileFormatVersion: 2
+guid: 03ab50dca1d138e4ab44ecbd42732390
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2048317095688478277
+    second: wind_dragon_child_sleep_0
+  - first:
+      213: 8205311087170184020
+    second: wind_dragon_child_sleep_1
+  - first:
+      213: -2822613331226479461
+    second: wind_dragon_child_sleep_2
+  - first:
+      213: -3965119211489037244
+    second: wind_dragon_child_sleep_3
+  - first:
+      213: 6895018652971873410
+    second: wind_dragon_child_sleep_4
+  - first:
+      213: 2455198699895579449
+    second: wind_dragon_child_sleep_5
+  - first:
+      213: 606679466581603948
+    second: wind_dragon_child_sleep_6
+  - first:
+      213: 2735545280970497782
+    second: wind_dragon_child_sleep_7
+  - first:
+      213: 1497704441695588056
+    second: wind_dragon_child_sleep_8
+  - first:
+      213: -879664229692656422
+    second: wind_dragon_child_sleep_9
+  - first:
+      213: -1983291637835376271
+    second: wind_dragon_child_sleep_10
+  - first:
+      213: 8137247410337874101
+    second: wind_dragon_child_sleep_11
+  - first:
+      213: -7241982346239321567
+    second: wind_dragon_child_sleep_12
+  - first:
+      213: -9011387457994916038
+    second: wind_dragon_child_sleep_13
+  - first:
+      213: -8612477489635456754
+    second: wind_dragon_child_sleep_14
+  - first:
+      213: -6731603925244949552
+    second: wind_dragon_child_sleep_15
+  - first:
+      213: 4150390182729946718
+    second: wind_dragon_child_sleep_16
+  - first:
+      213: -5084667556294360144
+    second: wind_dragon_child_sleep_17
+  - first:
+      213: 1971531438690589621
+    second: wind_dragon_child_sleep_18
+  - first:
+      213: -6379173604634424008
+    second: wind_dragon_child_sleep_19
+  - first:
+      213: -8405415689118828803
+    second: wind_dragon_child_sleep_20
+  - first:
+      213: 7054581722196270409
+    second: wind_dragon_child_sleep_21
+  - first:
+      213: -9065176129074852267
+    second: wind_dragon_child_sleep_22
+  - first:
+      213: -9060562325563359130
+    second: wind_dragon_child_sleep_23
+  - first:
+      213: -7084424258660279006
+    second: wind_dragon_child_sleep_24
+  - first:
+      213: -4835994092946939023
+    second: wind_dragon_child_sleep_25
+  - first:
+      213: -7719278889437284461
+    second: wind_dragon_child_sleep_26
+  - first:
+      213: 1793733607096880940
+    second: wind_dragon_child_sleep_27
+  - first:
+      213: -2732740748809403404
+    second: wind_dragon_child_sleep_28
+  - first:
+      213: -1918832850249421734
+    second: wind_dragon_child_sleep_29
+  - first:
+      213: 4803013109978805713
+    second: wind_dragon_child_sleep_30
+  - first:
+      213: 8516998251508715615
+    second: wind_dragon_child_sleep_31
+  - first:
+      213: 5739420597484198438
+    second: wind_dragon_child_sleep_32
+  - first:
+      213: -164749407686241538
+    second: wind_dragon_child_sleep_33
+  - first:
+      213: -1884275783941910726
+    second: wind_dragon_child_sleep_34
+  - first:
+      213: -6105415420680760934
+    second: wind_dragon_child_sleep_35
+  - first:
+      213: -4491834022515787957
+    second: wind_dragon_child_sleep_36
+  - first:
+      213: 7491919465041007273
+    second: wind_dragon_child_sleep_37
+  - first:
+      213: -3627164925969504451
+    second: wind_dragon_child_sleep_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1e024347ae293e0800000000000000
+      internalID: -2048317095688478277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4536a5ec5fe1fd170800000000000000
+      internalID: 8205311087170184020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94b6fd412014d8d0800000000000000
+      internalID: -2822613331226479461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4447e13d51119f8c0800000000000000
+      internalID: -3965119211489037244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284b41afee600bf50800000000000000
+      internalID: 6895018652971873410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933e648953e921220800000000000000
+      internalID: 2455198699895579449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66be12b2cb5b6800800000000000000
+      internalID: 606679466581603948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe1e3380fb96f520800000000000000
+      internalID: 2735545280970497782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de4ac9214ae8c410800000000000000
+      internalID: 1497704441695588056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_9
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad43d833b0ecac3f0800000000000000
+      internalID: -879664229692656422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179d1d863cee974e0800000000000000
+      internalID: -1983291637835376271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_11
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b008ae186f4de070800000000000000
+      internalID: 8137247410337874101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a51cefc6f4f7b90800000000000000
+      internalID: -7241982346239321567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f7dc0f9de11f280800000000000000
+      internalID: -9011387457994916038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e090b32aa555a7880800000000000000
+      internalID: -8612477489635456754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_15
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db462345e98492a0800000000000000
+      internalID: -6731603925244949552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5613e8a1e5299930800000000000000
+      internalID: 4150390182729946718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_17
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b30f1a1cc1af69b0800000000000000
+      internalID: -5084667556294360144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_18
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbdaaad5694c5b10800000000000000
+      internalID: 1971531438690589621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_child_sleep_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d8737a76f9877a0800000000000000
+      internalID: -6379173604634424008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wind_dragon_child_sleep_0: -2048317095688478277
+      wind_dragon_child_sleep_1: 8205311087170184020
+      wind_dragon_child_sleep_10: -1983291637835376271
+      wind_dragon_child_sleep_11: 8137247410337874101
+      wind_dragon_child_sleep_12: -7241982346239321567
+      wind_dragon_child_sleep_13: -9011387457994916038
+      wind_dragon_child_sleep_14: -8612477489635456754
+      wind_dragon_child_sleep_15: -6731603925244949552
+      wind_dragon_child_sleep_16: 4150390182729946718
+      wind_dragon_child_sleep_17: -5084667556294360144
+      wind_dragon_child_sleep_18: 1971531438690589621
+      wind_dragon_child_sleep_19: -6379173604634424008
+      wind_dragon_child_sleep_2: -2822613331226479461
+      wind_dragon_child_sleep_20: -8405415689118828803
+      wind_dragon_child_sleep_21: 7054581722196270409
+      wind_dragon_child_sleep_22: -9065176129074852267
+      wind_dragon_child_sleep_23: -9060562325563359130
+      wind_dragon_child_sleep_24: -7084424258660279006
+      wind_dragon_child_sleep_25: -4835994092946939023
+      wind_dragon_child_sleep_26: -7719278889437284461
+      wind_dragon_child_sleep_27: 1793733607096880940
+      wind_dragon_child_sleep_28: -2732740748809403404
+      wind_dragon_child_sleep_29: -1918832850249421734
+      wind_dragon_child_sleep_3: -3965119211489037244
+      wind_dragon_child_sleep_30: 4803013109978805713
+      wind_dragon_child_sleep_31: 8516998251508715615
+      wind_dragon_child_sleep_32: 5739420597484198438
+      wind_dragon_child_sleep_33: -164749407686241538
+      wind_dragon_child_sleep_34: -1884275783941910726
+      wind_dragon_child_sleep_35: -6105415420680760934
+      wind_dragon_child_sleep_36: -4491834022515787957
+      wind_dragon_child_sleep_37: 7491919465041007273
+      wind_dragon_child_sleep_38: -3627164925969504451
+      wind_dragon_child_sleep_4: 6895018652971873410
+      wind_dragon_child_sleep_5: 2455198699895579449
+      wind_dragon_child_sleep_6: 606679466581603948
+      wind_dragon_child_sleep_7: 2735545280970497782
+      wind_dragon_child_sleep_8: 1497704441695588056
+      wind_dragon_child_sleep_9: -879664229692656422
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

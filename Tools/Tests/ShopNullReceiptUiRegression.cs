@@ -1,0 +1,31 @@
+if (!EditorApplication.isPlaying || !DragonBreeder.Testing.OfflineUiSession.Enabled) throw new System.Exception("Offline Play required");
+var session = DragonBreeder.Testing.OfflineUiSession.Instance;
+var shop = UnityEngine.Object.FindFirstObjectByType<DragonBreeder.Lobby.ShopScreenController>();
+var ops = shop.GetComponent<DragonBreeder.Testing.OfflineShopOperations>();
+int checks = 0;
+void Check(bool value, string message) { checks++; if (!value) throw new System.Exception(message); }
+const string wire = @"{""ok"":true,""shopState"":{""ready"":true,""revision"":""server-revision"",""pendingResult"":null},""shopResult"":null}";
+session.SetFunds(3817, 0); shop.Open(); shop.SelectCategory(DragonBreeder.Lobby.ShopCategory.Lottery);
+var cards = shop.content.GetComponentsInChildren<DragonBreeder.Lobby.ShopProductCard>(true).Where(c => c.gameObject.activeInHierarchy).ToDictionary(c => c.name);
+// Replay the real-account failure: server is ready, no transaction, 3817 gold.
+ops.Snapshot.pendingResult = JsonUtility.FromJson<DragonBreeder.Backend.DragonBreederCommandResult>(wire).shopState.pendingResult;
+shop.Refresh();
+Check(cards.Values.All(c => !c.buyButton.interactable), "Legacy null receipt failure not reproduced");
+Check(string.IsNullOrEmpty(shop.statusLabel.text), "Legacy silent failure differs from observed account");
+ops.Snapshot.pendingResult = DragonBreeder.Backend.DragonBreederCommandResult.ParseServerJson(wire).shopState.pendingResult;
+shop.Refresh();
+Check(cards["lottery_bronze"].buyButton.interactable, "Affordable bronze lottery still blocked");
+Check(cards["lottery_silver"].buyButton.interactable, "Affordable silver lottery still blocked");
+Check(!cards["lottery_gold"].buyButton.interactable, "Unaffordable gold lottery enabled");
+Check(!shop.HasPendingReceipt, "Parser fabricated a pending receipt");
+Check(session.Gold == 3817 && session.Ruby == 0, "Read/re-render changed balances");
+var real = new DragonBreeder.Lobby.ShopPurchaseResult { success = true, transactionId = "confirmed-receipt", productId = "lottery_bronze", kind = DragonBreeder.Lobby.ShopResultKind.Lottery, lotteryRank = 2, lotteryGold = 2000 };
+ops.Snapshot.pendingResult = real;
+var canBuy = typeof(DragonBreeder.Lobby.ShopScreenController).GetMethod("CanBuy", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
+var bronze = shop.catalog.products.First(p => p.id == "lottery_bronze");
+Check(!(bool)canBuy.Invoke(shop, new object[] { bronze, false }), "A genuine unseen receipt no longer blocks another purchase");
+ops.Snapshot.pendingResult = null; shop.Refresh();
+Check(cards["lottery_bronze"].buyButton.interactable, "Cleared result did not restore button");
+System.IO.Directory.CreateDirectory("Docs/ShopMenu/20261106_NullReceipt");
+System.IO.File.WriteAllText("Docs/ShopMenu/20261106_NullReceipt/ui-validation.json", Newtonsoft.Json.JsonConvert.SerializeObject(new { passed = true, checks }));
+return new { passed = true, checks };

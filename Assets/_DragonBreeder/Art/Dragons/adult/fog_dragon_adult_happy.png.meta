@@ -1,0 +1,562 @@
+fileFormatVersion: 2
+guid: f6dfe2bfc7dc69340a1c54635228663d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6313523700887627517
+    second: fog_dragon_adult_happy_0
+  - first:
+      213: 7128741917820654182
+    second: fog_dragon_adult_happy_1
+  - first:
+      213: -9028934302507354039
+    second: fog_dragon_adult_happy_2
+  - first:
+      213: -7670343858450529233
+    second: fog_dragon_adult_happy_3
+  - first:
+      213: 6712793265574794
+    second: fog_dragon_adult_happy_4
+  - first:
+      213: -2018550674194390312
+    second: fog_dragon_adult_happy_5
+  - first:
+      213: 6574962454301679507
+    second: fog_dragon_adult_happy_6
+  - first:
+      213: -2971760980614129062
+    second: fog_dragon_adult_happy_7
+  - first:
+      213: -3191967629711078111
+    second: fog_dragon_adult_happy_8
+  - first:
+      213: 9075329492083585435
+    second: fog_dragon_adult_happy_9
+  - first:
+      213: -2529993646218742216
+    second: fog_dragon_adult_happy_10
+  - first:
+      213: 799439358449033249
+    second: fog_dragon_adult_happy_11
+  - first:
+      213: 4253235812399208163
+    second: fog_dragon_adult_happy_12
+  - first:
+      213: 419011668934726831
+    second: fog_dragon_adult_happy_13
+  - first:
+      213: -1926468551408065740
+    second: fog_dragon_adult_happy_14
+  - first:
+      213: -7943171359128781233
+    second: fog_dragon_adult_happy_15
+  - first:
+      213: 8922003541947702286
+    second: fog_dragon_adult_happy_16
+  - first:
+      213: -4002483962968803346
+    second: fog_dragon_adult_happy_17
+  - first:
+      213: 3269757123219703025
+    second: fog_dragon_adult_happy_18
+  - first:
+      213: 6055753328559887489
+    second: fog_dragon_adult_happy_19
+  - first:
+      213: 7204788893788190952
+    second: fog_dragon_adult_happy_20
+  - first:
+      213: 290721591721356734
+    second: fog_dragon_adult_happy_21
+  - first:
+      213: 6487975197453004936
+    second: fog_dragon_adult_happy_22
+  - first:
+      213: -612177131104360630
+    second: fog_dragon_adult_happy_23
+  - first:
+      213: 7544475588662269516
+    second: fog_dragon_adult_happy_24
+  - first:
+      213: -1926286131415354372
+    second: fog_dragon_adult_happy_25
+  - first:
+      213: -2550911557239233447
+    second: fog_dragon_adult_happy_26
+  - first:
+      213: -4126302160484386138
+    second: fog_dragon_adult_happy_27
+  - first:
+      213: -8764960131556909959
+    second: fog_dragon_adult_happy_28
+  - first:
+      213: 5215303121551156284
+    second: fog_dragon_adult_happy_29
+  - first:
+      213: 1459992274721633496
+    second: fog_dragon_adult_happy_30
+  - first:
+      213: -600028527846114427
+    second: fog_dragon_adult_happy_31
+  - first:
+      213: -6222933902109990168
+    second: fog_dragon_adult_happy_32
+  - first:
+      213: -1207060142695499558
+    second: fog_dragon_adult_happy_33
+  - first:
+      213: 1895114117007850858
+    second: fog_dragon_adult_happy_34
+  - first:
+      213: 4214160111290431329
+    second: fog_dragon_adult_happy_35
+  - first:
+      213: -2450688477646468391
+    second: fog_dragon_adult_happy_36
+  - first:
+      213: -5625481686849925937
+    second: fog_dragon_adult_happy_37
+  - first:
+      213: 2974182938098010255
+    second: fog_dragon_adult_happy_38
+  - first:
+      213: -3241674813307218300
+    second: fog_dragon_adult_happy_39
+  - first:
+      213: -4075617531992919407
+    second: fog_dragon_adult_happy_40
+  - first:
+      213: 5541066153006624159
+    second: fog_dragon_adult_happy_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6aa600b542e9750800000000000000
+      internalID: 6313523700887627517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662132b21016ee260800000000000000
+      internalID: 7128741917820654182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948b5b6d618c2b280800000000000000
+      internalID: -9028934302507354039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2405f366e67d8590800000000000000
+      internalID: -7670343858450529233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a839b0aff39d71000800000000000000
+      internalID: 6712793265574794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2a4874bdaacf3e0800000000000000
+      internalID: -2018550674194390312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f9e2c3485fe3b50800000000000000
+      internalID: 6574962454301679507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ad029122f22c6d0800000000000000
+      internalID: -2971760980614129062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d86804a5ad3b3d0800000000000000
+      internalID: -3191967629711078111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91b443071c02fd70800000000000000
+      internalID: 9075329492083585435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836f229ee28a3ecd0800000000000000
+      internalID: -2529993646218742216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_adult_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12022d36cdd281b00800000000000000
+      internalID: 799439358449033249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fog_dragon_adult_happy_0: 6313523700887627517
+      fog_dragon_adult_happy_1: 7128741917820654182
+      fog_dragon_adult_happy_10: -2529993646218742216
+      fog_dragon_adult_happy_11: 799439358449033249
+      fog_dragon_adult_happy_12: 4253235812399208163
+      fog_dragon_adult_happy_13: 419011668934726831
+      fog_dragon_adult_happy_14: -1926468551408065740
+      fog_dragon_adult_happy_15: -7943171359128781233
+      fog_dragon_adult_happy_16: 8922003541947702286
+      fog_dragon_adult_happy_17: -4002483962968803346
+      fog_dragon_adult_happy_18: 3269757123219703025
+      fog_dragon_adult_happy_19: 6055753328559887489
+      fog_dragon_adult_happy_2: -9028934302507354039
+      fog_dragon_adult_happy_20: 7204788893788190952
+      fog_dragon_adult_happy_21: 290721591721356734
+      fog_dragon_adult_happy_22: 6487975197453004936
+      fog_dragon_adult_happy_23: -612177131104360630
+      fog_dragon_adult_happy_24: 7544475588662269516
+      fog_dragon_adult_happy_25: -1926286131415354372
+      fog_dragon_adult_happy_26: -2550911557239233447
+      fog_dragon_adult_happy_27: -4126302160484386138
+      fog_dragon_adult_happy_28: -8764960131556909959
+      fog_dragon_adult_happy_29: 5215303121551156284
+      fog_dragon_adult_happy_3: -7670343858450529233
+      fog_dragon_adult_happy_30: 1459992274721633496
+      fog_dragon_adult_happy_31: -600028527846114427
+      fog_dragon_adult_happy_32: -6222933902109990168
+      fog_dragon_adult_happy_33: -1207060142695499558
+      fog_dragon_adult_happy_34: 1895114117007850858
+      fog_dragon_adult_happy_35: 4214160111290431329
+      fog_dragon_adult_happy_36: -2450688477646468391
+      fog_dragon_adult_happy_37: -5625481686849925937
+      fog_dragon_adult_happy_38: 2974182938098010255
+      fog_dragon_adult_happy_39: -3241674813307218300
+      fog_dragon_adult_happy_4: 6712793265574794
+      fog_dragon_adult_happy_40: -4075617531992919407
+      fog_dragon_adult_happy_41: 5541066153006624159
+      fog_dragon_adult_happy_5: -2018550674194390312
+      fog_dragon_adult_happy_6: 6574962454301679507
+      fog_dragon_adult_happy_7: -2971760980614129062
+      fog_dragon_adult_happy_8: -3191967629711078111
+      fog_dragon_adult_happy_9: 9075329492083585435
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

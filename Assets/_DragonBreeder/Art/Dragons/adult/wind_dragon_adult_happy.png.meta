@@ -1,0 +1,562 @@
+fileFormatVersion: 2
+guid: dff7348411d9ab54c927c9465123493d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5725734733916239699
+    second: wind_dragon_adult_happy_0
+  - first:
+      213: -3426240969937455734
+    second: wind_dragon_adult_happy_1
+  - first:
+      213: -5603059614928575429
+    second: wind_dragon_adult_happy_2
+  - first:
+      213: 6378914135775670412
+    second: wind_dragon_adult_happy_3
+  - first:
+      213: -1844115769479660074
+    second: wind_dragon_adult_happy_4
+  - first:
+      213: 1523950502340610807
+    second: wind_dragon_adult_happy_5
+  - first:
+      213: 5626573659892256154
+    second: wind_dragon_adult_happy_6
+  - first:
+      213: 7189427181105960997
+    second: wind_dragon_adult_happy_7
+  - first:
+      213: -5631688789134211444
+    second: wind_dragon_adult_happy_8
+  - first:
+      213: 7653882886665793250
+    second: wind_dragon_adult_happy_9
+  - first:
+      213: -3128489115308337604
+    second: wind_dragon_adult_happy_10
+  - first:
+      213: -8644562555028051837
+    second: wind_dragon_adult_happy_11
+  - first:
+      213: -581550377768837901
+    second: wind_dragon_adult_happy_12
+  - first:
+      213: -5044924863755105765
+    second: wind_dragon_adult_happy_13
+  - first:
+      213: 72951053217513531
+    second: wind_dragon_adult_happy_14
+  - first:
+      213: -8020761860819696653
+    second: wind_dragon_adult_happy_15
+  - first:
+      213: -9135265746288134438
+    second: wind_dragon_adult_happy_16
+  - first:
+      213: -2277352024186968155
+    second: wind_dragon_adult_happy_17
+  - first:
+      213: 2502070227719973760
+    second: wind_dragon_adult_happy_18
+  - first:
+      213: 2277942419108068839
+    second: wind_dragon_adult_happy_19
+  - first:
+      213: 646118015013791021
+    second: wind_dragon_adult_happy_20
+  - first:
+      213: -1655940883881306410
+    second: wind_dragon_adult_happy_21
+  - first:
+      213: -6742488805036062070
+    second: wind_dragon_adult_happy_22
+  - first:
+      213: 4240193684665507762
+    second: wind_dragon_adult_happy_23
+  - first:
+      213: -1035430272418603391
+    second: wind_dragon_adult_happy_24
+  - first:
+      213: -350772544584808663
+    second: wind_dragon_adult_happy_25
+  - first:
+      213: 3448973343541000773
+    second: wind_dragon_adult_happy_26
+  - first:
+      213: 1530585056727620056
+    second: wind_dragon_adult_happy_27
+  - first:
+      213: -439171489705289369
+    second: wind_dragon_adult_happy_28
+  - first:
+      213: -6206019004235552918
+    second: wind_dragon_adult_happy_29
+  - first:
+      213: 5842521959791722363
+    second: wind_dragon_adult_happy_30
+  - first:
+      213: 6856920682912068732
+    second: wind_dragon_adult_happy_31
+  - first:
+      213: 9036896965190582385
+    second: wind_dragon_adult_happy_32
+  - first:
+      213: -1483259952572433497
+    second: wind_dragon_adult_happy_33
+  - first:
+      213: 3701022855994777724
+    second: wind_dragon_adult_happy_34
+  - first:
+      213: 7909446650894005793
+    second: wind_dragon_adult_happy_35
+  - first:
+      213: -7868319261474003473
+    second: wind_dragon_adult_happy_36
+  - first:
+      213: 5391211089273871006
+    second: wind_dragon_adult_happy_37
+  - first:
+      213: 4872317599838163504
+    second: wind_dragon_adult_happy_38
+  - first:
+      213: -3857477480209698447
+    second: wind_dragon_adult_happy_39
+  - first:
+      213: -3007560818278133637
+    second: wind_dragon_adult_happy_40
+  - first:
+      213: 4922221230929180014
+    second: wind_dragon_adult_happy_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da88ec2889a1a80b0800000000000000
+      internalID: -5725734733916239699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85fcf7adfb8370d0800000000000000
+      internalID: -3426240969937455734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3468dc67feed32b0800000000000000
+      internalID: -5603059614928575429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8070ab0c94768850800000000000000
+      internalID: 6378914135775670412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddf77b6a726866e0800000000000000
+      internalID: -1844115769479660074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa4a4b58e8262510800000000000000
+      internalID: 1523950502340610807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d827cceea951e40800000000000000
+      internalID: 5626573659892256154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528db541ee9f5c360800000000000000
+      internalID: 7189427181105960997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c860b1e52e838d1b0800000000000000
+      internalID: -5631688789134211444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eee724feed083a60800000000000000
+      internalID: 7653882886665793250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36de5e99bf5594d0800000000000000
+      internalID: -3128489115308337604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wind_dragon_adult_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388e8e43828580880800000000000000
+      internalID: -8644562555028051837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wind_dragon_adult_happy_0: -5725734733916239699
+      wind_dragon_adult_happy_1: -3426240969937455734
+      wind_dragon_adult_happy_10: -3128489115308337604
+      wind_dragon_adult_happy_11: -8644562555028051837
+      wind_dragon_adult_happy_12: -581550377768837901
+      wind_dragon_adult_happy_13: -5044924863755105765
+      wind_dragon_adult_happy_14: 72951053217513531
+      wind_dragon_adult_happy_15: -8020761860819696653
+      wind_dragon_adult_happy_16: -9135265746288134438
+      wind_dragon_adult_happy_17: -2277352024186968155
+      wind_dragon_adult_happy_18: 2502070227719973760
+      wind_dragon_adult_happy_19: 2277942419108068839
+      wind_dragon_adult_happy_2: -5603059614928575429
+      wind_dragon_adult_happy_20: 646118015013791021
+      wind_dragon_adult_happy_21: -1655940883881306410
+      wind_dragon_adult_happy_22: -6742488805036062070
+      wind_dragon_adult_happy_23: 4240193684665507762
+      wind_dragon_adult_happy_24: -1035430272418603391
+      wind_dragon_adult_happy_25: -350772544584808663
+      wind_dragon_adult_happy_26: 3448973343541000773
+      wind_dragon_adult_happy_27: 1530585056727620056
+      wind_dragon_adult_happy_28: -439171489705289369
+      wind_dragon_adult_happy_29: -6206019004235552918
+      wind_dragon_adult_happy_3: 6378914135775670412
+      wind_dragon_adult_happy_30: 5842521959791722363
+      wind_dragon_adult_happy_31: 6856920682912068732
+      wind_dragon_adult_happy_32: 9036896965190582385
+      wind_dragon_adult_happy_33: -1483259952572433497
+      wind_dragon_adult_happy_34: 3701022855994777724
+      wind_dragon_adult_happy_35: 7909446650894005793
+      wind_dragon_adult_happy_36: -7868319261474003473
+      wind_dragon_adult_happy_37: 5391211089273871006
+      wind_dragon_adult_happy_38: 4872317599838163504
+      wind_dragon_adult_happy_39: -3857477480209698447
+      wind_dragon_adult_happy_4: -1844115769479660074
+      wind_dragon_adult_happy_40: -3007560818278133637
+      wind_dragon_adult_happy_41: 4922221230929180014
+      wind_dragon_adult_happy_5: 1523950502340610807
+      wind_dragon_adult_happy_6: 5626573659892256154
+      wind_dragon_adult_happy_7: 7189427181105960997
+      wind_dragon_adult_happy_8: -5631688789134211444
+      wind_dragon_adult_happy_9: 7653882886665793250
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

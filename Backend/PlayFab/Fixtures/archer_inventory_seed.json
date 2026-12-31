@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "instanceId": "dev_be6df62115a340ea817c252b36824ed7",
+      "itemType": "Helmet",
+      "equipmentSlot": "Helmet",
+      "grade": "D",
+      "enhancementLevel": "0",
+      "options": [],
+      "locked": false
+    },
+    {
+      "instanceId": "dev_6aac2c20842d49e7a1fccb2bfc88e374",
+      "itemType": "Armor",
+      "equipmentSlot": "Armor",
+      "grade": "D",
+      "enhancementLevel": "0",
+      "options": [],
+      "locked": false
+    },
+    {
+      "instanceId": "dev_dc666b0242f24d9ca8a8d262614e060b",
+      "itemType": "Bow",
+      "equipmentSlot": "Weapon",
+      "grade": "C",
+      "enhancementLevel": "0",
+      "options": [],
+      "locked": false
+    },
+    {
+      "instanceId": "dev_9cfd7d7b691c4bd2b131d78bf462aaa7",
+      "itemType": "Arrow",
+      "equipmentSlot": "Offhand",
+      "grade": "C",
+      "enhancementLevel": "0",
+      "options": [],
+      "locked": false
+    },
+    {
+      "instanceId": "dev_eaeb303b40e548cba9fe8638ab1e6820",
+      "itemType": "Gloves",
+      "equipmentSlot": "Gloves",
+      "grade": "B",
+      "enhancementLevel": "0",
+      "options": [],
+      "locked": false
+    },
+    {
+      "instanceId": "dev_c645e386e4884f28bcbd11b3f07abefe",
+      "itemType": "Ring",
+      "equipmentSlot": "Ring",
+      "grade": "A",
+      "enhancementLevel": "0",
+      "options": [],
+      "locked": false
+    }
+  ]
+}

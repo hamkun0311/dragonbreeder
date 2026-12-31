@@ -1,0 +1,5 @@
+﻿if(!EditorApplication.isPlaying||!DragonBreeder.Testing.OfflineUiSession.Enabled)throw new System.Exception("Offline required");
+var s=DragonBreeder.Testing.OfflineUiSession.Instance;var q=UnityEngine.Object.FindFirstObjectByType<DragonBreeder.Lobby.QuestScreenController>();
+foreach(var d in UnityEngine.Object.FindObjectsByType<DragonBreeder.Lobby.OperationDialog>(FindObjectsInactive.Include,FindObjectsSortMode.None))if(d.gameObject.activeInHierarchy&&d.State==DragonBreeder.Lobby.OperationDialogState.Result)d.confirmButton.onClick.Invoke();
+q.nest.Close();q.Open();for(int i=0;i<2;i++){var state=s.Quest.slots[i];state.hourlyGold=DragonBreeder.Lobby.QuestRules.HourlyGold(s.Dragons.First(d=>d.instanceId==state.dragonId));state.productionSeconds=DragonBreeder.Lobby.QuestRules.MaxSeconds*(i==0?.5:1);state.accruedGold=state.hourlyGold*(i==0?6:12);}s.Publish("Half/full gauge visual fixture");
+ScreenCapture.CaptureScreenshot("D:/Dev/Game/DragonBreeder/DragonBreeder/Docs/QuestMenu/20261106_DirectActions/quest-gauges-play.png");return true;

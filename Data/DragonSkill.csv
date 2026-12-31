@@ -1,0 +1,23 @@
+skillId,element,skillType,skillName,effectType,targetType,range,projectileCount,targetCount,bounceCount,damageMultiplier,effectValue,effectUnit,durationSeconds,cooldownSeconds,areaRadius,stackPolicy,description,reviewStatus
+FIRE_BASIC,fire,BASIC,폭발 투사체,EXPLOSION_DAMAGE,ENEMY_AREA,2,1,,,1,,,,,1.5,,투사체 적중 시 반경 1.5 Unity 유닛 폭발; 범위 내 각 적에게 공격력 100% 피해,CONFIRMED
+FIRE_ACTIVE,fire,ACTIVE,6방향 화염탄,RADIAL_PROJECTILES,ENEMY_DIRECTION,2,6,,,1,,,,10,,,6방향으로 투사체 1개씩 발사; 각 투사체 공격력 100% 피해,CONFIRMED
+ICE_BASIC,ice,BASIC,빙결 투사체,FREEZE_DAMAGE,ENEMY_SINGLE,2,1,1,,1,,,3,,,REFRESH,적중한 적에게 공격력 100% 피해 및 3초 빙결,CONFIRMED
+ICE_ACTIVE,ice,ACTIVE,광역 빙결,FREEZE,ENEMY_NEAREST,2,,6,,,,,3,10,,REFRESH,사거리 내 가까운 적 최대 6마리 3초 빙결; 별도 피해 없음,CONFIRMED
+LIGHTNING_BASIC,thunder,BASIC,연쇄 번개탄,CHAIN_DAMAGE,ENEMY_CHAIN,2,1,,3,1,,,,,,,첫 적중 후 최대 3회 튕김; 각 적중 공격력 100% 피해,CONFIRMED
+LIGHTNING_ACTIVE,thunder,ACTIVE,6대상 낙뢰,LIGHTNING_DAMAGE,ENEMY_NEAREST,2,,6,,1,,,,10,,,사거리 내 가까운 적 최대 6마리 각각 공격력 100% 피해,CONFIRMED
+GOLD_BASIC,gold,BASIC,일반 투사체,DIRECT_DAMAGE,ENEMY_SINGLE,2,1,1,,1,,,,,,,투사체 1개 공격력 100% 피해,CONFIRMED
+GOLD_ACTIVE,gold,ACTIVE,치유,HEAL_PERCENT,ALL_ALLIES,2,,,,,1,percent_max_hp,,10,,,캐릭터 및 아군 드래곤 각각의 최대 체력 1% 회복; 현재 체력은 최대 체력을 초과하지 않음,CONFIRMED
+WIND_BASIC,wind,BASIC,넉백 투사체,KNOCKBACK_DAMAGE,ENEMY_SINGLE,2,1,1,,1,2,unity_unit,,,,,공격력 100% 피해와 2 Unity 유닛 넉백,CONFIRMED
+WIND_ACTIVE,wind,ACTIVE,관통 회오리,PIERCE_KNOCKBACK_DAMAGE,ENEMY_LINE,2,1,,,1,2,unity_unit,,10,,,관통 회오리 1개; 적별 1회 피해(공격력 100%) 및 2 Unity 유닛 넉백,CONFIRMED
+WATER_BASIC,water,BASIC,감속 투사체,SLOW_DAMAGE,ENEMY_SINGLE,2,1,1,,1,30,percent_move_speed_reduction,3,,,REFRESH,공격력 100% 피해와 이동속도 30% 감소; 감속 3초 지속,CONFIRMED
+WATER_ACTIVE,water,ACTIVE,물웅덩이 3개,PUDDLE_SLOW,ENEMY_AREA,2,3,,,,30,percent_move_speed_reduction,3,10,2,REFRESH,반경 2 Unity 유닛 물웅덩이 3개 생성; 3초 지속; 안에 있는 적 이동속도 30% 감소; 동일 감속 중첩 없이 지속시간 갱신,CONFIRMED
+EARTH_BASIC,earth,BASIC,일반 투사체,DIRECT_DAMAGE,ENEMY_SINGLE,2,1,1,,1,,,,,,,투사체 1개 공격력 100% 피해,CONFIRMED
+EARTH_ACTIVE,earth,ACTIVE,체력 증폭,BUFF_MAX_HP,ALLY,2,,,,,1,percent_max_hp,3,10,,ADDITIVE_UNCAPPED,아군 최대 체력 1% 증가; 동일 버프 합산 및 각 효과 독립 만료,CONFIRMED
+DARK_BASIC,dark,BASIC,일반 투사체,DIRECT_DAMAGE,ENEMY_SINGLE,2,1,1,,1,,,,,,,투사체 1개 공격력 100% 피해,CONFIRMED
+DARK_ACTIVE,dark,ACTIVE,혼돈,CONFUSION,ENEMY_NEAREST,2,,6,,,,,3,10,,REFRESH,사거리 내 가까운 적 최대 6마리 3초 혼돈; 혼돈된 적은 같은 편을 공격,CONFIRMED
+SILVER_BASIC,silver,BASIC,일반 투사체,DIRECT_DAMAGE,ENEMY_SINGLE,2,1,1,,1,,,,,,,투사체 1개 공격력 100% 피해,CONFIRMED
+SILVER_ACTIVE,silver,ACTIVE,공격력 증폭,BUFF_ATTACK,ALLY,2,,,,,1,percent_attack,3,10,,ADDITIVE_UNCAPPED,아군 공격력 1% 증가; 동일 버프 합산 및 각 효과 독립 만료,CONFIRMED
+FOG_BASIC,fog,BASIC,일반 투사체,DIRECT_DAMAGE,ENEMY_SINGLE,2,1,1,,1,,,,,,,투사체 1개 공격력 100% 피해,CONFIRMED
+FOG_ACTIVE,fog,ACTIVE,회피 증폭,BUFF_DODGE,ALLY,2,,,,,1,percentage_point_dodge,3,10,,ADDITIVE_UNCAPPED,아군 회피 확률 1%p 증가; 버프 중첩 상한 없음; 최종 회피 확률 상한 75%,CONFIRMED
+TIME_BASIC,time,BASIC,일반 투사체,DIRECT_DAMAGE,ENEMY_SINGLE,2,1,1,,1,,,,,,,투사체 1개 공격력 100% 피해,CONFIRMED
+TIME_ACTIVE,time,ACTIVE,공격속도 증폭,BUFF_ATTACK_HASTE,ALLY,2,,,,,1,percent_attack_haste,3,10,,ADDITIVE_UNCAPPED,아군 공격속도 가속 1% 증가; 버프 중첩 상한 없음; 캐릭터/드래곤 최소 공격 간격 적용,CONFIRMED

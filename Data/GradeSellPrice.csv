@@ -1,0 +1,6 @@
+﻿grade,baseSellPrice,sellPricePerGrowth,growthRatePercent,equipmentGrowthCountRule,dragonGrowthCountRule,description
+D,20,2,10,enhanceLevel,"max(level-1,0)",장비 강화 횟수 및 드래곤 레벨업 횟수에 따른 단순 가산 판매가격
+C,80,8,10,enhanceLevel,"max(level-1,0)",장비 강화 횟수 및 드래곤 레벨업 횟수에 따른 단순 가산 판매가격
+B,180,18,10,enhanceLevel,"max(level-1,0)",장비 강화 횟수 및 드래곤 레벨업 횟수에 따른 단순 가산 판매가격
+A,320,32,10,enhanceLevel,"max(level-1,0)",장비 강화 횟수 및 드래곤 레벨업 횟수에 따른 단순 가산 판매가격
+S,500,50,10,enhanceLevel,"max(level-1,0)",장비 강화 횟수 및 드래곤 레벨업 횟수에 따른 단순 가산 판매가격

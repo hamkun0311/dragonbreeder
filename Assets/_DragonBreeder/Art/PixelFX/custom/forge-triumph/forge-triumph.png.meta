@@ -1,0 +1,2048 @@
+fileFormatVersion: 2
+guid: b8f7dd32656eafc44b6eebbb273fc826
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1127437196253695659
+    second: forge-triumph_0
+  - first:
+      213: 7231507693901710985
+    second: forge-triumph_1
+  - first:
+      213: 2447178818781327159
+    second: forge-triumph_2
+  - first:
+      213: 8007668915713915417
+    second: forge-triumph_3
+  - first:
+      213: 9069269246347617720
+    second: forge-triumph_4
+  - first:
+      213: 4963728854688505907
+    second: forge-triumph_5
+  - first:
+      213: 1361006617527176884
+    second: forge-triumph_6
+  - first:
+      213: -8114467456420923834
+    second: forge-triumph_7
+  - first:
+      213: -3406539622950655872
+    second: forge-triumph_8
+  - first:
+      213: 5254331125082121539
+    second: forge-triumph_9
+  - first:
+      213: -7605550777800193661
+    second: forge-triumph_10
+  - first:
+      213: 8861190781870938475
+    second: forge-triumph_11
+  - first:
+      213: -8785879115383226312
+    second: forge-triumph_12
+  - first:
+      213: 5738843572451013236
+    second: forge-triumph_13
+  - first:
+      213: 6519155287303607039
+    second: forge-triumph_14
+  - first:
+      213: -1211294146830880648
+    second: forge-triumph_15
+  - first:
+      213: -1441934639600022729
+    second: forge-triumph_16
+  - first:
+      213: 8297133358240991901
+    second: forge-triumph_17
+  - first:
+      213: -3294203767310123190
+    second: forge-triumph_18
+  - first:
+      213: 3761642973778173665
+    second: forge-triumph_19
+  - first:
+      213: -3817672571387004943
+    second: forge-triumph_20
+  - first:
+      213: -7441513750342768675
+    second: forge-triumph_21
+  - first:
+      213: -7301158346646572047
+    second: forge-triumph_22
+  - first:
+      213: 5121198631981679701
+    second: forge-triumph_23
+  - first:
+      213: 2805456477035624725
+    second: forge-triumph_24
+  - first:
+      213: -8921006161834619410
+    second: forge-triumph_25
+  - first:
+      213: 6527226145702042652
+    second: forge-triumph_26
+  - first:
+      213: 1644562004834976924
+    second: forge-triumph_27
+  - first:
+      213: -2528622799298399488
+    second: forge-triumph_28
+  - first:
+      213: -7062034019254411628
+    second: forge-triumph_29
+  - first:
+      213: -6306235634126383053
+    second: forge-triumph_30
+  - first:
+      213: -2777797680845837492
+    second: forge-triumph_31
+  - first:
+      213: -3314089373289338393
+    second: forge-triumph_32
+  - first:
+      213: -3408356164895676538
+    second: forge-triumph_33
+  - first:
+      213: -5812227600055085079
+    second: forge-triumph_34
+  - first:
+      213: -2901052227018600705
+    second: forge-triumph_35
+  - first:
+      213: -7847677592759329566
+    second: forge-triumph_36
+  - first:
+      213: 5207540761544409688
+    second: forge-triumph_37
+  - first:
+      213: 7784490145847497240
+    second: forge-triumph_38
+  - first:
+      213: -3356064400818343656
+    second: forge-triumph_39
+  - first:
+      213: 6152290383591911667
+    second: forge-triumph_40
+  - first:
+      213: 7828870967274993307
+    second: forge-triumph_41
+  - first:
+      213: 506352717106511039
+    second: forge-triumph_42
+  - first:
+      213: 9158931762950271053
+    second: forge-triumph_43
+  - first:
+      213: -5500490718508634713
+    second: forge-triumph_44
+  - first:
+      213: 1704785878364226815
+    second: forge-triumph_45
+  - first:
+      213: -3877564310892336232
+    second: forge-triumph_46
+  - first:
+      213: 6791242788212054781
+    second: forge-triumph_47
+  - first:
+      213: -5996854582687771022
+    second: forge-triumph_48
+  - first:
+      213: 3498098648008280302
+    second: forge-triumph_49
+  - first:
+      213: -1678277189329138856
+    second: forge-triumph_50
+  - first:
+      213: -5072581093697048543
+    second: forge-triumph_51
+  - first:
+      213: -2750134790390192365
+    second: forge-triumph_52
+  - first:
+      213: -2216123335090611795
+    second: forge-triumph_53
+  - first:
+      213: -5373635595414456291
+    second: forge-triumph_54
+  - first:
+      213: -7107425953265851442
+    second: forge-triumph_55
+  - first:
+      213: -4322231646965121583
+    second: forge-triumph_56
+  - first:
+      213: -2165892519965049155
+    second: forge-triumph_57
+  - first:
+      213: -6325041787182085436
+    second: forge-triumph_58
+  - first:
+      213: -2882943153269139840
+    second: forge-triumph_59
+  - first:
+      213: 4031469517756991391
+    second: forge-triumph_60
+  - first:
+      213: -2676324770598610089
+    second: forge-triumph_61
+  - first:
+      213: -2559451774545924518
+    second: forge-triumph_62
+  - first:
+      213: 5366664049736075330
+    second: forge-triumph_63
+  - first:
+      213: 5839685068109613391
+    second: forge-triumph_64
+  - first:
+      213: 5521826136166499384
+    second: forge-triumph_65
+  - first:
+      213: -2311114375504966553
+    second: forge-triumph_66
+  - first:
+      213: -4146417357655569251
+    second: forge-triumph_67
+  - first:
+      213: -4177872144644089534
+    second: forge-triumph_68
+  - first:
+      213: 2581382786811169458
+    second: forge-triumph_69
+  - first:
+      213: 3674623515265006756
+    second: forge-triumph_70
+  - first:
+      213: -3524965303000333760
+    second: forge-triumph_71
+  - first:
+      213: 5353243004586605017
+    second: forge-triumph_72
+  - first:
+      213: -7639570518864848657
+    second: forge-triumph_73
+  - first:
+      213: 1814780651749628202
+    second: forge-triumph_74
+  - first:
+      213: -1848945184058854446
+    second: forge-triumph_75
+  - first:
+      213: 8886813134976628498
+    second: forge-triumph_76
+  - first:
+      213: -5966729446097292470
+    second: forge-triumph_77
+  - first:
+      213: -4501508750846482955
+    second: forge-triumph_78
+  - first:
+      213: 8119054880992726002
+    second: forge-triumph_79
+  - first:
+      213: 2670095724764162240
+    second: forge-triumph_80
+  - first:
+      213: 7102463241397175198
+    second: forge-triumph_81
+  - first:
+      213: 4199293375512577431
+    second: forge-triumph_82
+  - first:
+      213: -7174251642149615025
+    second: forge-triumph_83
+  - first:
+      213: -458668247694017789
+    second: forge-triumph_84
+  - first:
+      213: 7137152165884760761
+    second: forge-triumph_85
+  - first:
+      213: -6596513187850431082
+    second: forge-triumph_86
+  - first:
+      213: -4382124628644661873
+    second: forge-triumph_87
+  - first:
+      213: -1074556065678282647
+    second: forge-triumph_88
+  - first:
+      213: 2749422301059795292
+    second: forge-triumph_89
+  - first:
+      213: -2501624601307016091
+    second: forge-triumph_90
+  - first:
+      213: -4997922709642632565
+    second: forge-triumph_91
+  - first:
+      213: 8084626437175629206
+    second: forge-triumph_92
+  - first:
+      213: -6385711296036242058
+    second: forge-triumph_93
+  - first:
+      213: 3477729426598688603
+    second: forge-triumph_94
+  - first:
+      213: -7769293063277348035
+    second: forge-triumph_95
+  - first:
+      213: -1270008260661685621
+    second: forge-triumph_96
+  - first:
+      213: -2093598321374558234
+    second: forge-triumph_97
+  - first:
+      213: 1941011877967580573
+    second: forge-triumph_98
+  - first:
+      213: -2205771504581052241
+    second: forge-triumph_99
+  - first:
+      213: 1580956912121310855
+    second: forge-triumph_100
+  - first:
+      213: 3677034376551300905
+    second: forge-triumph_101
+  - first:
+      213: -1250517177983349850
+    second: forge-triumph_102
+  - first:
+      213: -4848867731201305586
+    second: forge-triumph_103
+  - first:
+      213: 7649551145533546807
+    second: forge-triumph_104
+  - first:
+      213: 8857772799992349226
+    second: forge-triumph_105
+  - first:
+      213: 3059026776978084593
+    second: forge-triumph_106
+  - first:
+      213: -8919721257751577659
+    second: forge-triumph_107
+  - first:
+      213: 3797127518625522001
+    second: forge-triumph_108
+  - first:
+      213: -7437721071933613049
+    second: forge-triumph_109
+  - first:
+      213: 1709681267974576126
+    second: forge-triumph_110
+  - first:
+      213: -4485926165559970039
+    second: forge-triumph_111
+  - first:
+      213: 1564635887504224404
+    second: forge-triumph_112
+  - first:
+      213: 4801472435973865881
+    second: forge-triumph_113
+  - first:
+      213: -488381630068251524
+    second: forge-triumph_114
+  - first:
+      213: 910699625211571979
+    second: forge-triumph_115
+  - first:
+      213: 1976384116107080546
+    second: forge-triumph_116
+  - first:
+      213: -8481760813520202962
+    second: forge-triumph_117
+  - first:
+      213: -1032364665887255853
+    second: forge-triumph_118
+  - first:
+      213: -1759075598267870992
+    second: forge-triumph_119
+  - first:
+      213: 4581581713238743566
+    second: forge-triumph_120
+  - first:
+      213: -746294658539792215
+    second: forge-triumph_121
+  - first:
+      213: -5668951412576659940
+    second: forge-triumph_122
+  - first:
+      213: -3914283045649479219
+    second: forge-triumph_123
+  - first:
+      213: 347510457863326216
+    second: forge-triumph_124
+  - first:
+      213: 1543431440454349825
+    second: forge-triumph_125
+  - first:
+      213: 8320635371850514219
+    second: forge-triumph_126
+  - first:
+      213: 3390778703495534283
+    second: forge-triumph_127
+  - first:
+      213: -7397826620906585189
+    second: forge-triumph_128
+  - first:
+      213: 2795266140390434839
+    second: forge-triumph_129
+  - first:
+      213: -6561509431156020084
+    second: forge-triumph_130
+  - first:
+      213: -5814460364702112984
+    second: forge-triumph_131
+  - first:
+      213: -8502051340082544560
+    second: forge-triumph_132
+  - first:
+      213: -635384178456342410
+    second: forge-triumph_133
+  - first:
+      213: 5316550603432466330
+    second: forge-triumph_134
+  - first:
+      213: 8606896639980225853
+    second: forge-triumph_135
+  - first:
+      213: 602269459950560257
+    second: forge-triumph_136
+  - first:
+      213: 4130140558838901276
+    second: forge-triumph_137
+  - first:
+      213: -5149059172609987676
+    second: forge-triumph_138
+  - first:
+      213: 3985275996815335318
+    second: forge-triumph_139
+  - first:
+      213: 1487280634657310808
+    second: forge-triumph_140
+  - first:
+      213: -7039946836081198570
+    second: forge-triumph_141
+  - first:
+      213: -4655723392756472915
+    second: forge-triumph_142
+  - first:
+      213: 1636175599709573049
+    second: forge-triumph_143
+  - first:
+      213: 3039427338641400276
+    second: forge-triumph_144
+  - first:
+      213: 7160366018456686161
+    second: forge-triumph_145
+  - first:
+      213: 7612094559636464559
+    second: forge-triumph_146
+  - first:
+      213: -7503151551903335750
+    second: forge-triumph_147
+  - first:
+      213: -3485916143215337342
+    second: forge-triumph_148
+  - first:
+      213: 5309903035201744104
+    second: forge-triumph_149
+  - first:
+      213: -4462270209804672063
+    second: forge-triumph_150
+  - first:
+      213: 1664433038060248851
+    second: forge-triumph_151
+  - first:
+      213: 9210491880352841778
+    second: forge-triumph_152
+  - first:
+      213: -8478317961652101930
+    second: forge-triumph_153
+  - first:
+      213: 6220435922992599211
+    second: forge-triumph_154
+  - first:
+      213: -4763492978261395978
+    second: forge-triumph_155
+  - first:
+      213: 1689675858759214440
+    second: forge-triumph_156
+  - first:
+      213: 1230452825458713291
+    second: forge-triumph_157
+  - first:
+      213: 4313493170294983068
+    second: forge-triumph_158
+  - first:
+      213: -6818331660792361117
+    second: forge-triumph_159
+  - first:
+      213: -454178613782460691
+    second: forge-triumph_160
+  - first:
+      213: -1858820319955854744
+    second: forge-triumph_161
+  - first:
+      213: 4646517632935601294
+    second: forge-triumph_162
+  - first:
+      213: 5744206800632065294
+    second: forge-triumph_163
+  - first:
+      213: 2289880181712156483
+    second: forge-triumph_164
+  - first:
+      213: 2756247277148777975
+    second: forge-triumph_165
+  - first:
+      213: 1621786075466531100
+    second: forge-triumph_166
+  - first:
+      213: 2639757316050364600
+    second: forge-triumph_167
+  - first:
+      213: 1918554358380327803
+    second: forge-triumph_168
+  - first:
+      213: -2039495349981283460
+    second: forge-triumph_169
+  - first:
+      213: -1991387601639365357
+    second: forge-triumph_170
+  - first:
+      213: -1109865403262915743
+    second: forge-triumph_171
+  - first:
+      213: 7484916703943887991
+    second: forge-triumph_172
+  - first:
+      213: 9052732408886780779
+    second: forge-triumph_173
+  - first:
+      213: -1478131310071623861
+    second: forge-triumph_174
+  - first:
+      213: -8488810488142267952
+    second: forge-triumph_175
+  - first:
+      213: 3082641353476101600
+    second: forge-triumph_176
+  - first:
+      213: -1862522728799101060
+    second: forge-triumph_177
+  - first:
+      213: -4650275459719052139
+    second: forge-triumph_178
+  - first:
+      213: 3773696966213723342
+    second: forge-triumph_179
+  - first:
+      213: 2391778469442770357
+    second: forge-triumph_180
+  - first:
+      213: 3207829432080231689
+    second: forge-triumph_181
+  - first:
+      213: -8774917609914760879
+    second: forge-triumph_182
+  - first:
+      213: 4388446766986261949
+    second: forge-triumph_183
+  - first:
+      213: -4419570438478476543
+    second: forge-triumph_184
+  - first:
+      213: 6814390036082925776
+    second: forge-triumph_185
+  - first:
+      213: 585325044926757366
+    second: forge-triumph_186
+  - first:
+      213: -7164757586713502925
+    second: forge-triumph_187
+  - first:
+      213: 3474370919994776960
+    second: forge-triumph_188
+  - first:
+      213: -6789904299329252683
+    second: forge-triumph_189
+  - first:
+      213: 3147571401386300360
+    second: forge-triumph_190
+  - first:
+      213: -2572841267849855698
+    second: forge-triumph_191
+  - first:
+      213: 8799984041847138894
+    second: forge-triumph_192
+  - first:
+      213: 5920520082581497650
+    second: forge-triumph_193
+  - first:
+      213: -834776782898662015
+    second: forge-triumph_194
+  - first:
+      213: 5579321720497673158
+    second: forge-triumph_195
+  - first:
+      213: -8857058842432898659
+    second: forge-triumph_196
+  - first:
+      213: -254830570008233801
+    second: forge-triumph_197
+  - first:
+      213: -4891810689355269440
+    second: forge-triumph_198
+  - first:
+      213: 5359728366492270978
+    second: forge-triumph_199
+  - first:
+      213: -4173559980780570096
+    second: forge-triumph_200
+  - first:
+      213: -8525582489629789894
+    second: forge-triumph_201
+  - first:
+      213: 8694902333404783972
+    second: forge-triumph_202
+  - first:
+      213: -8621765048715863108
+    second: forge-triumph_203
+  - first:
+      213: -7667970858979967202
+    second: forge-triumph_204
+  - first:
+      213: -72219314854221264
+    second: forge-triumph_205
+  - first:
+      213: 3360154260069232738
+    second: forge-triumph_206
+  - first:
+      213: 591868045444103087
+    second: forge-triumph_207
+  - first:
+      213: 8586128703787680109
+    second: forge-triumph_208
+  - first:
+      213: 4281781450672003090
+    second: forge-triumph_209
+  - first:
+      213: 2490654358210267605
+    second: forge-triumph_210
+  - first:
+      213: 3084744804374120958
+    second: forge-triumph_211
+  - first:
+      213: 226285777693739223
+    second: forge-triumph_212
+  - first:
+      213: -6096255330391982457
+    second: forge-triumph_213
+  - first:
+      213: 1863505683507331448
+    second: forge-triumph_214
+  - first:
+      213: 3416015494934117808
+    second: forge-triumph_215
+  - first:
+      213: 4107099974151453549
+    second: forge-triumph_216
+  - first:
+      213: -8458467974778772059
+    second: forge-triumph_217
+  - first:
+      213: 3886107175319752817
+    second: forge-triumph_218
+  - first:
+      213: 852530771954864861
+    second: forge-triumph_219
+  - first:
+      213: -2825879880902103677
+    second: forge-triumph_220
+  - first:
+      213: -4359492650169921060
+    second: forge-triumph_221
+  - first:
+      213: 4239386905356937893
+    second: forge-triumph_222
+  - first:
+      213: -541842640882825597
+    second: forge-triumph_223
+  - first:
+      213: 6393232883403604021
+    second: forge-triumph_224
+  - first:
+      213: 6584187400989439265
+    second: forge-triumph_225
+  - first:
+      213: 5242984051872464628
+    second: forge-triumph_226
+  - first:
+      213: -3589040197819166308
+    second: forge-triumph_227
+  - first:
+      213: 6589001959356148994
+    second: forge-triumph_228
+  - first:
+      213: -7209580466683213981
+    second: forge-triumph_229
+  - first:
+      213: -1621757416937326603
+    second: forge-triumph_230
+  - first:
+      213: -6057134733858449198
+    second: forge-triumph_231
+  - first:
+      213: 7769811440244819168
+    second: forge-triumph_232
+  - first:
+      213: 5707500018830887619
+    second: forge-triumph_233
+  - first:
+      213: -4914496914028139898
+    second: forge-triumph_234
+  - first:
+      213: -3264010030685906152
+    second: forge-triumph_235
+  - first:
+      213: -7283749155118105251
+    second: forge-triumph_236
+  - first:
+      213: 9199449284855935430
+    second: forge-triumph_237
+  - first:
+      213: -4972625373185436140
+    second: forge-triumph_238
+  - first:
+      213: 484317238976530494
+    second: forge-triumph_239
+  - first:
+      213: 5158715085045985299
+    second: forge-triumph_240
+  - first:
+      213: -991479634266458685
+    second: forge-triumph_241
+  - first:
+      213: 4315618764310745898
+    second: forge-triumph_242
+  - first:
+      213: 3966481621740027375
+    second: forge-triumph_243
+  - first:
+      213: -7009670354030162641
+    second: forge-triumph_244
+  - first:
+      213: -507859294265037723
+    second: forge-triumph_245
+  - first:
+      213: 3096012740478418683
+    second: forge-triumph_246
+  - first:
+      213: -2388024512033104335
+    second: forge-triumph_247
+  - first:
+      213: -6610586778390578410
+    second: forge-triumph_248
+  - first:
+      213: -3467362720060729400
+    second: forge-triumph_249
+  - first:
+      213: 8664933919809256755
+    second: forge-triumph_250
+  - first:
+      213: -4835138148599336888
+    second: forge-triumph_251
+  - first:
+      213: -4507019356679840211
+    second: forge-triumph_252
+  - first:
+      213: -2469624549359465356
+    second: forge-triumph_253
+  - first:
+      213: 9012895182368983535
+    second: forge-triumph_254
+  - first:
+      213: -7754546427078036787
+    second: forge-triumph_255
+  - first:
+      213: -1578703030260507166
+    second: forge-triumph_256
+  - first:
+      213: -6683909661859068503
+    second: forge-triumph_257
+  - first:
+      213: 678277877595432296
+    second: forge-triumph_258
+  - first:
+      213: 6481497268573611739
+    second: forge-triumph_259
+  - first:
+      213: 3155209356340745029
+    second: forge-triumph_260
+  - first:
+      213: -6078504547929765614
+    second: forge-triumph_261
+  - first:
+      213: 6355149021338157849
+    second: forge-triumph_262
+  - first:
+      213: 4274744496771802871
+    second: forge-triumph_263
+  - first:
+      213: -46145553752916461
+    second: forge-triumph_264
+  - first:
+      213: 2320837198166169555
+    second: forge-triumph_265
+  - first:
+      213: 8137132743039906167
+    second: forge-triumph_266
+  - first:
+      213: -2780359445438646840
+    second: forge-triumph_267
+  - first:
+      213: 4994509394858925362
+    second: forge-triumph_268
+  - first:
+      213: 3399038254336456933
+    second: forge-triumph_269
+  - first:
+      213: -2234823068633766895
+    second: forge-triumph_270
+  - first:
+      213: -7748912968075328142
+    second: forge-triumph_271
+  - first:
+      213: -2609746280012041937
+    second: forge-triumph_272
+  - first:
+      213: 7969840532399837976
+    second: forge-triumph_273
+  - first:
+      213: 6498078047627866639
+    second: forge-triumph_274
+  - first:
+      213: -7384742853788138832
+    second: forge-triumph_275
+  - first:
+      213: 5054778351178830130
+    second: forge-triumph_276
+  - first:
+      213: -905878211923238914
+    second: forge-triumph_277
+  - first:
+      213: 5998891027131069066
+    second: forge-triumph_0000
+  - first:
+      213: 224722232066007986
+    second: forge-triumph_0001
+  - first:
+      213: 6945303728717904262
+    second: forge-triumph_0002
+  - first:
+      213: -6169365048432726856
+    second: forge-triumph_0003
+  - first:
+      213: -8012053153916706124
+    second: forge-triumph_0004
+  - first:
+      213: -4034459879800972263
+    second: forge-triumph_0005
+  - first:
+      213: 1975222844269074656
+    second: forge-triumph_0006
+  - first:
+      213: -870261876224560582
+    second: forge-triumph_0007
+  - first:
+      213: -5296119828236299921
+    second: forge-triumph_0008
+  - first:
+      213: -8677054332386331586
+    second: forge-triumph_0009
+  - first:
+      213: -8928311612544589271
+    second: forge-triumph_0010
+  - first:
+      213: 2683686086771661148
+    second: forge-triumph_0011
+  - first:
+      213: -1391638203075516852
+    second: forge-triumph_0012
+  - first:
+      213: -3393374969812581691
+    second: forge-triumph_0013
+  - first:
+      213: -1011705151289823937
+    second: forge-triumph_0014
+  - first:
+      213: 6562749860867379068
+    second: forge-triumph_0015
+  - first:
+      213: -2717793723995584782
+    second: forge-triumph_0016
+  - first:
+      213: -8297202104871627275
+    second: forge-triumph_0017
+  - first:
+      213: 6403702605293282787
+    second: forge-triumph_0018
+  - first:
+      213: -6412052698101016547
+    second: forge-triumph_0019
+  - first:
+      213: 3208587329953553709
+    second: forge-triumph_0020
+  - first:
+      213: 8799050689486197641
+    second: forge-triumph_0021
+  - first:
+      213: -5326529229031660671
+    second: forge-triumph_0022
+  - first:
+      213: 2754520105557636327
+    second: forge-triumph_0023
+  - first:
+      213: 1822706303682679038
+    second: forge-triumph_0024
+  - first:
+      213: -6137479823074730623
+    second: forge-triumph_0025
+  - first:
+      213: -1300991759905169
+    second: forge-triumph_0026
+  - first:
+      213: -9102644116233007154
+    second: forge-triumph_0027
+  - first:
+      213: -6333803628423284892
+    second: forge-triumph_0028
+  - first:
+      213: -6225664829441398002
+    second: forge-triumph_0029
+  - first:
+      213: -7066029884668815646
+    second: forge-triumph_0030
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: forge-triumph_0000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1000
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82fc6e0b97504350800000000000000
+      internalID: 5998891027131069066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0001
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1000
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b36d6fedaf5e1300800000000000000
+      internalID: 224722232066007986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0002
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1000
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6893d6781fca26060800000000000000
+      internalID: 6945303728717904262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0003
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1000
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bce476dc23026aa0800000000000000
+      internalID: -6169365048432726856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0004
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1000
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b22f3f2b187fc090800000000000000
+      internalID: -8012053153916706124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0005
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1000
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cd5e36d18b208c0800000000000000
+      internalID: -4034459879800972263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e815e036b6696b10800000000000000
+      internalID: 1975222844269074656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0007
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 800
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32f1163f653ce3f0800000000000000
+      internalID: -870261876224560582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0008
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 800
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61921683176086b0800000000000000
+      internalID: -5296119828236299921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0009
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 800
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e343955ce09e49780800000000000000
+      internalID: -8677054332386331586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0010
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922e84284e3481480800000000000000
+      internalID: -8928311612544589271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0011
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 800
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59dea2f64e5e3520800000000000000
+      internalID: 2683686086771661148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4622d17d68eface0800000000000000
+      internalID: -1391638203075516852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0013
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 600
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c28e9e917f48e0d0800000000000000
+      internalID: -3393374969812581691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0014
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 600
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3defef6683b5f1f0800000000000000
+      internalID: -1011705151289823937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0015
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 600
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f8ebe3a32931b50800000000000000
+      internalID: 6562749860867379068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0016
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 600
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6057ce105784ad0800000000000000
+      internalID: -2717793723995584782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0017
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 600
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5d08565aa6adc80800000000000000
+      internalID: -8297202104871627275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5efbb57958ed850800000000000000
+      internalID: 6403702605293282787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0019
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 400
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d189a982b00d307a0800000000000000
+      internalID: -6412052698101016547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0020
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 400
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d53b04d21378c20800000000000000
+      internalID: 3208587329953553709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0021
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 400
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9831b739bf18c1a70800000000000000
+      internalID: 8799050689486197641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0022
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 400
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18325d923ed5416b0800000000000000
+      internalID: -5326529229031660671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0023
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 400
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e43f6221750a3620800000000000000
+      internalID: 2754520105557636327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef01fd0e9bd8b4910800000000000000
+      internalID: 1822706303682679038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0025
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 200
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dd0816e9a43daa0800000000000000
+      internalID: -6137479823074730623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0026
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 200
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e8b4041c06bfff0800000000000000
+      internalID: -1300991759905169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0027
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 200
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfc1277769eca180800000000000000
+      internalID: -9102644116233007154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0028
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 200
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467ffba682fc918a0800000000000000
+      internalID: -6333803628423284892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0029
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 200
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ba08692def999a0800000000000000
+      internalID: -6225664829441398002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forge-triumph_0030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 200
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e65500e14b60fd90800000000000000
+      internalID: -7066029884668815646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      forge-triumph_0: 1127437196253695659
+      forge-triumph_0000: 5998891027131069066
+      forge-triumph_0001: 224722232066007986
+      forge-triumph_0002: 6945303728717904262
+      forge-triumph_0003: -6169365048432726856
+      forge-triumph_0004: -8012053153916706124
+      forge-triumph_0005: -4034459879800972263
+      forge-triumph_0006: 1975222844269074656
+      forge-triumph_0007: -870261876224560582
+      forge-triumph_0008: -5296119828236299921
+      forge-triumph_0009: -8677054332386331586
+      forge-triumph_0010: -8928311612544589271
+      forge-triumph_0011: 2683686086771661148
+      forge-triumph_0012: -1391638203075516852
+      forge-triumph_0013: -3393374969812581691
+      forge-triumph_0014: -1011705151289823937
+      forge-triumph_0015: 6562749860867379068
+      forge-triumph_0016: -2717793723995584782
+      forge-triumph_0017: -8297202104871627275
+      forge-triumph_0018: 6403702605293282787
+      forge-triumph_0019: -6412052698101016547
+      forge-triumph_0020: 3208587329953553709
+      forge-triumph_0021: 8799050689486197641
+      forge-triumph_0022: -5326529229031660671
+      forge-triumph_0023: 2754520105557636327
+      forge-triumph_0024: 1822706303682679038
+      forge-triumph_0025: -6137479823074730623
+      forge-triumph_0026: -1300991759905169
+      forge-triumph_0027: -9102644116233007154
+      forge-triumph_0028: -6333803628423284892
+      forge-triumph_0029: -6225664829441398002
+      forge-triumph_0030: -7066029884668815646
+      forge-triumph_1: 7231507693901710985
+      forge-triumph_10: -7605550777800193661
+      forge-triumph_100: 1580956912121310855
+      forge-triumph_101: 3677034376551300905
+      forge-triumph_102: -1250517177983349850
+      forge-triumph_103: -4848867731201305586
+      forge-triumph_104: 7649551145533546807
+      forge-triumph_105: 8857772799992349226
+      forge-triumph_106: 3059026776978084593
+      forge-triumph_107: -8919721257751577659
+      forge-triumph_108: 3797127518625522001
+      forge-triumph_109: -7437721071933613049
+      forge-triumph_11: 8861190781870938475
+      forge-triumph_110: 1709681267974576126
+      forge-triumph_111: -4485926165559970039
+      forge-triumph_112: 1564635887504224404
+      forge-triumph_113: 4801472435973865881
+      forge-triumph_114: -488381630068251524
+      forge-triumph_115: 910699625211571979
+      forge-triumph_116: 1976384116107080546
+      forge-triumph_117: -8481760813520202962
+      forge-triumph_118: -1032364665887255853
+      forge-triumph_119: -1759075598267870992
+      forge-triumph_12: -8785879115383226312
+      forge-triumph_120: 4581581713238743566
+      forge-triumph_121: -746294658539792215
+      forge-triumph_122: -5668951412576659940
+      forge-triumph_123: -3914283045649479219
+      forge-triumph_124: 347510457863326216
+      forge-triumph_125: 1543431440454349825
+      forge-triumph_126: 8320635371850514219
+      forge-triumph_127: 3390778703495534283
+      forge-triumph_128: -7397826620906585189
+      forge-triumph_129: 2795266140390434839
+      forge-triumph_13: 5738843572451013236
+      forge-triumph_130: -6561509431156020084
+      forge-triumph_131: -5814460364702112984
+      forge-triumph_132: -8502051340082544560
+      forge-triumph_133: -635384178456342410
+      forge-triumph_134: 5316550603432466330
+      forge-triumph_135: 8606896639980225853
+      forge-triumph_136: 602269459950560257
+      forge-triumph_137: 4130140558838901276
+      forge-triumph_138: -5149059172609987676
+      forge-triumph_139: 3985275996815335318
+      forge-triumph_14: 6519155287303607039
+      forge-triumph_140: 1487280634657310808
+      forge-triumph_141: -7039946836081198570
+      forge-triumph_142: -4655723392756472915
+      forge-triumph_143: 1636175599709573049
+      forge-triumph_144: 3039427338641400276
+      forge-triumph_145: 7160366018456686161
+      forge-triumph_146: 7612094559636464559
+      forge-triumph_147: -7503151551903335750
+      forge-triumph_148: -3485916143215337342
+      forge-triumph_149: 5309903035201744104
+      forge-triumph_15: -1211294146830880648
+      forge-triumph_150: -4462270209804672063
+      forge-triumph_151: 1664433038060248851
+      forge-triumph_152: 9210491880352841778
+      forge-triumph_153: -8478317961652101930
+      forge-triumph_154: 6220435922992599211
+      forge-triumph_155: -4763492978261395978
+      forge-triumph_156: 1689675858759214440
+      forge-triumph_157: 1230452825458713291
+      forge-triumph_158: 4313493170294983068
+      forge-triumph_159: -6818331660792361117
+      forge-triumph_16: -1441934639600022729
+      forge-triumph_160: -454178613782460691
+      forge-triumph_161: -1858820319955854744
+      forge-triumph_162: 4646517632935601294
+      forge-triumph_163: 5744206800632065294
+      forge-triumph_164: 2289880181712156483
+      forge-triumph_165: 2756247277148777975
+      forge-triumph_166: 1621786075466531100
+      forge-triumph_167: 2639757316050364600
+      forge-triumph_168: 1918554358380327803
+      forge-triumph_169: -2039495349981283460
+      forge-triumph_17: 8297133358240991901
+      forge-triumph_170: -1991387601639365357
+      forge-triumph_171: -1109865403262915743
+      forge-triumph_172: 7484916703943887991
+      forge-triumph_173: 9052732408886780779
+      forge-triumph_174: -1478131310071623861
+      forge-triumph_175: -8488810488142267952
+      forge-triumph_176: 3082641353476101600
+      forge-triumph_177: -1862522728799101060
+      forge-triumph_178: -4650275459719052139
+      forge-triumph_179: 3773696966213723342
+      forge-triumph_18: -3294203767310123190
+      forge-triumph_180: 2391778469442770357
+      forge-triumph_181: 3207829432080231689
+      forge-triumph_182: -8774917609914760879
+      forge-triumph_183: 4388446766986261949
+      forge-triumph_184: -4419570438478476543
+      forge-triumph_185: 6814390036082925776
+      forge-triumph_186: 585325044926757366
+      forge-triumph_187: -7164757586713502925
+      forge-triumph_188: 3474370919994776960
+      forge-triumph_189: -6789904299329252683
+      forge-triumph_19: 3761642973778173665
+      forge-triumph_190: 3147571401386300360
+      forge-triumph_191: -2572841267849855698
+      forge-triumph_192: 8799984041847138894
+      forge-triumph_193: 5920520082581497650
+      forge-triumph_194: -834776782898662015
+      forge-triumph_195: 5579321720497673158
+      forge-triumph_196: -8857058842432898659
+      forge-triumph_197: -254830570008233801
+      forge-triumph_198: -4891810689355269440
+      forge-triumph_199: 5359728366492270978
+      forge-triumph_2: 2447178818781327159
+      forge-triumph_20: -3817672571387004943
+      forge-triumph_200: -4173559980780570096
+      forge-triumph_201: -8525582489629789894
+      forge-triumph_202: 8694902333404783972
+      forge-triumph_203: -8621765048715863108
+      forge-triumph_204: -7667970858979967202
+      forge-triumph_205: -72219314854221264
+      forge-triumph_206: 3360154260069232738
+      forge-triumph_207: 591868045444103087
+      forge-triumph_208: 8586128703787680109
+      forge-triumph_209: 4281781450672003090
+      forge-triumph_21: -7441513750342768675
+      forge-triumph_210: 2490654358210267605
+      forge-triumph_211: 3084744804374120958
+      forge-triumph_212: 226285777693739223
+      forge-triumph_213: -6096255330391982457
+      forge-triumph_214: 1863505683507331448
+      forge-triumph_215: 3416015494934117808
+      forge-triumph_216: 4107099974151453549
+      forge-triumph_217: -8458467974778772059
+      forge-triumph_218: 3886107175319752817
+      forge-triumph_219: 852530771954864861
+      forge-triumph_22: -7301158346646572047
+      forge-triumph_220: -2825879880902103677
+      forge-triumph_221: -4359492650169921060
+      forge-triumph_222: 4239386905356937893
+      forge-triumph_223: -541842640882825597
+      forge-triumph_224: 6393232883403604021
+      forge-triumph_225: 6584187400989439265
+      forge-triumph_226: 5242984051872464628
+      forge-triumph_227: -3589040197819166308
+      forge-triumph_228: 6589001959356148994
+      forge-triumph_229: -7209580466683213981
+      forge-triumph_23: 5121198631981679701
+      forge-triumph_230: -1621757416937326603
+      forge-triumph_231: -6057134733858449198
+      forge-triumph_232: 7769811440244819168
+      forge-triumph_233: 5707500018830887619
+      forge-triumph_234: -4914496914028139898
+      forge-triumph_235: -3264010030685906152
+      forge-triumph_236: -7283749155118105251
+      forge-triumph_237: 9199449284855935430
+      forge-triumph_238: -4972625373185436140
+      forge-triumph_239: 484317238976530494
+      forge-triumph_24: 2805456477035624725
+      forge-triumph_240: 5158715085045985299
+      forge-triumph_241: -991479634266458685
+      forge-triumph_242: 4315618764310745898
+      forge-triumph_243: 3966481621740027375
+      forge-triumph_244: -7009670354030162641
+      forge-triumph_245: -507859294265037723
+      forge-triumph_246: 3096012740478418683
+      forge-triumph_247: -2388024512033104335
+      forge-triumph_248: -6610586778390578410
+      forge-triumph_249: -3467362720060729400
+      forge-triumph_25: -8921006161834619410
+      forge-triumph_250: 8664933919809256755
+      forge-triumph_251: -4835138148599336888
+      forge-triumph_252: -4507019356679840211
+      forge-triumph_253: -2469624549359465356
+      forge-triumph_254: 9012895182368983535
+      forge-triumph_255: -7754546427078036787
+      forge-triumph_256: -1578703030260507166
+      forge-triumph_257: -6683909661859068503
+      forge-triumph_258: 678277877595432296
+      forge-triumph_259: 6481497268573611739
+      forge-triumph_26: 6527226145702042652
+      forge-triumph_260: 3155209356340745029
+      forge-triumph_261: -6078504547929765614
+      forge-triumph_262: 6355149021338157849
+      forge-triumph_263: 4274744496771802871
+      forge-triumph_264: -46145553752916461
+      forge-triumph_265: 2320837198166169555
+      forge-triumph_266: 8137132743039906167
+      forge-triumph_267: -2780359445438646840
+      forge-triumph_268: 4994509394858925362
+      forge-triumph_269: 3399038254336456933
+      forge-triumph_27: 1644562004834976924
+      forge-triumph_270: -2234823068633766895
+      forge-triumph_271: -7748912968075328142
+      forge-triumph_272: -2609746280012041937
+      forge-triumph_273: 7969840532399837976
+      forge-triumph_274: 6498078047627866639
+      forge-triumph_275: -7384742853788138832
+      forge-triumph_276: 5054778351178830130
+      forge-triumph_277: -905878211923238914
+      forge-triumph_28: -2528622799298399488
+      forge-triumph_29: -7062034019254411628
+      forge-triumph_3: 8007668915713915417
+      forge-triumph_30: -6306235634126383053
+      forge-triumph_31: -2777797680845837492
+      forge-triumph_32: -3314089373289338393
+      forge-triumph_33: -3408356164895676538
+      forge-triumph_34: -5812227600055085079
+      forge-triumph_35: -2901052227018600705
+      forge-triumph_36: -7847677592759329566
+      forge-triumph_37: 5207540761544409688
+      forge-triumph_38: 7784490145847497240
+      forge-triumph_39: -3356064400818343656
+      forge-triumph_4: 9069269246347617720
+      forge-triumph_40: 6152290383591911667
+      forge-triumph_41: 7828870967274993307
+      forge-triumph_42: 506352717106511039
+      forge-triumph_43: 9158931762950271053
+      forge-triumph_44: -5500490718508634713
+      forge-triumph_45: 1704785878364226815
+      forge-triumph_46: -3877564310892336232
+      forge-triumph_47: 6791242788212054781
+      forge-triumph_48: -5996854582687771022
+      forge-triumph_49: 3498098648008280302
+      forge-triumph_5: 4963728854688505907
+      forge-triumph_50: -1678277189329138856
+      forge-triumph_51: -5072581093697048543
+      forge-triumph_52: -2750134790390192365
+      forge-triumph_53: -2216123335090611795
+      forge-triumph_54: -5373635595414456291
+      forge-triumph_55: -7107425953265851442
+      forge-triumph_56: -4322231646965121583
+      forge-triumph_57: -2165892519965049155
+      forge-triumph_58: -6325041787182085436
+      forge-triumph_59: -2882943153269139840
+      forge-triumph_6: 1361006617527176884
+      forge-triumph_60: 4031469517756991391
+      forge-triumph_61: -2676324770598610089
+      forge-triumph_62: -2559451774545924518
+      forge-triumph_63: 5366664049736075330
+      forge-triumph_64: 5839685068109613391
+      forge-triumph_65: 5521826136166499384
+      forge-triumph_66: -2311114375504966553
+      forge-triumph_67: -4146417357655569251
+      forge-triumph_68: -4177872144644089534
+      forge-triumph_69: 2581382786811169458
+      forge-triumph_7: -8114467456420923834
+      forge-triumph_70: 3674623515265006756
+      forge-triumph_71: -3524965303000333760
+      forge-triumph_72: 5353243004586605017
+      forge-triumph_73: -7639570518864848657
+      forge-triumph_74: 1814780651749628202
+      forge-triumph_75: -1848945184058854446
+      forge-triumph_76: 8886813134976628498
+      forge-triumph_77: -5966729446097292470
+      forge-triumph_78: -4501508750846482955
+      forge-triumph_79: 8119054880992726002
+      forge-triumph_8: -3406539622950655872
+      forge-triumph_80: 2670095724764162240
+      forge-triumph_81: 7102463241397175198
+      forge-triumph_82: 4199293375512577431
+      forge-triumph_83: -7174251642149615025
+      forge-triumph_84: -458668247694017789
+      forge-triumph_85: 7137152165884760761
+      forge-triumph_86: -6596513187850431082
+      forge-triumph_87: -4382124628644661873
+      forge-triumph_88: -1074556065678282647
+      forge-triumph_89: 2749422301059795292
+      forge-triumph_9: 5254331125082121539
+      forge-triumph_90: -2501624601307016091
+      forge-triumph_91: -4997922709642632565
+      forge-triumph_92: 8084626437175629206
+      forge-triumph_93: -6385711296036242058
+      forge-triumph_94: 3477729426598688603
+      forge-triumph_95: -7769293063277348035
+      forge-triumph_96: -1270008260661685621
+      forge-triumph_97: -2093598321374558234
+      forge-triumph_98: 1941011877967580573
+      forge-triumph_99: -2205771504581052241
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

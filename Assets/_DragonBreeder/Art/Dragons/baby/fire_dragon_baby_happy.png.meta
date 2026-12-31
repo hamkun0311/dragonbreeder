@@ -1,0 +1,982 @@
+fileFormatVersion: 2
+guid: 4462d41190429904597596a30cc38fee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6879793461182655934
+    second: fire_dragon_baby_happy_0
+  - first:
+      213: 5164568550593253642
+    second: fire_dragon_baby_happy_1
+  - first:
+      213: 3974289264762176891
+    second: fire_dragon_baby_happy_2
+  - first:
+      213: -4463861299265230406
+    second: fire_dragon_baby_happy_3
+  - first:
+      213: 176887970542863168
+    second: fire_dragon_baby_happy_4
+  - first:
+      213: -6722418200333049582
+    second: fire_dragon_baby_happy_5
+  - first:
+      213: -7191245873973309847
+    second: fire_dragon_baby_happy_6
+  - first:
+      213: 3715620045264927685
+    second: fire_dragon_baby_happy_7
+  - first:
+      213: 2341985228614643514
+    second: fire_dragon_baby_happy_8
+  - first:
+      213: -927084265347314152
+    second: fire_dragon_baby_happy_9
+  - first:
+      213: 8093465909404913945
+    second: fire_dragon_baby_happy_10
+  - first:
+      213: 6060923976197808102
+    second: fire_dragon_baby_happy_11
+  - first:
+      213: 7234025082460324358
+    second: fire_dragon_baby_happy_12
+  - first:
+      213: -6256067444221407216
+    second: fire_dragon_baby_happy_13
+  - first:
+      213: 4668456990951061259
+    second: fire_dragon_baby_happy_14
+  - first:
+      213: 7466256411303864368
+    second: fire_dragon_baby_happy_15
+  - first:
+      213: -4411082739003702104
+    second: fire_dragon_baby_happy_16
+  - first:
+      213: -8670712797732891842
+    second: fire_dragon_baby_happy_17
+  - first:
+      213: 5936446773356590424
+    second: fire_dragon_baby_happy_18
+  - first:
+      213: 2517148139407389947
+    second: fire_dragon_baby_happy_19
+  - first:
+      213: -6217957982170020251
+    second: fire_dragon_baby_happy_20
+  - first:
+      213: -292045700666022069
+    second: fire_dragon_baby_happy_21
+  - first:
+      213: 3841869944429406545
+    second: fire_dragon_baby_happy_22
+  - first:
+      213: 2922346864233106873
+    second: fire_dragon_baby_happy_23
+  - first:
+      213: -5952203743518328586
+    second: fire_dragon_baby_happy_24
+  - first:
+      213: 9188458000082713503
+    second: fire_dragon_baby_happy_25
+  - first:
+      213: 3471321863270049091
+    second: fire_dragon_baby_happy_26
+  - first:
+      213: 7705077747056474548
+    second: fire_dragon_baby_happy_27
+  - first:
+      213: -8767595175012780437
+    second: fire_dragon_baby_happy_28
+  - first:
+      213: 5958713260271151207
+    second: fire_dragon_baby_happy_29
+  - first:
+      213: 8678134557566082332
+    second: fire_dragon_baby_happy_30
+  - first:
+      213: 3019609223568300791
+    second: fire_dragon_baby_happy_31
+  - first:
+      213: -7030057148112456681
+    second: fire_dragon_baby_happy_32
+  - first:
+      213: -4994736922530589284
+    second: fire_dragon_baby_happy_33
+  - first:
+      213: -4065870368469102865
+    second: fire_dragon_baby_happy_34
+  - first:
+      213: 5103174012903527783
+    second: fire_dragon_baby_happy_35
+  - first:
+      213: -4048877164462524173
+    second: fire_dragon_baby_happy_36
+  - first:
+      213: 7605224430070362614
+    second: fire_dragon_baby_happy_37
+  - first:
+      213: 488514041873257218
+    second: fire_dragon_baby_happy_38
+  - first:
+      213: 5771891977249906415
+    second: fire_dragon_baby_happy_39
+  - first:
+      213: -1148330697763553919
+    second: fire_dragon_baby_happy_40
+  - first:
+      213: 6391883753827258021
+    second: fire_dragon_baby_happy_41
+  - first:
+      213: -7887669182850310582
+    second: fire_dragon_baby_happy_42
+  - first:
+      213: 3683734817530237177
+    second: fire_dragon_baby_happy_43
+  - first:
+      213: -7567631509757684895
+    second: fire_dragon_baby_happy_44
+  - first:
+      213: -1465856372802920430
+    second: fire_dragon_baby_happy_45
+  - first:
+      213: -8806082199562198318
+    second: fire_dragon_baby_happy_46
+  - first:
+      213: -8039202799888079281
+    second: fire_dragon_baby_happy_47
+  - first:
+      213: 7961414011967399638
+    second: fire_dragon_baby_happy_48
+  - first:
+      213: -2132622439970208735
+    second: fire_dragon_baby_happy_49
+  - first:
+      213: 4074340107604309255
+    second: fire_dragon_baby_happy_50
+  - first:
+      213: 5028318608392708048
+    second: fire_dragon_baby_happy_51
+  - first:
+      213: -1958678120757958619
+    second: fire_dragon_baby_happy_52
+  - first:
+      213: -9170126658396026935
+    second: fire_dragon_baby_happy_53
+  - first:
+      213: 7323211386580527952
+    second: fire_dragon_baby_happy_54
+  - first:
+      213: 6682559548034658407
+    second: fire_dragon_baby_happy_55
+  - first:
+      213: 1015747166480818134
+    second: fire_dragon_baby_happy_56
+  - first:
+      213: -5886818259812017140
+    second: fire_dragon_baby_happy_57
+  - first:
+      213: 6417646737563609578
+    second: fire_dragon_baby_happy_58
+  - first:
+      213: 7055948407063438198
+    second: fire_dragon_baby_happy_59
+  - first:
+      213: 7162278505616121677
+    second: fire_dragon_baby_happy_60
+  - first:
+      213: 6309963245724655837
+    second: fire_dragon_baby_happy_61
+  - first:
+      213: -6171472701065337972
+    second: fire_dragon_baby_happy_62
+  - first:
+      213: 6079421366851296666
+    second: fire_dragon_baby_happy_63
+  - first:
+      213: 6465739802615203534
+    second: fire_dragon_baby_happy_64
+  - first:
+      213: 5092526630125563071
+    second: fire_dragon_baby_happy_65
+  - first:
+      213: 8019830863946411699
+    second: fire_dragon_baby_happy_66
+  - first:
+      213: -6540661439680387613
+    second: fire_dragon_baby_happy_67
+  - first:
+      213: 7524436453621867456
+    second: fire_dragon_baby_happy_68
+  - first:
+      213: 114001717762150865
+    second: fire_dragon_baby_happy_69
+  - first:
+      213: 6396278473809634216
+    second: fire_dragon_baby_happy_70
+  - first:
+      213: -2985417134424040031
+    second: fire_dragon_baby_happy_71
+  - first:
+      213: 1221208653469178295
+    second: fire_dragon_baby_happy_72
+  - first:
+      213: 3675504653523537395
+    second: fire_dragon_baby_happy_73
+  - first:
+      213: -204271339337783186
+    second: fire_dragon_baby_happy_74
+  - first:
+      213: -7440936837386701915
+    second: fire_dragon_baby_happy_75
+  - first:
+      213: 3510199573407995190
+    second: fire_dragon_baby_happy_76
+  - first:
+      213: -649237563349744302
+    second: fire_dragon_baby_happy_77
+  - first:
+      213: -1279758325331086518
+    second: fire_dragon_baby_happy_78
+  - first:
+      213: 498552675359879113
+    second: fire_dragon_baby_happy_79
+  - first:
+      213: 3893151087694964190
+    second: fire_dragon_baby_happy_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242172a3c401680a0800000000000000
+      internalID: -6879793461182655934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01d344dbbb3ca740800000000000000
+      internalID: 5164568550593253642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b754cc49703872730800000000000000
+      internalID: 3974289264762176891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9aea28ccd2d02c0800000000000000
+      internalID: -4463861299265230406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0434f390cae647200800000000000000
+      internalID: 176887970542863168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2112781834c25b2a0800000000000000
+      internalID: -6722418200333049582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ec35d7aff833c90800000000000000
+      internalID: -7191245873973309847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb3656beb8809330800000000000000
+      internalID: 3715620045264927685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fa9c43827608020800000000000000
+      internalID: 2341985228614643514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e8e17c5c55223f0800000000000000
+      internalID: -927084265347314152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91150d31d54c15070800000000000000
+      internalID: 8093465909404913945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef1be38e3abc1450800000000000000
+      internalID: 6060923976197808102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60240582c7b646460800000000000000
+      internalID: 7234025082460324358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0101c483ecbfd29a0800000000000000
+      internalID: -6256067444221407216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07b3d216e0b9c040800000000000000
+      internalID: 4668456990951061259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038efbde5a87d9760800000000000000
+      internalID: 7466256411303864368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4c3daae9fa8c2c0800000000000000
+      internalID: -4411082739003702104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3392bd56a07ba780800000000000000
+      internalID: -8670712797732891842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855fee143ee726250800000000000000
+      internalID: 5936446773356590424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4b96875e4bee220800000000000000
+      internalID: 2517148139407389947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566837cc82065b9a0800000000000000
+      internalID: -6217957982170020251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b472f998bf172fbf0800000000000000
+      internalID: -292045700666022069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159e6fefb50115530800000000000000
+      internalID: 3841869944429406545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_dragon_baby_happy_23
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd47116df24e8820800000000000000
+      internalID: 2922346864233106873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fire_dragon_baby_happy_0: -6879793461182655934
+      fire_dragon_baby_happy_1: 5164568550593253642
+      fire_dragon_baby_happy_10: 8093465909404913945
+      fire_dragon_baby_happy_11: 6060923976197808102
+      fire_dragon_baby_happy_12: 7234025082460324358
+      fire_dragon_baby_happy_13: -6256067444221407216
+      fire_dragon_baby_happy_14: 4668456990951061259
+      fire_dragon_baby_happy_15: 7466256411303864368
+      fire_dragon_baby_happy_16: -4411082739003702104
+      fire_dragon_baby_happy_17: -8670712797732891842
+      fire_dragon_baby_happy_18: 5936446773356590424
+      fire_dragon_baby_happy_19: 2517148139407389947
+      fire_dragon_baby_happy_2: 3974289264762176891
+      fire_dragon_baby_happy_20: -6217957982170020251
+      fire_dragon_baby_happy_21: -292045700666022069
+      fire_dragon_baby_happy_22: 3841869944429406545
+      fire_dragon_baby_happy_23: 2922346864233106873
+      fire_dragon_baby_happy_24: -5952203743518328586
+      fire_dragon_baby_happy_25: 9188458000082713503
+      fire_dragon_baby_happy_26: 3471321863270049091
+      fire_dragon_baby_happy_27: 7705077747056474548
+      fire_dragon_baby_happy_28: -8767595175012780437
+      fire_dragon_baby_happy_29: 5958713260271151207
+      fire_dragon_baby_happy_3: -4463861299265230406
+      fire_dragon_baby_happy_30: 8678134557566082332
+      fire_dragon_baby_happy_31: 3019609223568300791
+      fire_dragon_baby_happy_32: -7030057148112456681
+      fire_dragon_baby_happy_33: -4994736922530589284
+      fire_dragon_baby_happy_34: -4065870368469102865
+      fire_dragon_baby_happy_35: 5103174012903527783
+      fire_dragon_baby_happy_36: -4048877164462524173
+      fire_dragon_baby_happy_37: 7605224430070362614
+      fire_dragon_baby_happy_38: 488514041873257218
+      fire_dragon_baby_happy_39: 5771891977249906415
+      fire_dragon_baby_happy_4: 176887970542863168
+      fire_dragon_baby_happy_40: -1148330697763553919
+      fire_dragon_baby_happy_41: 6391883753827258021
+      fire_dragon_baby_happy_42: -7887669182850310582
+      fire_dragon_baby_happy_43: 3683734817530237177
+      fire_dragon_baby_happy_44: -7567631509757684895
+      fire_dragon_baby_happy_45: -1465856372802920430
+      fire_dragon_baby_happy_46: -8806082199562198318
+      fire_dragon_baby_happy_47: -8039202799888079281
+      fire_dragon_baby_happy_48: 7961414011967399638
+      fire_dragon_baby_happy_49: -2132622439970208735
+      fire_dragon_baby_happy_5: -6722418200333049582
+      fire_dragon_baby_happy_50: 4074340107604309255
+      fire_dragon_baby_happy_51: 5028318608392708048
+      fire_dragon_baby_happy_52: -1958678120757958619
+      fire_dragon_baby_happy_53: -9170126658396026935
+      fire_dragon_baby_happy_54: 7323211386580527952
+      fire_dragon_baby_happy_55: 6682559548034658407
+      fire_dragon_baby_happy_56: 1015747166480818134
+      fire_dragon_baby_happy_57: -5886818259812017140
+      fire_dragon_baby_happy_58: 6417646737563609578
+      fire_dragon_baby_happy_59: 7055948407063438198
+      fire_dragon_baby_happy_6: -7191245873973309847
+      fire_dragon_baby_happy_60: 7162278505616121677
+      fire_dragon_baby_happy_61: 6309963245724655837
+      fire_dragon_baby_happy_62: -6171472701065337972
+      fire_dragon_baby_happy_63: 6079421366851296666
+      fire_dragon_baby_happy_64: 6465739802615203534
+      fire_dragon_baby_happy_65: 5092526630125563071
+      fire_dragon_baby_happy_66: 8019830863946411699
+      fire_dragon_baby_happy_67: -6540661439680387613
+      fire_dragon_baby_happy_68: 7524436453621867456
+      fire_dragon_baby_happy_69: 114001717762150865
+      fire_dragon_baby_happy_7: 3715620045264927685
+      fire_dragon_baby_happy_70: 6396278473809634216
+      fire_dragon_baby_happy_71: -2985417134424040031
+      fire_dragon_baby_happy_72: 1221208653469178295
+      fire_dragon_baby_happy_73: 3675504653523537395
+      fire_dragon_baby_happy_74: -204271339337783186
+      fire_dragon_baby_happy_75: -7440936837386701915
+      fire_dragon_baby_happy_76: 3510199573407995190
+      fire_dragon_baby_happy_77: -649237563349744302
+      fire_dragon_baby_happy_78: -1279758325331086518
+      fire_dragon_baby_happy_79: 498552675359879113
+      fire_dragon_baby_happy_8: 2341985228614643514
+      fire_dragon_baby_happy_80: 3893151087694964190
+      fire_dragon_baby_happy_9: -927084265347314152
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

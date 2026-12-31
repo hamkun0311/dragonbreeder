@@ -1,0 +1,982 @@
+fileFormatVersion: 2
+guid: b07e9ed10ce79f449a5301a24c75928c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2475333443244649233
+    second: time_dragon_baby_happy_0
+  - first:
+      213: 6521360842596798350
+    second: time_dragon_baby_happy_1
+  - first:
+      213: -8993037124990086327
+    second: time_dragon_baby_happy_2
+  - first:
+      213: -6468837653005287995
+    second: time_dragon_baby_happy_3
+  - first:
+      213: 2116738089621450860
+    second: time_dragon_baby_happy_4
+  - first:
+      213: -539705449354652266
+    second: time_dragon_baby_happy_5
+  - first:
+      213: 6050693568941155783
+    second: time_dragon_baby_happy_6
+  - first:
+      213: -2392809640270252872
+    second: time_dragon_baby_happy_7
+  - first:
+      213: -8958128120385701214
+    second: time_dragon_baby_happy_8
+  - first:
+      213: 4172245723842026862
+    second: time_dragon_baby_happy_9
+  - first:
+      213: -4824541333493197935
+    second: time_dragon_baby_happy_10
+  - first:
+      213: 6774963851483763642
+    second: time_dragon_baby_happy_11
+  - first:
+      213: 371491577003406656
+    second: time_dragon_baby_happy_12
+  - first:
+      213: 6696164793826750086
+    second: time_dragon_baby_happy_13
+  - first:
+      213: 2520296433513088250
+    second: time_dragon_baby_happy_14
+  - first:
+      213: 7897627682052520197
+    second: time_dragon_baby_happy_15
+  - first:
+      213: -2552083128930561885
+    second: time_dragon_baby_happy_16
+  - first:
+      213: 6155918030544136278
+    second: time_dragon_baby_happy_17
+  - first:
+      213: 2742872076753130423
+    second: time_dragon_baby_happy_18
+  - first:
+      213: -7485185019136963793
+    second: time_dragon_baby_happy_19
+  - first:
+      213: 2303044067219446832
+    second: time_dragon_baby_happy_20
+  - first:
+      213: -6043405215663694453
+    second: time_dragon_baby_happy_21
+  - first:
+      213: -5782594602708892668
+    second: time_dragon_baby_happy_22
+  - first:
+      213: -3423335620329207837
+    second: time_dragon_baby_happy_23
+  - first:
+      213: 4105919502152968517
+    second: time_dragon_baby_happy_24
+  - first:
+      213: -5904105069367861014
+    second: time_dragon_baby_happy_25
+  - first:
+      213: -6711663503549684632
+    second: time_dragon_baby_happy_26
+  - first:
+      213: -3386060255941382138
+    second: time_dragon_baby_happy_27
+  - first:
+      213: -7624381700669476329
+    second: time_dragon_baby_happy_28
+  - first:
+      213: 7307283100875529999
+    second: time_dragon_baby_happy_29
+  - first:
+      213: 7676614041242971709
+    second: time_dragon_baby_happy_30
+  - first:
+      213: -7032361780799291068
+    second: time_dragon_baby_happy_31
+  - first:
+      213: 5214342932782914929
+    second: time_dragon_baby_happy_32
+  - first:
+      213: -1902629974326716754
+    second: time_dragon_baby_happy_33
+  - first:
+      213: 1936066205353856795
+    second: time_dragon_baby_happy_34
+  - first:
+      213: -4511181016126181660
+    second: time_dragon_baby_happy_35
+  - first:
+      213: -1734637257288349693
+    second: time_dragon_baby_happy_36
+  - first:
+      213: -8255571603727095572
+    second: time_dragon_baby_happy_37
+  - first:
+      213: -1545690506887115454
+    second: time_dragon_baby_happy_38
+  - first:
+      213: 7263104530812127288
+    second: time_dragon_baby_happy_39
+  - first:
+      213: -582329423244624071
+    second: time_dragon_baby_happy_40
+  - first:
+      213: 6415427734240698520
+    second: time_dragon_baby_happy_41
+  - first:
+      213: 2294856946890282529
+    second: time_dragon_baby_happy_42
+  - first:
+      213: 3767216228239043161
+    second: time_dragon_baby_happy_43
+  - first:
+      213: 8580943417310762604
+    second: time_dragon_baby_happy_44
+  - first:
+      213: -1267921108766982834
+    second: time_dragon_baby_happy_45
+  - first:
+      213: -1129246753064164160
+    second: time_dragon_baby_happy_46
+  - first:
+      213: -8112540155354131957
+    second: time_dragon_baby_happy_47
+  - first:
+      213: -7172481194763195272
+    second: time_dragon_baby_happy_48
+  - first:
+      213: -5471045221026556548
+    second: time_dragon_baby_happy_49
+  - first:
+      213: 7876282519204953509
+    second: time_dragon_baby_happy_50
+  - first:
+      213: 526780444394286335
+    second: time_dragon_baby_happy_51
+  - first:
+      213: 1471866971157756092
+    second: time_dragon_baby_happy_52
+  - first:
+      213: -2881082154852701782
+    second: time_dragon_baby_happy_53
+  - first:
+      213: 2703569740332857542
+    second: time_dragon_baby_happy_54
+  - first:
+      213: 7318707283552808784
+    second: time_dragon_baby_happy_55
+  - first:
+      213: 5644671027873617285
+    second: time_dragon_baby_happy_56
+  - first:
+      213: -7877415482331755186
+    second: time_dragon_baby_happy_57
+  - first:
+      213: -5936780807997641770
+    second: time_dragon_baby_happy_58
+  - first:
+      213: 3735761110573188855
+    second: time_dragon_baby_happy_59
+  - first:
+      213: -6556575012679945828
+    second: time_dragon_baby_happy_60
+  - first:
+      213: -4419134678284893894
+    second: time_dragon_baby_happy_61
+  - first:
+      213: 5114134428792263730
+    second: time_dragon_baby_happy_62
+  - first:
+      213: 2040766319888138762
+    second: time_dragon_baby_happy_63
+  - first:
+      213: 5459052343350751786
+    second: time_dragon_baby_happy_64
+  - first:
+      213: 625741952848766931
+    second: time_dragon_baby_happy_65
+  - first:
+      213: 3650532756040990302
+    second: time_dragon_baby_happy_66
+  - first:
+      213: -1547170000152357713
+    second: time_dragon_baby_happy_67
+  - first:
+      213: -4310158404191330802
+    second: time_dragon_baby_happy_68
+  - first:
+      213: -6705575201936821720
+    second: time_dragon_baby_happy_69
+  - first:
+      213: -5036719904667726242
+    second: time_dragon_baby_happy_70
+  - first:
+      213: 1898799187028691257
+    second: time_dragon_baby_happy_71
+  - first:
+      213: -5530985354843982525
+    second: time_dragon_baby_happy_72
+  - first:
+      213: 1754277987627248821
+    second: time_dragon_baby_happy_73
+  - first:
+      213: 9209877276210777405
+    second: time_dragon_baby_happy_74
+  - first:
+      213: -2121159684533711237
+    second: time_dragon_baby_happy_75
+  - first:
+      213: -8256187729481273654
+    second: time_dragon_baby_happy_76
+  - first:
+      213: 3062255445094150642
+    second: time_dragon_baby_happy_77
+  - first:
+      213: 7572149276931297257
+    second: time_dragon_baby_happy_78
+  - first:
+      213: 2542883972958904878
+    second: time_dragon_baby_happy_79
+  - first:
+      213: 8174870183297627790
+    second: time_dragon_baby_happy_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bed39d6a62a5220800000000000000
+      internalID: 2475333443244649233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fcf1b7227808a50800000000000000
+      internalID: 6521360842596798350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943d019c160523380800000000000000
+      internalID: -8993037124990086327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdb2fe8d621a36a0800000000000000
+      internalID: -6468837653005287995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60fc6ad31a206d10800000000000000
+      internalID: 2116738089621450860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6959fd7d0c49288f0800000000000000
+      internalID: -539705449354652266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c56a753eb168f350800000000000000
+      internalID: 6050693568941155783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4bf805f480bced0800000000000000
+      internalID: -2392809640270252872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aaf8fbcfe55ea380800000000000000
+      internalID: -8958128120385701214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d1f3d516bc6e930800000000000000
+      internalID: 4172245723842026862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193d2fcf739cb0db0800000000000000
+      internalID: -4824541333493197935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab35dc54ab1850e50800000000000000
+      internalID: 6774963851483763642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045765cfe9dc72500800000000000000
+      internalID: 371491577003406656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e2585f66e8dec50800000000000000
+      internalID: 6696164793826750086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af44b30d044e9f220800000000000000
+      internalID: 2520296433513088250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509380d88820a9d60800000000000000
+      internalID: 7897627682052520197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a093de6aed259cd0800000000000000
+      internalID: -2552083128930561885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658610555d63e6550800000000000000
+      internalID: 6155918030544136278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b355371f93a01620800000000000000
+      internalID: 2742872076753130423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b044022e74f1890800000000000000
+      internalID: -7485185019136963793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c9fa8806e06ff10800000000000000
+      internalID: 2303044067219446832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d5f96c9f2812ca0800000000000000
+      internalID: -6043405215663694453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4040279a8d810cfa0800000000000000
+      internalID: -5782594602708892668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: time_dragon_baby_happy_23
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e70653146edd70d0800000000000000
+      internalID: -3423335620329207837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      time_dragon_baby_happy_0: 2475333443244649233
+      time_dragon_baby_happy_1: 6521360842596798350
+      time_dragon_baby_happy_10: -4824541333493197935
+      time_dragon_baby_happy_11: 6774963851483763642
+      time_dragon_baby_happy_12: 371491577003406656
+      time_dragon_baby_happy_13: 6696164793826750086
+      time_dragon_baby_happy_14: 2520296433513088250
+      time_dragon_baby_happy_15: 7897627682052520197
+      time_dragon_baby_happy_16: -2552083128930561885
+      time_dragon_baby_happy_17: 6155918030544136278
+      time_dragon_baby_happy_18: 2742872076753130423
+      time_dragon_baby_happy_19: -7485185019136963793
+      time_dragon_baby_happy_2: -8993037124990086327
+      time_dragon_baby_happy_20: 2303044067219446832
+      time_dragon_baby_happy_21: -6043405215663694453
+      time_dragon_baby_happy_22: -5782594602708892668
+      time_dragon_baby_happy_23: -3423335620329207837
+      time_dragon_baby_happy_24: 4105919502152968517
+      time_dragon_baby_happy_25: -5904105069367861014
+      time_dragon_baby_happy_26: -6711663503549684632
+      time_dragon_baby_happy_27: -3386060255941382138
+      time_dragon_baby_happy_28: -7624381700669476329
+      time_dragon_baby_happy_29: 7307283100875529999
+      time_dragon_baby_happy_3: -6468837653005287995
+      time_dragon_baby_happy_30: 7676614041242971709
+      time_dragon_baby_happy_31: -7032361780799291068
+      time_dragon_baby_happy_32: 5214342932782914929
+      time_dragon_baby_happy_33: -1902629974326716754
+      time_dragon_baby_happy_34: 1936066205353856795
+      time_dragon_baby_happy_35: -4511181016126181660
+      time_dragon_baby_happy_36: -1734637257288349693
+      time_dragon_baby_happy_37: -8255571603727095572
+      time_dragon_baby_happy_38: -1545690506887115454
+      time_dragon_baby_happy_39: 7263104530812127288
+      time_dragon_baby_happy_4: 2116738089621450860
+      time_dragon_baby_happy_40: -582329423244624071
+      time_dragon_baby_happy_41: 6415427734240698520
+      time_dragon_baby_happy_42: 2294856946890282529
+      time_dragon_baby_happy_43: 3767216228239043161
+      time_dragon_baby_happy_44: 8580943417310762604
+      time_dragon_baby_happy_45: -1267921108766982834
+      time_dragon_baby_happy_46: -1129246753064164160
+      time_dragon_baby_happy_47: -8112540155354131957
+      time_dragon_baby_happy_48: -7172481194763195272
+      time_dragon_baby_happy_49: -5471045221026556548
+      time_dragon_baby_happy_5: -539705449354652266
+      time_dragon_baby_happy_50: 7876282519204953509
+      time_dragon_baby_happy_51: 526780444394286335
+      time_dragon_baby_happy_52: 1471866971157756092
+      time_dragon_baby_happy_53: -2881082154852701782
+      time_dragon_baby_happy_54: 2703569740332857542
+      time_dragon_baby_happy_55: 7318707283552808784
+      time_dragon_baby_happy_56: 5644671027873617285
+      time_dragon_baby_happy_57: -7877415482331755186
+      time_dragon_baby_happy_58: -5936780807997641770
+      time_dragon_baby_happy_59: 3735761110573188855
+      time_dragon_baby_happy_6: 6050693568941155783
+      time_dragon_baby_happy_60: -6556575012679945828
+      time_dragon_baby_happy_61: -4419134678284893894
+      time_dragon_baby_happy_62: 5114134428792263730
+      time_dragon_baby_happy_63: 2040766319888138762
+      time_dragon_baby_happy_64: 5459052343350751786
+      time_dragon_baby_happy_65: 625741952848766931
+      time_dragon_baby_happy_66: 3650532756040990302
+      time_dragon_baby_happy_67: -1547170000152357713
+      time_dragon_baby_happy_68: -4310158404191330802
+      time_dragon_baby_happy_69: -6705575201936821720
+      time_dragon_baby_happy_7: -2392809640270252872
+      time_dragon_baby_happy_70: -5036719904667726242
+      time_dragon_baby_happy_71: 1898799187028691257
+      time_dragon_baby_happy_72: -5530985354843982525
+      time_dragon_baby_happy_73: 1754277987627248821
+      time_dragon_baby_happy_74: 9209877276210777405
+      time_dragon_baby_happy_75: -2121159684533711237
+      time_dragon_baby_happy_76: -8256187729481273654
+      time_dragon_baby_happy_77: 3062255445094150642
+      time_dragon_baby_happy_78: 7572149276931297257
+      time_dragon_baby_happy_79: 2542883972958904878
+      time_dragon_baby_happy_8: -8958128120385701214
+      time_dragon_baby_happy_80: 8174870183297627790
+      time_dragon_baby_happy_9: 4172245723842026862
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

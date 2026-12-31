@@ -1,0 +1,52 @@
+CheckSource();
+void CheckSource() { if(!DragonBreeder.Lobby.ShopItemTable.TryLoad(out _,out var error))throw new System.Exception(error); }
+DragonBreeder.Lobby.ShopItemTable.TryLoad(out var table,out _);
+int checks=0;
+void Check(bool value,string error){checks++;if(!value)throw new System.Exception(error);}
+string doc=null;int wallet=100000,saves=0,draws=0;bool available=true,rejectSave=false;double roll=0.1;
+DragonBreeder.Lobby.LocalLottery Make()=>new DragonBreeder.Lobby.LocalLottery(table.products,table.version,()=>doc,()=>wallet,()=>available,
+ (json,delta)=>{if(rejectSave)return false;doc=json;wallet=checked(wallet+(int)delta);saves++;return true;},()=>{draws++;return roll;});
+var lottery=Make();
+foreach(var pair in new[]{(0d,1),(.009999d,1),(.01d,2),(.059999d,2),(.06d,3),(.359999d,3),(.36d,4),(.999999d,4)})Check(DragonBreeder.Lobby.LocalLottery.Rank(pair.Item1)==pair.Item2,"Rank boundary");
+Check(lottery.Snapshot().ready&&lottery.Snapshot().products.Length==3,"Local products unavailable");
+var q=lottery.Preview("lottery_bronze");Check(q.canExecute&&q.price==500,"CSV quote wrong");
+var result=lottery.Execute("lottery_bronze",q.quoteId,"local_request_0001");
+Check(result.success&&result.lotteryRank==3&&result.lotteryGold==400&&wallet==99500&&draws==1&&saves==1&&result.lotteryPayoutPending&&result.purchaseGold==500,"Purchase must charge only cost");
+Check(lottery.Snapshot().pendingResult.transactionId==result.transactionId,"Unseen result missing");
+Check(!lottery.Preview("lottery_bronze").canExecute,"Unseen result allowed another purchase");
+var duplicate=lottery.Execute("lottery_bronze",q.quoteId,"local_request_0001");Check(duplicate.success&&draws==1&&saves==1,"Duplicate redraw/charge");
+Check(!lottery.Execute("lottery_silver",q.quoteId,"local_request_0001").success,"Payload conflict accepted");
+lottery=Make();Check(lottery.Recover().result.transactionId==result.transactionId&&draws==1,"Loaded result redrawn");
+Check(!lottery.Acknowledge(result.transactionId),"Unpaid ticket acknowledged");
+var reveal=lottery.Reveal(result.transactionId);Check(reveal.success&&reveal.newlyPaid&&wallet==99900&&!reveal.result.lotteryPayoutPending&&reveal.result.lotteryRevealed,"Reveal did not pay once");
+int settledSaves=saves;Check(lottery.Reveal(result.transactionId).success&&!lottery.Reveal(result.transactionId).newlyPaid&&wallet==99900&&saves==settledSaves,"Repeated reveal paid/wrote again");
+Check(lottery.Acknowledge(result.transactionId)&&lottery.Snapshot().pendingResult==null&&wallet==99900,"Ack granted gold or retained result");
+int acknowledgedSaves=saves;Check(lottery.Acknowledge(result.transactionId)&&saves==acknowledgedSaves,"Ack retry wrote twice");
+Check(!lottery.Execute("lottery_bronze",q.quoteId,"local_request_0001").success&&draws==1,"Acknowledged request replayed");
+q=lottery.Preview("lottery_silver");wallet++;Check(!lottery.Execute("lottery_silver",q.quoteId,"local_request_0002").success&&draws==1,"Stale wallet quote accepted");
+wallet=1;Check(!lottery.Preview("lottery_bronze").canExecute,"Insufficient wallet quote allowed");
+wallet=100000;roll=.99;q=lottery.Preview("lottery_bronze");rejectSave=true;
+Check(!lottery.Execute("lottery_bronze",q.quoteId,"local_request_0003").success&&wallet==100000,"Failed apply changed wallet");
+int stagedDraws=draws;rejectSave=false;roll=0;
+result=lottery.Execute("lottery_bronze",q.quoteId,"local_request_0003");
+Check(result.success&&result.lotteryRank==4&&result.lotteryGold==100&&wallet==99500&&draws==stagedDraws,"Apply retry redrew prepared outcome");
+rejectSave=true;Check(!lottery.Reveal(result.transactionId).success&&wallet==99500&&lottery.Recover().result.lotteryPayoutPending,"Failed payout lost unpaid result");
+rejectSave=false;Check(lottery.Reveal(result.transactionId).newlyPaid&&wallet==99600,"Payout retry failed");
+Check(lottery.Acknowledge(result.transactionId),"Ack retry fixture");
+available=false;Check(!lottery.Preview("lottery_bronze").canExecute,"Readiness guard lost");available=true;
+wallet=int.MaxValue;roll=0;q=lottery.Preview("lottery_bronze");result=lottery.Execute("lottery_bronze",q.quoteId,"local_request_cap");
+Check(result.success&&wallet==int.MaxValue-500&&!lottery.Reveal(result.transactionId).success&&lottery.Recover().result.lotteryPayoutPending,"Overflow payout not retained");
+wallet=100000;Check(lottery.Reveal(result.transactionId).newlyPaid&&wallet==105000&&lottery.Acknowledge(result.transactionId),"Deferred cap payout could not recover");
+wallet=100000;lottery=Make();roll=.99;
+for(int i=0;i<20;i++){q=lottery.Preview("lottery_bronze");result=lottery.Execute("lottery_bronze",q.quoteId,"local_history_"+i.ToString("D4"));Check(result.success&&lottery.Reveal(result.transactionId).success&&lottery.Acknowledge(result.transactionId),"History purchase failed");}
+Check(System.Text.Encoding.UTF8.GetByteCount(doc)<=8192&&Newtonsoft.Json.JsonConvert.DeserializeObject<DragonBreeder.Lobby.LocalLottery.Ledger>(doc).receipts.Length==8,"Ledger exceeds document budget");
+var legacyResult=new DragonBreeder.Lobby.ShopPurchaseResult{success=true,transactionId="legacy-paid",productId="lottery_bronze",kind=DragonBreeder.Lobby.ShopResultKind.Lottery,lotteryGold=2000,lotteryRank=2};
+doc=Newtonsoft.Json.JsonConvert.SerializeObject(new{schemaVersion=1,revision=1,pendingResult=legacyResult,receipts=new[]{new{requestId="legacy-paid",productId="lottery_bronze",quoteId="legacy",acknowledged=false,result=legacyResult}}});
+int legacyGold=wallet;var legacy=Make().Reveal("legacy-paid");Check(legacy.success&&!legacy.newlyPaid&&wallet==legacyGold,"Version 1 prepaid ticket paid twice");
+legacyResult.transactionId="old-unpaid";legacyResult.lotteryGold=113;legacyResult.purchaseGold=500;legacyResult.lotteryPayoutPending=true;legacyResult.lotteryRevealed=false;
+doc=Newtonsoft.Json.JsonConvert.SerializeObject(new{schemaVersion=2,revision=1,pendingResult=legacyResult,receipts=new[]{new{requestId="old-unpaid",productId="lottery_bronze",quoteId="old-quote",acknowledged=false,result=legacyResult}}});
+int oldWallet=wallet,oldDraws=draws;var retained=Make().Reveal("old-unpaid");Check(retained.newlyPaid&&retained.result.lotteryGold==113&&wallet==oldWallet+113&&draws==oldDraws,"Balance update changed an already purchased result");
+doc="invalid-json";Check(!lottery.Snapshot().ready&&lottery.Snapshot().needsRecovery,"Corrupt ledger silently reset");
+System.IO.Directory.CreateDirectory("Docs/ShopMenu/20261106_LocalLottery");
+System.IO.File.WriteAllText("Docs/ShopMenu/20261106_LocalLottery/logic-validation.json",Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=true,checks}));
+return new{passed=true,checks};

@@ -1,0 +1,12 @@
+{
+  "name": "dragonbreeder-dev-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "migrate": "node migrate.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}

@@ -1,0 +1,562 @@
+fileFormatVersion: 2
+guid: 6c21152b5686d9f41b97895c8e5ec58f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4597581120814439919
+    second: water_dragon_adult_happy_0
+  - first:
+      213: -6742508681814256349
+    second: water_dragon_adult_happy_1
+  - first:
+      213: 6851461920583951492
+    second: water_dragon_adult_happy_2
+  - first:
+      213: 6638956360604070020
+    second: water_dragon_adult_happy_3
+  - first:
+      213: -8202212049972813124
+    second: water_dragon_adult_happy_4
+  - first:
+      213: -2372120778122091547
+    second: water_dragon_adult_happy_5
+  - first:
+      213: -8555130874486241682
+    second: water_dragon_adult_happy_6
+  - first:
+      213: 8247110691727473260
+    second: water_dragon_adult_happy_7
+  - first:
+      213: 7868849158743561970
+    second: water_dragon_adult_happy_8
+  - first:
+      213: 1953375738535827871
+    second: water_dragon_adult_happy_9
+  - first:
+      213: 7510983449910225663
+    second: water_dragon_adult_happy_10
+  - first:
+      213: 8377237861853385078
+    second: water_dragon_adult_happy_11
+  - first:
+      213: 881150737038327309
+    second: water_dragon_adult_happy_12
+  - first:
+      213: 6773830727588458607
+    second: water_dragon_adult_happy_13
+  - first:
+      213: 1108975564765711759
+    second: water_dragon_adult_happy_14
+  - first:
+      213: 2739579224715158793
+    second: water_dragon_adult_happy_15
+  - first:
+      213: -1688223006599458939
+    second: water_dragon_adult_happy_16
+  - first:
+      213: 1353275618543477828
+    second: water_dragon_adult_happy_17
+  - first:
+      213: -8053189661668013236
+    second: water_dragon_adult_happy_18
+  - first:
+      213: -4055250338586932015
+    second: water_dragon_adult_happy_19
+  - first:
+      213: -9040953840047614323
+    second: water_dragon_adult_happy_20
+  - first:
+      213: -1155380032682112108
+    second: water_dragon_adult_happy_21
+  - first:
+      213: -4220251196328631532
+    second: water_dragon_adult_happy_22
+  - first:
+      213: -7887225043735221703
+    second: water_dragon_adult_happy_23
+  - first:
+      213: 1448230527419495707
+    second: water_dragon_adult_happy_24
+  - first:
+      213: 6771651682833532100
+    second: water_dragon_adult_happy_25
+  - first:
+      213: -4203882926769091587
+    second: water_dragon_adult_happy_26
+  - first:
+      213: 6475940667189545611
+    second: water_dragon_adult_happy_27
+  - first:
+      213: 5179090362224585316
+    second: water_dragon_adult_happy_28
+  - first:
+      213: -183539698323041903
+    second: water_dragon_adult_happy_29
+  - first:
+      213: -2348757869877809485
+    second: water_dragon_adult_happy_30
+  - first:
+      213: -7096535824376112354
+    second: water_dragon_adult_happy_31
+  - first:
+      213: 1127516195701509051
+    second: water_dragon_adult_happy_32
+  - first:
+      213: -7632668834290135782
+    second: water_dragon_adult_happy_33
+  - first:
+      213: -6681938297817480831
+    second: water_dragon_adult_happy_34
+  - first:
+      213: -5602257709902530899
+    second: water_dragon_adult_happy_35
+  - first:
+      213: -4782551334495546143
+    second: water_dragon_adult_happy_36
+  - first:
+      213: 6476889683901290108
+    second: water_dragon_adult_happy_37
+  - first:
+      213: 1908905079478733961
+    second: water_dragon_adult_happy_38
+  - first:
+      213: 4022750503198604815
+    second: water_dragon_adult_happy_39
+  - first:
+      213: -1556303039805915231
+    second: water_dragon_adult_happy_40
+  - first:
+      213: 5639972797799110113
+    second: water_dragon_adult_happy_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feddf2c9ba3edcf30800000000000000
+      internalID: 4597581120814439919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3255975c31ccd62a0800000000000000
+      internalID: -6742508681814256349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484a580f058451f50800000000000000
+      internalID: 6851461920583951492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4803021a2af422c50800000000000000
+      internalID: 6638956360604070020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb221f40993eb2e80800000000000000
+      internalID: -8202212049972813124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3a5b768b8841fd0800000000000000
+      internalID: -2372120778122091547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e664543fbc1164980800000000000000
+      internalID: -8555130874486241682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6afdb3aa7f937270800000000000000
+      internalID: 8247110691727473260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f69a027e94c33d60800000000000000
+      internalID: 7868849158743561970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f995b4082e8cb1b10800000000000000
+      internalID: 1953375738535827871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaacbd17af5c3860800000000000000
+      internalID: 7510983449910225663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_dragon_adult_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67159ba637de14470800000000000000
+      internalID: 8377237861853385078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      water_dragon_adult_happy_0: 4597581120814439919
+      water_dragon_adult_happy_1: -6742508681814256349
+      water_dragon_adult_happy_10: 7510983449910225663
+      water_dragon_adult_happy_11: 8377237861853385078
+      water_dragon_adult_happy_12: 881150737038327309
+      water_dragon_adult_happy_13: 6773830727588458607
+      water_dragon_adult_happy_14: 1108975564765711759
+      water_dragon_adult_happy_15: 2739579224715158793
+      water_dragon_adult_happy_16: -1688223006599458939
+      water_dragon_adult_happy_17: 1353275618543477828
+      water_dragon_adult_happy_18: -8053189661668013236
+      water_dragon_adult_happy_19: -4055250338586932015
+      water_dragon_adult_happy_2: 6851461920583951492
+      water_dragon_adult_happy_20: -9040953840047614323
+      water_dragon_adult_happy_21: -1155380032682112108
+      water_dragon_adult_happy_22: -4220251196328631532
+      water_dragon_adult_happy_23: -7887225043735221703
+      water_dragon_adult_happy_24: 1448230527419495707
+      water_dragon_adult_happy_25: 6771651682833532100
+      water_dragon_adult_happy_26: -4203882926769091587
+      water_dragon_adult_happy_27: 6475940667189545611
+      water_dragon_adult_happy_28: 5179090362224585316
+      water_dragon_adult_happy_29: -183539698323041903
+      water_dragon_adult_happy_3: 6638956360604070020
+      water_dragon_adult_happy_30: -2348757869877809485
+      water_dragon_adult_happy_31: -7096535824376112354
+      water_dragon_adult_happy_32: 1127516195701509051
+      water_dragon_adult_happy_33: -7632668834290135782
+      water_dragon_adult_happy_34: -6681938297817480831
+      water_dragon_adult_happy_35: -5602257709902530899
+      water_dragon_adult_happy_36: -4782551334495546143
+      water_dragon_adult_happy_37: 6476889683901290108
+      water_dragon_adult_happy_38: 1908905079478733961
+      water_dragon_adult_happy_39: 4022750503198604815
+      water_dragon_adult_happy_4: -8202212049972813124
+      water_dragon_adult_happy_40: -1556303039805915231
+      water_dragon_adult_happy_41: 5639972797799110113
+      water_dragon_adult_happy_5: -2372120778122091547
+      water_dragon_adult_happy_6: -8555130874486241682
+      water_dragon_adult_happy_7: 8247110691727473260
+      water_dragon_adult_happy_8: 7868849158743561970
+      water_dragon_adult_happy_9: 1953375738535827871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

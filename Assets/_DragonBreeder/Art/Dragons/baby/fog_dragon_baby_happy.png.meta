@@ -1,0 +1,982 @@
+fileFormatVersion: 2
+guid: b09d6471c26113144844b52dbb6cf904
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7173268198070059601
+    second: fog_dragon_baby_happy_0
+  - first:
+      213: -2193695097630199123
+    second: fog_dragon_baby_happy_1
+  - first:
+      213: 5311819666853830178
+    second: fog_dragon_baby_happy_2
+  - first:
+      213: -5488631549523625588
+    second: fog_dragon_baby_happy_3
+  - first:
+      213: -5602778090961856836
+    second: fog_dragon_baby_happy_4
+  - first:
+      213: 5092906711556638309
+    second: fog_dragon_baby_happy_5
+  - first:
+      213: -1248849717428142556
+    second: fog_dragon_baby_happy_6
+  - first:
+      213: 1300300892839249322
+    second: fog_dragon_baby_happy_7
+  - first:
+      213: -8983512479146366637
+    second: fog_dragon_baby_happy_8
+  - first:
+      213: -671559168422562293
+    second: fog_dragon_baby_happy_9
+  - first:
+      213: 3748126147451109647
+    second: fog_dragon_baby_happy_10
+  - first:
+      213: 6112146210679718398
+    second: fog_dragon_baby_happy_11
+  - first:
+      213: 612773262240982662
+    second: fog_dragon_baby_happy_12
+  - first:
+      213: -4260082787967371414
+    second: fog_dragon_baby_happy_13
+  - first:
+      213: -7024251405548441847
+    second: fog_dragon_baby_happy_14
+  - first:
+      213: 5684641216430535408
+    second: fog_dragon_baby_happy_15
+  - first:
+      213: 1620605290710152615
+    second: fog_dragon_baby_happy_16
+  - first:
+      213: 3710122392965132981
+    second: fog_dragon_baby_happy_17
+  - first:
+      213: -422436932216213610
+    second: fog_dragon_baby_happy_18
+  - first:
+      213: 1465002941649220678
+    second: fog_dragon_baby_happy_19
+  - first:
+      213: 5074058596383661791
+    second: fog_dragon_baby_happy_20
+  - first:
+      213: -5524398208708929766
+    second: fog_dragon_baby_happy_21
+  - first:
+      213: 890137764564100031
+    second: fog_dragon_baby_happy_22
+  - first:
+      213: 8116471023890128183
+    second: fog_dragon_baby_happy_23
+  - first:
+      213: -3361454005852104345
+    second: fog_dragon_baby_happy_24
+  - first:
+      213: -6891677148212736296
+    second: fog_dragon_baby_happy_25
+  - first:
+      213: -7027396500440578520
+    second: fog_dragon_baby_happy_26
+  - first:
+      213: -8125856913767314225
+    second: fog_dragon_baby_happy_27
+  - first:
+      213: 1738943717182278820
+    second: fog_dragon_baby_happy_28
+  - first:
+      213: 8569200042739545628
+    second: fog_dragon_baby_happy_29
+  - first:
+      213: 8465073844503955799
+    second: fog_dragon_baby_happy_30
+  - first:
+      213: 78023464874695206
+    second: fog_dragon_baby_happy_31
+  - first:
+      213: -2473241869745867641
+    second: fog_dragon_baby_happy_32
+  - first:
+      213: 3455129936005867134
+    second: fog_dragon_baby_happy_33
+  - first:
+      213: 2257153541379425543
+    second: fog_dragon_baby_happy_34
+  - first:
+      213: 647767303161887398
+    second: fog_dragon_baby_happy_35
+  - first:
+      213: 8829157413195844259
+    second: fog_dragon_baby_happy_36
+  - first:
+      213: -8519242191908496774
+    second: fog_dragon_baby_happy_37
+  - first:
+      213: 2832055435449052154
+    second: fog_dragon_baby_happy_38
+  - first:
+      213: -4726844862142624911
+    second: fog_dragon_baby_happy_39
+  - first:
+      213: 5414408877727386660
+    second: fog_dragon_baby_happy_40
+  - first:
+      213: -2335239463663344338
+    second: fog_dragon_baby_happy_41
+  - first:
+      213: 1251769322112994812
+    second: fog_dragon_baby_happy_42
+  - first:
+      213: -7101881860643953126
+    second: fog_dragon_baby_happy_43
+  - first:
+      213: 5580667650842082833
+    second: fog_dragon_baby_happy_44
+  - first:
+      213: -3296406519121868492
+    second: fog_dragon_baby_happy_45
+  - first:
+      213: 2810500340776633994
+    second: fog_dragon_baby_happy_46
+  - first:
+      213: 5753345069154137717
+    second: fog_dragon_baby_happy_47
+  - first:
+      213: 2366146396064076857
+    second: fog_dragon_baby_happy_48
+  - first:
+      213: 5313942413564754959
+    second: fog_dragon_baby_happy_49
+  - first:
+      213: -5557331556440258665
+    second: fog_dragon_baby_happy_50
+  - first:
+      213: -4930496491768450724
+    second: fog_dragon_baby_happy_51
+  - first:
+      213: -5294963539443338903
+    second: fog_dragon_baby_happy_52
+  - first:
+      213: 2323373814366753020
+    second: fog_dragon_baby_happy_53
+  - first:
+      213: 4006478392274791037
+    second: fog_dragon_baby_happy_54
+  - first:
+      213: -5101135766862072278
+    second: fog_dragon_baby_happy_55
+  - first:
+      213: -3444557903183839267
+    second: fog_dragon_baby_happy_56
+  - first:
+      213: -7571685102809641129
+    second: fog_dragon_baby_happy_57
+  - first:
+      213: -5949356759000816379
+    second: fog_dragon_baby_happy_58
+  - first:
+      213: 5669508703872443833
+    second: fog_dragon_baby_happy_59
+  - first:
+      213: 4414421771833437671
+    second: fog_dragon_baby_happy_60
+  - first:
+      213: -2201378672409550609
+    second: fog_dragon_baby_happy_61
+  - first:
+      213: -3427902405775947281
+    second: fog_dragon_baby_happy_62
+  - first:
+      213: -1059307066355744481
+    second: fog_dragon_baby_happy_63
+  - first:
+      213: 2225082082183017855
+    second: fog_dragon_baby_happy_64
+  - first:
+      213: -5853204177771968988
+    second: fog_dragon_baby_happy_65
+  - first:
+      213: 1564227258040404533
+    second: fog_dragon_baby_happy_66
+  - first:
+      213: -415950038053847373
+    second: fog_dragon_baby_happy_67
+  - first:
+      213: 927476458184668973
+    second: fog_dragon_baby_happy_68
+  - first:
+      213: 250465069636558344
+    second: fog_dragon_baby_happy_69
+  - first:
+      213: 7512886566230038963
+    second: fog_dragon_baby_happy_70
+  - first:
+      213: -4307379341955465148
+    second: fog_dragon_baby_happy_71
+  - first:
+      213: 4965903998002350515
+    second: fog_dragon_baby_happy_72
+  - first:
+      213: 7829273680150856257
+    second: fog_dragon_baby_happy_73
+  - first:
+      213: 8099921146862725295
+    second: fog_dragon_baby_happy_74
+  - first:
+      213: -7810543115125593854
+    second: fog_dragon_baby_happy_75
+  - first:
+      213: -229559878229030123
+    second: fog_dragon_baby_happy_76
+  - first:
+      213: 5829952524206065139
+    second: fog_dragon_baby_happy_77
+  - first:
+      213: 1553122016344861770
+    second: fog_dragon_baby_happy_78
+  - first:
+      213: 4569037486248121404
+    second: fog_dragon_baby_happy_79
+  - first:
+      213: 4787770592320438395
+    second: fog_dragon_baby_happy_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad7d67549e637c90800000000000000
+      internalID: -7173268198070059601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da27c307eed6e81e0800000000000000
+      internalID: -2193695097630199123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e91c108df57b940800000000000000
+      internalID: 5311819666853830178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8974ab8fa674d3b0800000000000000
+      internalID: -5488631549523625588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb690e4d20fee32b0800000000000000
+      internalID: -5602778090961856836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5664988bba3ada640800000000000000
+      internalID: 5092906711556638309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e39d67cc13baee0800000000000000
+      internalID: -1248849717428142556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa58ec2d5c89b0210800000000000000
+      internalID: 1300300892839249322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35921353ff6245380800000000000000
+      internalID: -8983512479146366637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0634809e742ea6f0800000000000000
+      internalID: -671559168422562293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f014d286fd4040430800000000000000
+      internalID: 3748126147451109647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef180d65894b2d450800000000000000
+      internalID: 6112146210679718398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6862bbf0902018800800000000000000
+      internalID: 612773262240982662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67f275764521e4c0800000000000000
+      internalID: -4260082787967371414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f2f3f0098d48e90800000000000000
+      internalID: -7024251405548441847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2f2ec5117e3ee40800000000000000
+      internalID: 5684641216430535408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5b5e1fceb8d7610800000000000000
+      internalID: 1620605290710152615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2b8e9c8a00d7330800000000000000
+      internalID: 3710122392965132981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f2f3b29d3332af0800000000000000
+      internalID: -422436932216213610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64477ebd96cb45410800000000000000
+      internalID: 1465002941649220678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde17fee86daa6640800000000000000
+      internalID: 5074058596383661791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17991449156553b0800000000000000
+      internalID: -5524398208708929766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3e00aa4976a5c00800000000000000
+      internalID: 890137764564100031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fog_dragon_baby_happy_23
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dd8b0b46f73a070800000000000000
+      internalID: 8116471023890128183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fog_dragon_baby_happy_0: -7173268198070059601
+      fog_dragon_baby_happy_1: -2193695097630199123
+      fog_dragon_baby_happy_10: 3748126147451109647
+      fog_dragon_baby_happy_11: 6112146210679718398
+      fog_dragon_baby_happy_12: 612773262240982662
+      fog_dragon_baby_happy_13: -4260082787967371414
+      fog_dragon_baby_happy_14: -7024251405548441847
+      fog_dragon_baby_happy_15: 5684641216430535408
+      fog_dragon_baby_happy_16: 1620605290710152615
+      fog_dragon_baby_happy_17: 3710122392965132981
+      fog_dragon_baby_happy_18: -422436932216213610
+      fog_dragon_baby_happy_19: 1465002941649220678
+      fog_dragon_baby_happy_2: 5311819666853830178
+      fog_dragon_baby_happy_20: 5074058596383661791
+      fog_dragon_baby_happy_21: -5524398208708929766
+      fog_dragon_baby_happy_22: 890137764564100031
+      fog_dragon_baby_happy_23: 8116471023890128183
+      fog_dragon_baby_happy_24: -3361454005852104345
+      fog_dragon_baby_happy_25: -6891677148212736296
+      fog_dragon_baby_happy_26: -7027396500440578520
+      fog_dragon_baby_happy_27: -8125856913767314225
+      fog_dragon_baby_happy_28: 1738943717182278820
+      fog_dragon_baby_happy_29: 8569200042739545628
+      fog_dragon_baby_happy_3: -5488631549523625588
+      fog_dragon_baby_happy_30: 8465073844503955799
+      fog_dragon_baby_happy_31: 78023464874695206
+      fog_dragon_baby_happy_32: -2473241869745867641
+      fog_dragon_baby_happy_33: 3455129936005867134
+      fog_dragon_baby_happy_34: 2257153541379425543
+      fog_dragon_baby_happy_35: 647767303161887398
+      fog_dragon_baby_happy_36: 8829157413195844259
+      fog_dragon_baby_happy_37: -8519242191908496774
+      fog_dragon_baby_happy_38: 2832055435449052154
+      fog_dragon_baby_happy_39: -4726844862142624911
+      fog_dragon_baby_happy_4: -5602778090961856836
+      fog_dragon_baby_happy_40: 5414408877727386660
+      fog_dragon_baby_happy_41: -2335239463663344338
+      fog_dragon_baby_happy_42: 1251769322112994812
+      fog_dragon_baby_happy_43: -7101881860643953126
+      fog_dragon_baby_happy_44: 5580667650842082833
+      fog_dragon_baby_happy_45: -3296406519121868492
+      fog_dragon_baby_happy_46: 2810500340776633994
+      fog_dragon_baby_happy_47: 5753345069154137717
+      fog_dragon_baby_happy_48: 2366146396064076857
+      fog_dragon_baby_happy_49: 5313942413564754959
+      fog_dragon_baby_happy_5: 5092906711556638309
+      fog_dragon_baby_happy_50: -5557331556440258665
+      fog_dragon_baby_happy_51: -4930496491768450724
+      fog_dragon_baby_happy_52: -5294963539443338903
+      fog_dragon_baby_happy_53: 2323373814366753020
+      fog_dragon_baby_happy_54: 4006478392274791037
+      fog_dragon_baby_happy_55: -5101135766862072278
+      fog_dragon_baby_happy_56: -3444557903183839267
+      fog_dragon_baby_happy_57: -7571685102809641129
+      fog_dragon_baby_happy_58: -5949356759000816379
+      fog_dragon_baby_happy_59: 5669508703872443833
+      fog_dragon_baby_happy_6: -1248849717428142556
+      fog_dragon_baby_happy_60: 4414421771833437671
+      fog_dragon_baby_happy_61: -2201378672409550609
+      fog_dragon_baby_happy_62: -3427902405775947281
+      fog_dragon_baby_happy_63: -1059307066355744481
+      fog_dragon_baby_happy_64: 2225082082183017855
+      fog_dragon_baby_happy_65: -5853204177771968988
+      fog_dragon_baby_happy_66: 1564227258040404533
+      fog_dragon_baby_happy_67: -415950038053847373
+      fog_dragon_baby_happy_68: 927476458184668973
+      fog_dragon_baby_happy_69: 250465069636558344
+      fog_dragon_baby_happy_7: 1300300892839249322
+      fog_dragon_baby_happy_70: 7512886566230038963
+      fog_dragon_baby_happy_71: -4307379341955465148
+      fog_dragon_baby_happy_72: 4965903998002350515
+      fog_dragon_baby_happy_73: 7829273680150856257
+      fog_dragon_baby_happy_74: 8099921146862725295
+      fog_dragon_baby_happy_75: -7810543115125593854
+      fog_dragon_baby_happy_76: -229559878229030123
+      fog_dragon_baby_happy_77: 5829952524206065139
+      fog_dragon_baby_happy_78: 1553122016344861770
+      fog_dragon_baby_happy_79: 4569037486248121404
+      fog_dragon_baby_happy_8: -8983512479146366637
+      fog_dragon_baby_happy_80: 4787770592320438395
+      fog_dragon_baby_happy_9: -671559168422562293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,30 @@
+const assert=require('assert'),fs=require('fs'),path=require('path'),vm=require('vm');
+const moduleHarness={exports:{}};
+vm.runInNewContext(fs.readFileSync(path.join(__dirname,'dragonbreeder.cloud.test.js'),'utf8').split('const harness = createHarness();')[0]+'\nmodule.exports=createHarness;',{require,__dirname,module:moduleHarness});
+const h=moduleHarness.exports(); h.state.currency.GD=1000;
+assert.equal(JSON.parse(h.call('DB_LocalStateRules',{}).message).localCapabilities.lottery,true);
+const json=JSON.stringify({schemaVersion:1,revision:1,pendingResult:{success:true,transactionId:'local_purchase_001'},receipts:[]});
+const args={requestId:'local_lottery_save_001',expectedGold:1000,gold:6113,documents:[{key:'DB_LocalLottery_v1',before:null,json}]};
+h.state.failNextReadOnlyWrite=true;
+assert.equal(h.call('DB_CommitLocalState',args).ok,false);
+assert.equal(h.state.currency.GD,6113);
+assert.equal(h.call('DB_CommitLocalState',args).ok,true);
+assert.equal(h.state.currencyCalls,1);assert.equal(h.state.readOnly.DB_LocalLottery_v1,json);
+assert.equal(h.call('DB_CommitLocalState',args).ok,true);assert.equal(h.state.currencyCalls,1);
+assert.equal(h.call('DB_CommitLocalState',{...args,requestId:'local_lottery_conflict',expectedGold:6113,gold:6200}).code,'LOCAL_STATE_CONFLICT');
+assert.equal(h.call('DB_CommitLocalState',{...args,requestId:'local_currency_conflict',expectedGold:999,gold:6200,documents:[{key:'DB_LocalLottery_v1',before:json,json}]}).code,'LOCAL_CURRENCY_CONFLICT');
+assert.equal(h.call('DB_CommitLocalState',{...args,requestId:'remote_shop_protected',expectedGold:6113,documents:[{key:'DB_Shop_v1',before:null,json:'{}'}]}).code,'INVALID_LOCAL_DOCUMENT');
+console.log('Local lottery sync passed: journal recovery, no repeat currency, document/currency conflicts, remote Shop protection');
+{
+ const two=moduleHarness.exports();two.state.currency.GD=1000;
+ const unpaid=JSON.stringify({schemaVersion:2,revision:1,pendingResult:{success:true,transactionId:'scratch_001',lotteryPayoutPending:true,lotteryRevealed:false,purchaseGold:500,lotteryGold:2000},receipts:[]});
+ const paid=JSON.stringify({schemaVersion:2,revision:2,pendingResult:{success:true,transactionId:'scratch_001',lotteryPayoutPending:false,lotteryRevealed:true,purchaseGold:500,lotteryGold:2000},receipts:[]});
+ assert.equal(two.call('DB_CommitLocalState',{requestId:'scratch_purchase_save',expectedGold:1000,gold:500,documents:[{key:'DB_LocalLottery_v1',before:null,json:unpaid}]}).ok,true);
+ assert.equal(two.state.currency.GD,500);assert.equal(two.state.readOnly.DB_LocalLottery_v1,unpaid);
+ const reveal={requestId:'scratch_reveal_save',expectedGold:500,gold:2500,documents:[{key:'DB_LocalLottery_v1',before:unpaid,json:paid}]};
+ two.state.failAfterCurrencyWrite=true;assert.equal(two.call('DB_CommitLocalState',reveal).ok,false);
+ assert.equal(two.state.currency.GD,2500);assert.equal(two.call('DB_CommitLocalState',reveal).ok,true);
+ assert.equal(two.state.readOnly.DB_LocalLottery_v1,paid);assert.equal(two.state.currencyCalls,2);
+ assert.equal(two.call('DB_CommitLocalState',reveal).ok,true);assert.equal(two.state.currency.GD,2500);assert.equal(two.state.currencyCalls,2);
+ console.log('Scratch payout sync passed: separate debit/credit, persisted unpaid/paid states, lost payout response recovered once');
+}

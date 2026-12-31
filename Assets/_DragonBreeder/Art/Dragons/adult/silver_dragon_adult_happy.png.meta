@@ -1,0 +1,562 @@
+fileFormatVersion: 2
+guid: 786fa0ba3e8d1b747a6e5605c7bb5655
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4781704394612272143
+    second: silver_dragon_adult_happy_0
+  - first:
+      213: -5274415059041087027
+    second: silver_dragon_adult_happy_1
+  - first:
+      213: 9118233030531143168
+    second: silver_dragon_adult_happy_2
+  - first:
+      213: 3450913847966893605
+    second: silver_dragon_adult_happy_3
+  - first:
+      213: -5628872927880883431
+    second: silver_dragon_adult_happy_4
+  - first:
+      213: 344051683891223840
+    second: silver_dragon_adult_happy_5
+  - first:
+      213: 11019880320048687
+    second: silver_dragon_adult_happy_6
+  - first:
+      213: -1421018188449202438
+    second: silver_dragon_adult_happy_7
+  - first:
+      213: 7396255419515917702
+    second: silver_dragon_adult_happy_8
+  - first:
+      213: -23598065554190268
+    second: silver_dragon_adult_happy_9
+  - first:
+      213: 3987037491201918054
+    second: silver_dragon_adult_happy_10
+  - first:
+      213: 4686238263454057941
+    second: silver_dragon_adult_happy_11
+  - first:
+      213: -8600139131910542483
+    second: silver_dragon_adult_happy_12
+  - first:
+      213: -6355457788917273762
+    second: silver_dragon_adult_happy_13
+  - first:
+      213: 2831589452438940932
+    second: silver_dragon_adult_happy_14
+  - first:
+      213: 2702945101361646752
+    second: silver_dragon_adult_happy_15
+  - first:
+      213: 820041944416802983
+    second: silver_dragon_adult_happy_16
+  - first:
+      213: 8306562242882331709
+    second: silver_dragon_adult_happy_17
+  - first:
+      213: 4840528133915594177
+    second: silver_dragon_adult_happy_18
+  - first:
+      213: -7944686536624181961
+    second: silver_dragon_adult_happy_19
+  - first:
+      213: 6162109221470198913
+    second: silver_dragon_adult_happy_20
+  - first:
+      213: -2080632616190080481
+    second: silver_dragon_adult_happy_21
+  - first:
+      213: 4070242155994782870
+    second: silver_dragon_adult_happy_22
+  - first:
+      213: -6461385975375426566
+    second: silver_dragon_adult_happy_23
+  - first:
+      213: 2752953419973902116
+    second: silver_dragon_adult_happy_24
+  - first:
+      213: -7157160568694748507
+    second: silver_dragon_adult_happy_25
+  - first:
+      213: 3477429182995312540
+    second: silver_dragon_adult_happy_26
+  - first:
+      213: -9038047579434623263
+    second: silver_dragon_adult_happy_27
+  - first:
+      213: 4657281278486171312
+    second: silver_dragon_adult_happy_28
+  - first:
+      213: -8930710700856244697
+    second: silver_dragon_adult_happy_29
+  - first:
+      213: -1784204032744515587
+    second: silver_dragon_adult_happy_30
+  - first:
+      213: 7585169137460065881
+    second: silver_dragon_adult_happy_31
+  - first:
+      213: 6512027215643986394
+    second: silver_dragon_adult_happy_32
+  - first:
+      213: 11221971262894002
+    second: silver_dragon_adult_happy_33
+  - first:
+      213: 5096272809623370406
+    second: silver_dragon_adult_happy_34
+  - first:
+      213: 268179775197700606
+    second: silver_dragon_adult_happy_35
+  - first:
+      213: 9024647286662790207
+    second: silver_dragon_adult_happy_36
+  - first:
+      213: 303566857260195353
+    second: silver_dragon_adult_happy_37
+  - first:
+      213: -7307519177316992831
+    second: silver_dragon_adult_happy_38
+  - first:
+      213: 3902778464477877877
+    second: silver_dragon_adult_happy_39
+  - first:
+      213: -5080221833444166698
+    second: silver_dragon_adult_happy_40
+  - first:
+      213: -2134077275295427151
+    second: silver_dragon_adult_happy_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ce9c5ffc60c5240800000000000000
+      internalID: 4781704394612272143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc192e7e2738dc6b0800000000000000
+      internalID: -5274415059041087027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006da0c71a87a8e70800000000000000
+      internalID: 9118233030531143168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5260b8a6cdb14ef20800000000000000
+      internalID: 3450913847966893605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913d8d725e932e1b0800000000000000
+      internalID: -5628872927880883431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d16b20f2156c400800000000000000
+      internalID: 344051683891223840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e91f3d586272000800000000000000
+      internalID: 11019880320048687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afebd1a8c77874ce0800000000000000
+      internalID: -1421018188449202438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685dd44fd17c4a660800000000000000
+      internalID: 7396255419515917702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44091453fa92caff0800000000000000
+      internalID: -23598065554190268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6644149597dc45730800000000000000
+      internalID: 3987037491201918054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: silver_dragon_adult_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5c5023fdcd80140800000000000000
+      internalID: 4686238263454057941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      silver_dragon_adult_happy_0: 4781704394612272143
+      silver_dragon_adult_happy_1: -5274415059041087027
+      silver_dragon_adult_happy_10: 3987037491201918054
+      silver_dragon_adult_happy_11: 4686238263454057941
+      silver_dragon_adult_happy_12: -8600139131910542483
+      silver_dragon_adult_happy_13: -6355457788917273762
+      silver_dragon_adult_happy_14: 2831589452438940932
+      silver_dragon_adult_happy_15: 2702945101361646752
+      silver_dragon_adult_happy_16: 820041944416802983
+      silver_dragon_adult_happy_17: 8306562242882331709
+      silver_dragon_adult_happy_18: 4840528133915594177
+      silver_dragon_adult_happy_19: -7944686536624181961
+      silver_dragon_adult_happy_2: 9118233030531143168
+      silver_dragon_adult_happy_20: 6162109221470198913
+      silver_dragon_adult_happy_21: -2080632616190080481
+      silver_dragon_adult_happy_22: 4070242155994782870
+      silver_dragon_adult_happy_23: -6461385975375426566
+      silver_dragon_adult_happy_24: 2752953419973902116
+      silver_dragon_adult_happy_25: -7157160568694748507
+      silver_dragon_adult_happy_26: 3477429182995312540
+      silver_dragon_adult_happy_27: -9038047579434623263
+      silver_dragon_adult_happy_28: 4657281278486171312
+      silver_dragon_adult_happy_29: -8930710700856244697
+      silver_dragon_adult_happy_3: 3450913847966893605
+      silver_dragon_adult_happy_30: -1784204032744515587
+      silver_dragon_adult_happy_31: 7585169137460065881
+      silver_dragon_adult_happy_32: 6512027215643986394
+      silver_dragon_adult_happy_33: 11221971262894002
+      silver_dragon_adult_happy_34: 5096272809623370406
+      silver_dragon_adult_happy_35: 268179775197700606
+      silver_dragon_adult_happy_36: 9024647286662790207
+      silver_dragon_adult_happy_37: 303566857260195353
+      silver_dragon_adult_happy_38: -7307519177316992831
+      silver_dragon_adult_happy_39: 3902778464477877877
+      silver_dragon_adult_happy_4: -5628872927880883431
+      silver_dragon_adult_happy_40: -5080221833444166698
+      silver_dragon_adult_happy_41: -2134077275295427151
+      silver_dragon_adult_happy_5: 344051683891223840
+      silver_dragon_adult_happy_6: 11019880320048687
+      silver_dragon_adult_happy_7: -1421018188449202438
+      silver_dragon_adult_happy_8: 7396255419515917702
+      silver_dragon_adult_happy_9: -23598065554190268
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

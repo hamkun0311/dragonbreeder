@@ -1,0 +1,12 @@
+﻿int checks=0;void Check(bool ok,string message){checks++;if(!ok)throw new System.Exception(message);}
+string csv=System.IO.File.ReadAllText(DragonBreeder.Lobby.ShopItemTable.SourcePath).TrimStart('\uFEFF');
+Check(DragonBreeder.Lobby.ShopItemTable.TryParse(csv,out var source,out var error),error);Check(source.products.Length==19,"Source count incorrect");
+string Edit(string text,string id,string column,string value){var lines=text.Replace("\r\n","\n").Split('\n');var header=lines[0].Split(',');int col=System.Array.IndexOf(header,column);int index=System.Array.FindIndex(lines,l=>l.StartsWith(id+","));var fields=lines[index].Split(',');fields[col]=value;lines[index]=string.Join(",",fields);return string.Join("\n",lines);}
+Check(!DragonBreeder.Lobby.ShopItemTable.TryParse(csv+csv.Split('\n')[1]+"\n",out _,out _),"Duplicate ID accepted");
+Check(!DragonBreeder.Lobby.ShopItemTable.TryParse(Edit(csv,"gold_5000","price","-1"),out _,out _),"Negative price accepted");
+Check(!DragonBreeder.Lobby.ShopItemTable.TryParse(Edit(csv,"ruby_pass","totalRuby","901"),out _,out _),"Invalid pass total accepted");
+Check(!DragonBreeder.Lobby.ShopItemTable.TryParse(Edit(csv,"gold_ad","dailyLimit",""),out _,out _),"Unknown ad limit accepted");
+Check(!DragonBreeder.Lobby.ShopItemTable.TryParse(Edit(csv,"chest_eleven","drawCount","12"),out _,out _),"Invalid draw count accepted");
+var quoted=csv.Replace("한 줌의 골드","\"CSV, 골드\n\"\"특가\"\"\"");Check(DragonBreeder.Lobby.ShopItemTable.TryParse(quoted,out var quoteTable,out _)&&quoteTable.products.First(p=>p.id=="gold_5000").displayName=="CSV, 골드\n\"특가\"","Quoted CSV/multiline not parsed");
+Check(DragonBreeder.Editor.ShopItemBuildData.Sync(out error),error);var built=Resources.Load<TextAsset>(DragonBreeder.Lobby.ShopItemTable.ResourcePath);Check(built!=null&&DragonBreeder.Lobby.ShopItemTable.TryParse(built.text,out var compiled,out _)&&compiled.version==source.version,"Build resource differs from source");var server=JsonUtility.FromJson<DragonBreeder.Lobby.ShopItemTable.Data>(System.IO.File.ReadAllText(DragonBreeder.Editor.ShopItemBuildData.ServerTarget));Check(server.valid&&server.version==source.version&&server.products.Length==19,"Generated server catalog differs");
+System.IO.File.WriteAllText("Docs/ShopMenu/20261106_CsvSource/parser-validation.json",Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=true,checks}));return new{passed=true,checks};

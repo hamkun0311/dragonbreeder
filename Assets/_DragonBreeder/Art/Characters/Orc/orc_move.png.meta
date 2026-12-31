@@ -1,0 +1,586 @@
+fileFormatVersion: 2
+guid: 3e9ce5b904cbae44d823a1c5d5c8d18d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8123251085405213804
+    second: orc_move_0
+  - first:
+      213: -1027304614495986074
+    second: orc_move_1
+  - first:
+      213: -3141232432299317625
+    second: orc_move_2
+  - first:
+      213: -2880648355788877927
+    second: orc_move_3
+  - first:
+      213: 4217941515882767312
+    second: orc_move_4
+  - first:
+      213: -740502501640163413
+    second: orc_move_5
+  - first:
+      213: -4813918112547584997
+    second: orc_move_6
+  - first:
+      213: 3467793319598254418
+    second: orc_move_7
+  - first:
+      213: 4904559045967217088
+    second: orc_move_8
+  - first:
+      213: -3431560491115714346
+    second: orc_move_9
+  - first:
+      213: 7209813438921417496
+    second: orc_move_10
+  - first:
+      213: 1395949077250157384
+    second: orc_move_11
+  - first:
+      213: -5843266475805386733
+    second: orc_move_12
+  - first:
+      213: -3586454236546093314
+    second: orc_move_13
+  - first:
+      213: 45591617620085454
+    second: orc_move_14
+  - first:
+      213: 2371305592030210441
+    second: orc_move_15
+  - first:
+      213: 2539803708077935170
+    second: orc_move_16
+  - first:
+      213: 5308946243007232725
+    second: orc_move_17
+  - first:
+      213: -4010509848799079264
+    second: orc_move_18
+  - first:
+      213: -6980733460718831737
+    second: orc_move_19
+  - first:
+      213: 5269830201677617904
+    second: orc_move_20
+  - first:
+      213: -9213563779173978584
+    second: orc_move_21
+  - first:
+      213: 1987286566890258270
+    second: orc_move_22
+  - first:
+      213: 5524541460825143536
+    second: orc_move_23
+  - first:
+      213: -3421762240006216449
+    second: orc_move_24
+  - first:
+      213: -4333898692975700993
+    second: orc_move_25
+  - first:
+      213: 5201676826396258973
+    second: orc_move_26
+  - first:
+      213: -2147450257355831431
+    second: orc_move_27
+  - first:
+      213: -7959404214497959002
+    second: orc_move_28
+  - first:
+      213: -668098377940275406
+    second: orc_move_29
+  - first:
+      213: -103540596069425900
+    second: orc_move_30
+  - first:
+      213: -4415783262059045148
+    second: orc_move_31
+  - first:
+      213: 1108281900209918766
+    second: orc_move_32
+  - first:
+      213: -8269155353800538751
+    second: orc_move_33
+  - first:
+      213: -7745718563660153424
+    second: orc_move_34
+  - first:
+      213: 5010538454506047792
+    second: orc_move_35
+  - first:
+      213: 5271592820042593517
+    second: orc_move_36
+  - first:
+      213: 4188265566004319435
+    second: orc_move_37
+  - first:
+      213: -973481665467974325
+    second: orc_move_38
+  - first:
+      213: 2420671313407129006
+    second: orc_move_39
+  - first:
+      213: 8257608420279114342
+    second: orc_move_40
+  - first:
+      213: -2223118726320848943
+    second: orc_move_41
+  - first:
+      213: 6367825678958003667
+    second: orc_move_42
+  - first:
+      213: -1046071799556073502
+    second: orc_move_43
+  - first:
+      213: 1617777657326692088
+    second: orc_move_44
+  - first:
+      213: -882550061026419268
+    second: orc_move_45
+  - first:
+      213: -4369044858162367450
+    second: orc_move_46
+  - first:
+      213: -2832643823118086564
+    second: orc_move_47
+  - first:
+      213: -7587156553838295826
+    second: orc_move_48
+  - first:
+      213: 4775561476409736270
+    second: orc_move_49
+  - first:
+      213: 2753247880445861700
+    second: orc_move_50
+  - first:
+      213: -7560818916395482736
+    second: orc_move_51
+  - first:
+      213: -8915787018233738506
+    second: orc_move_52
+  - first:
+      213: -7005017949803072872
+    second: orc_move_53
+  - first:
+      213: -6344797806618713220
+    second: orc_move_54
+  - first:
+      213: -8790532813977560085
+    second: orc_move_55
+  - first:
+      213: 2786097658380298413
+    second: orc_move_56
+  - first:
+      213: -1300046960042939335
+    second: orc_move_57
+  - first:
+      213: -6192563173326447971
+    second: orc_move_58
+  - first:
+      213: -1923006582333663073
+    second: orc_move_59
+  - first:
+      213: -2760900540470704673
+    second: orc_move_60
+  - first:
+      213: 1511842602644225276
+    second: orc_move_61
+  - first:
+      213: 39305487251034642
+    second: orc_move_62
+  - first:
+      213: 7928877562223920468
+    second: orc_move_63
+  - first:
+      213: -8477634280194044151
+    second: orc_move_64
+  - first:
+      213: 7511479355227578827
+    second: orc_move_65
+  - first:
+      213: 8856110482895025811
+    second: orc_move_66
+  - first:
+      213: 4004118113869748816
+    second: orc_move_67
+  - first:
+      213: -6951788550546615655
+    second: orc_move_68
+  - first:
+      213: 1933180925623685987
+    second: orc_move_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: orc_move_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6452e6c2d59bb070800000000000000
+      internalID: 8123251085405213804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_move_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ed8d065e74eb1f0800000000000000
+      internalID: -1027304614495986074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_move_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786ecdbeeb91864d0800000000000000
+      internalID: -3141232432299317625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_move_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f046e2591e508d0800000000000000
+      internalID: -2880648355788877927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_move_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3a0990673298a30800000000000000
+      internalID: 4217941515882767312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_move_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf237ae5e439b5f0800000000000000
+      internalID: -740502501640163413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_move_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1448cb5bf6813db0800000000000000
+      internalID: -4813918112547584997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_move_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2596029a6a3102030800000000000000
+      internalID: 3467793319598254418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      orc_move_0: 8123251085405213804
+      orc_move_1: -1027304614495986074
+      orc_move_10: 7209813438921417496
+      orc_move_11: 1395949077250157384
+      orc_move_12: -5843266475805386733
+      orc_move_13: -3586454236546093314
+      orc_move_14: 45591617620085454
+      orc_move_15: 2371305592030210441
+      orc_move_16: 2539803708077935170
+      orc_move_17: 5308946243007232725
+      orc_move_18: -4010509848799079264
+      orc_move_19: -6980733460718831737
+      orc_move_2: -3141232432299317625
+      orc_move_20: 5269830201677617904
+      orc_move_21: -9213563779173978584
+      orc_move_22: 1987286566890258270
+      orc_move_23: 5524541460825143536
+      orc_move_24: -3421762240006216449
+      orc_move_25: -4333898692975700993
+      orc_move_26: 5201676826396258973
+      orc_move_27: -2147450257355831431
+      orc_move_28: -7959404214497959002
+      orc_move_29: -668098377940275406
+      orc_move_3: -2880648355788877927
+      orc_move_30: -103540596069425900
+      orc_move_31: -4415783262059045148
+      orc_move_32: 1108281900209918766
+      orc_move_33: -8269155353800538751
+      orc_move_34: -7745718563660153424
+      orc_move_35: 5010538454506047792
+      orc_move_36: 5271592820042593517
+      orc_move_37: 4188265566004319435
+      orc_move_38: -973481665467974325
+      orc_move_39: 2420671313407129006
+      orc_move_4: 4217941515882767312
+      orc_move_40: 8257608420279114342
+      orc_move_41: -2223118726320848943
+      orc_move_42: 6367825678958003667
+      orc_move_43: -1046071799556073502
+      orc_move_44: 1617777657326692088
+      orc_move_45: -882550061026419268
+      orc_move_46: -4369044858162367450
+      orc_move_47: -2832643823118086564
+      orc_move_48: -7587156553838295826
+      orc_move_49: 4775561476409736270
+      orc_move_5: -740502501640163413
+      orc_move_50: 2753247880445861700
+      orc_move_51: -7560818916395482736
+      orc_move_52: -8915787018233738506
+      orc_move_53: -7005017949803072872
+      orc_move_54: -6344797806618713220
+      orc_move_55: -8790532813977560085
+      orc_move_56: 2786097658380298413
+      orc_move_57: -1300046960042939335
+      orc_move_58: -6192563173326447971
+      orc_move_59: -1923006582333663073
+      orc_move_6: -4813918112547584997
+      orc_move_60: -2760900540470704673
+      orc_move_61: 1511842602644225276
+      orc_move_62: 39305487251034642
+      orc_move_63: 7928877562223920468
+      orc_move_64: -8477634280194044151
+      orc_move_65: 7511479355227578827
+      orc_move_66: 8856110482895025811
+      orc_move_67: 4004118113869748816
+      orc_move_68: -6951788550546615655
+      orc_move_69: 1933180925623685987
+      orc_move_7: 3467793319598254418
+      orc_move_8: 4904559045967217088
+      orc_move_9: -3431560491115714346
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,658 @@
+fileFormatVersion: 2
+guid: ad6204d9d9e3c5240b8a07be34a9a92a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1446340114726690419
+    second: orc_attack_0
+  - first:
+      213: 3918652403647699105
+    second: orc_attack_1
+  - first:
+      213: -4304145172175215149
+    second: orc_attack_2
+  - first:
+      213: -8438677186722910692
+    second: orc_attack_3
+  - first:
+      213: 307344775228314802
+    second: orc_attack_4
+  - first:
+      213: 5510486352812754982
+    second: orc_attack_5
+  - first:
+      213: -1716652342089424777
+    second: orc_attack_6
+  - first:
+      213: 3308429718276836695
+    second: orc_attack_7
+  - first:
+      213: -8742959021620917988
+    second: orc_attack_8
+  - first:
+      213: 8200665782510032462
+    second: orc_attack_9
+  - first:
+      213: -5403303201828240573
+    second: orc_attack_10
+  - first:
+      213: -2769426170323298765
+    second: orc_attack_11
+  - first:
+      213: 180138267211928142
+    second: orc_attack_12
+  - first:
+      213: -4841121979455953701
+    second: orc_attack_13
+  - first:
+      213: 7987408299195001324
+    second: orc_attack_14
+  - first:
+      213: 4658133682559138977
+    second: orc_attack_15
+  - first:
+      213: -473695524268390810
+    second: orc_attack_16
+  - first:
+      213: 1714024237610454212
+    second: orc_attack_17
+  - first:
+      213: 6162038998312752680
+    second: orc_attack_18
+  - first:
+      213: -1212440246072409263
+    second: orc_attack_19
+  - first:
+      213: 2146528463843042415
+    second: orc_attack_20
+  - first:
+      213: 8518707466163760623
+    second: orc_attack_21
+  - first:
+      213: 8750927802267013855
+    second: orc_attack_22
+  - first:
+      213: -1231912003943584896
+    second: orc_attack_23
+  - first:
+      213: 8025110967823992758
+    second: orc_attack_24
+  - first:
+      213: -6884117512318073056
+    second: orc_attack_25
+  - first:
+      213: 3547192413306381911
+    second: orc_attack_26
+  - first:
+      213: 488545055106027138
+    second: orc_attack_27
+  - first:
+      213: -7809206474716098944
+    second: orc_attack_28
+  - first:
+      213: 68997721717529232
+    second: orc_attack_29
+  - first:
+      213: -8072233869057550080
+    second: orc_attack_30
+  - first:
+      213: 231582201822040316
+    second: orc_attack_31
+  - first:
+      213: 279495778382437521
+    second: orc_attack_32
+  - first:
+      213: -4921306355534966343
+    second: orc_attack_33
+  - first:
+      213: 420864108216285369
+    second: orc_attack_34
+  - first:
+      213: -3829037933617153346
+    second: orc_attack_35
+  - first:
+      213: 6577031233676110670
+    second: orc_attack_36
+  - first:
+      213: -3680418026094571423
+    second: orc_attack_37
+  - first:
+      213: -6568044088324896726
+    second: orc_attack_38
+  - first:
+      213: -3794299482816689329
+    second: orc_attack_39
+  - first:
+      213: -1179199581140579331
+    second: orc_attack_40
+  - first:
+      213: -5461168112038471990
+    second: orc_attack_41
+  - first:
+      213: 6326187415370722106
+    second: orc_attack_42
+  - first:
+      213: 7235409649292037577
+    second: orc_attack_43
+  - first:
+      213: -7256345245942438339
+    second: orc_attack_44
+  - first:
+      213: 2598775149620187991
+    second: orc_attack_45
+  - first:
+      213: 9017779199980809426
+    second: orc_attack_46
+  - first:
+      213: -6593760835496107683
+    second: orc_attack_47
+  - first:
+      213: 1551090069061466109
+    second: orc_attack_48
+  - first:
+      213: 8367461483984230808
+    second: orc_attack_49
+  - first:
+      213: -9075854225119154196
+    second: orc_attack_50
+  - first:
+      213: -509435891975581248
+    second: orc_attack_51
+  - first:
+      213: -6215557724539754315
+    second: orc_attack_52
+  - first:
+      213: -9101269716964243300
+    second: orc_attack_53
+  - first:
+      213: -6589947934947051293
+    second: orc_attack_54
+  - first:
+      213: -1173254546932313965
+    second: orc_attack_55
+  - first:
+      213: 397666740219171604
+    second: orc_attack_56
+  - first:
+      213: -2307151458140773719
+    second: orc_attack_57
+  - first:
+      213: 8313904034304720293
+    second: orc_attack_58
+  - first:
+      213: 6186701664491869545
+    second: orc_attack_59
+  - first:
+      213: -6457448722176039437
+    second: orc_attack_60
+  - first:
+      213: 8214591312777886340
+    second: orc_attack_61
+  - first:
+      213: 1375243102883157369
+    second: orc_attack_62
+  - first:
+      213: -52688624799275133
+    second: orc_attack_63
+  - first:
+      213: -8516897777263821992
+    second: orc_attack_64
+  - first:
+      213: -1596871505533270202
+    second: orc_attack_65
+  - first:
+      213: -7931481463550681018
+    second: orc_attack_66
+  - first:
+      213: 5220469209060596686
+    second: orc_attack_67
+  - first:
+      213: 1973658679151289868
+    second: orc_attack_68
+  - first:
+      213: -6044173763820577155
+    second: orc_attack_69
+  - first:
+      213: -5346968109102832469
+    second: orc_attack_70
+  - first:
+      213: 8913410710659919454
+    second: orc_attack_71
+  - first:
+      213: 2867164635482047219
+    second: orc_attack_72
+  - first:
+      213: -2229799247997070801
+    second: orc_attack_73
+  - first:
+      213: 6687461267125145744
+    second: orc_attack_74
+  - first:
+      213: 6882572257707722000
+    second: orc_attack_75
+  - first:
+      213: -7495129008063789090
+    second: orc_attack_76
+  - first:
+      213: -1239216864164347413
+    second: orc_attack_77
+  - first:
+      213: 6761217200905564012
+    second: orc_attack_78
+  - first:
+      213: 5695300509192802446
+    second: orc_attack_79
+  - first:
+      213: 7200918552220564393
+    second: orc_attack_80
+  - first:
+      213: -890662668618862491
+    second: orc_attack_81
+  - first:
+      213: 9031001799886417936
+    second: orc_attack_82
+  - first:
+      213: 6937787916179845579
+    second: orc_attack_83
+  - first:
+      213: 7368808691454708932
+    second: orc_attack_84
+  - first:
+      213: 925398415373876385
+    second: orc_attack_85
+  - first:
+      213: 5743500005812451325
+    second: orc_attack_86
+  - first:
+      213: 1830571416195983704
+    second: orc_attack_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: orc_attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81615524519debe0800000000000000
+      internalID: -1446340114726690419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_attack_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8d6a56999d16630800000000000000
+      internalID: 3918652403647699105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_attack_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5a8ce25ca9444c0800000000000000
+      internalID: -4304145172175215149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_attack_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e20370fcbc3ea80800000000000000
+      internalID: -8438677186722910692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_attack_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b45e07d178e34400800000000000000
+      internalID: 307344775228314802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_attack_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628ca0f542e297c40800000000000000
+      internalID: 5510486352812754982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_attack_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770eae24ac93d28e0800000000000000
+      internalID: -1716652342089424777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_attack_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d8c3acc47e9ed20800000000000000
+      internalID: 3308429718276836695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      orc_attack_0: -1446340114726690419
+      orc_attack_1: 3918652403647699105
+      orc_attack_10: -5403303201828240573
+      orc_attack_11: -2769426170323298765
+      orc_attack_12: 180138267211928142
+      orc_attack_13: -4841121979455953701
+      orc_attack_14: 7987408299195001324
+      orc_attack_15: 4658133682559138977
+      orc_attack_16: -473695524268390810
+      orc_attack_17: 1714024237610454212
+      orc_attack_18: 6162038998312752680
+      orc_attack_19: -1212440246072409263
+      orc_attack_2: -4304145172175215149
+      orc_attack_20: 2146528463843042415
+      orc_attack_21: 8518707466163760623
+      orc_attack_22: 8750927802267013855
+      orc_attack_23: -1231912003943584896
+      orc_attack_24: 8025110967823992758
+      orc_attack_25: -6884117512318073056
+      orc_attack_26: 3547192413306381911
+      orc_attack_27: 488545055106027138
+      orc_attack_28: -7809206474716098944
+      orc_attack_29: 68997721717529232
+      orc_attack_3: -8438677186722910692
+      orc_attack_30: -8072233869057550080
+      orc_attack_31: 231582201822040316
+      orc_attack_32: 279495778382437521
+      orc_attack_33: -4921306355534966343
+      orc_attack_34: 420864108216285369
+      orc_attack_35: -3829037933617153346
+      orc_attack_36: 6577031233676110670
+      orc_attack_37: -3680418026094571423
+      orc_attack_38: -6568044088324896726
+      orc_attack_39: -3794299482816689329
+      orc_attack_4: 307344775228314802
+      orc_attack_40: -1179199581140579331
+      orc_attack_41: -5461168112038471990
+      orc_attack_42: 6326187415370722106
+      orc_attack_43: 7235409649292037577
+      orc_attack_44: -7256345245942438339
+      orc_attack_45: 2598775149620187991
+      orc_attack_46: 9017779199980809426
+      orc_attack_47: -6593760835496107683
+      orc_attack_48: 1551090069061466109
+      orc_attack_49: 8367461483984230808
+      orc_attack_5: 5510486352812754982
+      orc_attack_50: -9075854225119154196
+      orc_attack_51: -509435891975581248
+      orc_attack_52: -6215557724539754315
+      orc_attack_53: -9101269716964243300
+      orc_attack_54: -6589947934947051293
+      orc_attack_55: -1173254546932313965
+      orc_attack_56: 397666740219171604
+      orc_attack_57: -2307151458140773719
+      orc_attack_58: 8313904034304720293
+      orc_attack_59: 6186701664491869545
+      orc_attack_6: -1716652342089424777
+      orc_attack_60: -6457448722176039437
+      orc_attack_61: 8214591312777886340
+      orc_attack_62: 1375243102883157369
+      orc_attack_63: -52688624799275133
+      orc_attack_64: -8516897777263821992
+      orc_attack_65: -1596871505533270202
+      orc_attack_66: -7931481463550681018
+      orc_attack_67: 5220469209060596686
+      orc_attack_68: 1973658679151289868
+      orc_attack_69: -6044173763820577155
+      orc_attack_7: 3308429718276836695
+      orc_attack_70: -5346968109102832469
+      orc_attack_71: 8913410710659919454
+      orc_attack_72: 2867164635482047219
+      orc_attack_73: -2229799247997070801
+      orc_attack_74: 6687461267125145744
+      orc_attack_75: 6882572257707722000
+      orc_attack_76: -7495129008063789090
+      orc_attack_77: -1239216864164347413
+      orc_attack_78: 6761217200905564012
+      orc_attack_79: 5695300509192802446
+      orc_attack_8: -8742959021620917988
+      orc_attack_80: 7200918552220564393
+      orc_attack_81: -890662668618862491
+      orc_attack_82: 9031001799886417936
+      orc_attack_83: 6937787916179845579
+      orc_attack_84: 7368808691454708932
+      orc_attack_85: 925398415373876385
+      orc_attack_86: 5743500005812451325
+      orc_attack_87: 1830571416195983704
+      orc_attack_9: 8200665782510032462
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

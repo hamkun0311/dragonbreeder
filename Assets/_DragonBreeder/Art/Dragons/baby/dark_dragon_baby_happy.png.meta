@@ -1,0 +1,982 @@
+fileFormatVersion: 2
+guid: ea7a9b48b12acbe458bbe06332900c0d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2934889258924358754
+    second: dark_dragon_baby_happy_0
+  - first:
+      213: -4881029803187274889
+    second: dark_dragon_baby_happy_1
+  - first:
+      213: 8027292149030220821
+    second: dark_dragon_baby_happy_2
+  - first:
+      213: 4547934548612901902
+    second: dark_dragon_baby_happy_3
+  - first:
+      213: 3910003166908800494
+    second: dark_dragon_baby_happy_4
+  - first:
+      213: 7873741311809442169
+    second: dark_dragon_baby_happy_5
+  - first:
+      213: -2071747303361790204
+    second: dark_dragon_baby_happy_6
+  - first:
+      213: 444937507286149403
+    second: dark_dragon_baby_happy_7
+  - first:
+      213: 5984775072936598769
+    second: dark_dragon_baby_happy_8
+  - first:
+      213: 5580592428465032809
+    second: dark_dragon_baby_happy_9
+  - first:
+      213: -8246061807157048692
+    second: dark_dragon_baby_happy_10
+  - first:
+      213: 3587591709704035722
+    second: dark_dragon_baby_happy_11
+  - first:
+      213: -327151687761571095
+    second: dark_dragon_baby_happy_12
+  - first:
+      213: -5747793133446825464
+    second: dark_dragon_baby_happy_13
+  - first:
+      213: -4669331372497365516
+    second: dark_dragon_baby_happy_14
+  - first:
+      213: 3831583121726501887
+    second: dark_dragon_baby_happy_15
+  - first:
+      213: -8125011160954625980
+    second: dark_dragon_baby_happy_16
+  - first:
+      213: 7114577117975623047
+    second: dark_dragon_baby_happy_17
+  - first:
+      213: 2648769956480224744
+    second: dark_dragon_baby_happy_18
+  - first:
+      213: -8395995413318897321
+    second: dark_dragon_baby_happy_19
+  - first:
+      213: -5370846096440260477
+    second: dark_dragon_baby_happy_20
+  - first:
+      213: -3510512870527134139
+    second: dark_dragon_baby_happy_21
+  - first:
+      213: 847427517577662228
+    second: dark_dragon_baby_happy_22
+  - first:
+      213: 8426832016063876111
+    second: dark_dragon_baby_happy_23
+  - first:
+      213: 3076277533789169243
+    second: dark_dragon_baby_happy_24
+  - first:
+      213: 3595153823882359086
+    second: dark_dragon_baby_happy_25
+  - first:
+      213: -5618285331803584160
+    second: dark_dragon_baby_happy_26
+  - first:
+      213: -6199104527817672461
+    second: dark_dragon_baby_happy_27
+  - first:
+      213: -3362237390216182686
+    second: dark_dragon_baby_happy_28
+  - first:
+      213: 1832140367060021965
+    second: dark_dragon_baby_happy_29
+  - first:
+      213: 8169700191129823149
+    second: dark_dragon_baby_happy_30
+  - first:
+      213: 3227515594696474006
+    second: dark_dragon_baby_happy_31
+  - first:
+      213: 2470810776900715729
+    second: dark_dragon_baby_happy_32
+  - first:
+      213: 1522496158361524099
+    second: dark_dragon_baby_happy_33
+  - first:
+      213: -8795031648427525789
+    second: dark_dragon_baby_happy_34
+  - first:
+      213: -231019446078123969
+    second: dark_dragon_baby_happy_35
+  - first:
+      213: 8695957933069542147
+    second: dark_dragon_baby_happy_36
+  - first:
+      213: -2354305485207137021
+    second: dark_dragon_baby_happy_37
+  - first:
+      213: -8363161343062749043
+    second: dark_dragon_baby_happy_38
+  - first:
+      213: 5730737272124713883
+    second: dark_dragon_baby_happy_39
+  - first:
+      213: 5123227950166347639
+    second: dark_dragon_baby_happy_40
+  - first:
+      213: -798702130075359074
+    second: dark_dragon_baby_happy_41
+  - first:
+      213: 277089894191074633
+    second: dark_dragon_baby_happy_42
+  - first:
+      213: -4450650831841471930
+    second: dark_dragon_baby_happy_43
+  - first:
+      213: 172775576738817252
+    second: dark_dragon_baby_happy_44
+  - first:
+      213: 6295945987258785747
+    second: dark_dragon_baby_happy_45
+  - first:
+      213: -2678480237108474523
+    second: dark_dragon_baby_happy_46
+  - first:
+      213: 3238492340991184119
+    second: dark_dragon_baby_happy_47
+  - first:
+      213: -8633160426007039453
+    second: dark_dragon_baby_happy_48
+  - first:
+      213: -334731726578065008
+    second: dark_dragon_baby_happy_49
+  - first:
+      213: -5716891966439276114
+    second: dark_dragon_baby_happy_50
+  - first:
+      213: 2017598610936945704
+    second: dark_dragon_baby_happy_51
+  - first:
+      213: -3850786207001182962
+    second: dark_dragon_baby_happy_52
+  - first:
+      213: -5488242194470860847
+    second: dark_dragon_baby_happy_53
+  - first:
+      213: -2497651765758473784
+    second: dark_dragon_baby_happy_54
+  - first:
+      213: 1029518982903459369
+    second: dark_dragon_baby_happy_55
+  - first:
+      213: 422075765150273343
+    second: dark_dragon_baby_happy_56
+  - first:
+      213: -9096260748421399319
+    second: dark_dragon_baby_happy_57
+  - first:
+      213: 1374844922726701551
+    second: dark_dragon_baby_happy_58
+  - first:
+      213: -2453513850233272029
+    second: dark_dragon_baby_happy_59
+  - first:
+      213: 5784787494511696007
+    second: dark_dragon_baby_happy_60
+  - first:
+      213: 1669571145462790941
+    second: dark_dragon_baby_happy_61
+  - first:
+      213: 2728742524703477286
+    second: dark_dragon_baby_happy_62
+  - first:
+      213: -2458148147528728593
+    second: dark_dragon_baby_happy_63
+  - first:
+      213: -8205308451863600218
+    second: dark_dragon_baby_happy_64
+  - first:
+      213: 2056598736618610030
+    second: dark_dragon_baby_happy_65
+  - first:
+      213: 626026159510872288
+    second: dark_dragon_baby_happy_66
+  - first:
+      213: -1375934525707992578
+    second: dark_dragon_baby_happy_67
+  - first:
+      213: -298854765890896385
+    second: dark_dragon_baby_happy_68
+  - first:
+      213: -3186226307791118053
+    second: dark_dragon_baby_happy_69
+  - first:
+      213: -2907562855341304055
+    second: dark_dragon_baby_happy_70
+  - first:
+      213: 8525364477741726312
+    second: dark_dragon_baby_happy_71
+  - first:
+      213: 2101918387831909780
+    second: dark_dragon_baby_happy_72
+  - first:
+      213: -2727780354353176711
+    second: dark_dragon_baby_happy_73
+  - first:
+      213: -1880416262915377116
+    second: dark_dragon_baby_happy_74
+  - first:
+      213: 22700822873282526
+    second: dark_dragon_baby_happy_75
+  - first:
+      213: 5623215857142988690
+    second: dark_dragon_baby_happy_76
+  - first:
+      213: -60741460084783546
+    second: dark_dragon_baby_happy_77
+  - first:
+      213: 5300371844778518885
+    second: dark_dragon_baby_happy_78
+  - first:
+      213: -1727903574856533921
+    second: dark_dragon_baby_happy_79
+  - first:
+      213: -6219336753447567730
+    second: dark_dragon_baby_happy_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cbb453b32dab820800000000000000
+      internalID: 2934889258924358754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b7dea3149134cb0800000000000000
+      internalID: -4881029803187274889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5147a3bddaba66f60800000000000000
+      internalID: 8027292149030220821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c6ccf30628d1f30800000000000000
+      internalID: 4547934548612901902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed504a0a2f134630800000000000000
+      internalID: 3910003166908800494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97158b79106254d60800000000000000
+      internalID: 7873741311809442169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f3fbeddccaf33e0800000000000000
+      internalID: -2071747303361790204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19e9053e4cbc2600800000000000000
+      internalID: 444937507286149403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc9ffa58313e0350800000000000000
+      internalID: 5984775072936598769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e84e61f3f327d40800000000000000
+      internalID: 5580592428465032809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a0d74d97a109d80800000000000000
+      internalID: -8246061807157048692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_11
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d9b00f6afa9c130800000000000000
+      internalID: 3587591709704035722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e25d47f549b57bf0800000000000000
+      internalID: -327151687761571095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80af876299cbb30b0800000000000000
+      internalID: -5747793133446825464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f515bb1bd3333fb0800000000000000
+      internalID: -4669331372497365516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3f3e17c848c2530800000000000000
+      internalID: 3831583121726501887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_16
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4402733b5692e3f80800000000000000
+      internalID: -8125011160954625980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_17
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7853f04b13e0cb260800000000000000
+      internalID: 7114577117975623047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed0bbbdd3252c420800000000000000
+      internalID: 2648769956480224744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_19
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751715dc7ae6b7b80800000000000000
+      internalID: -8395995413318897321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38882666eebe675b0800000000000000
+      internalID: -5370846096440260477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5461bccc427284fc0800000000000000
+      internalID: -3510512870527134139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f8b1e56daa2cb00800000000000000
+      internalID: 847427517577662228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dark_dragon_baby_happy_23
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c4063421f12f470800000000000000
+      internalID: 8426832016063876111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dark_dragon_baby_happy_0: 2934889258924358754
+      dark_dragon_baby_happy_1: -4881029803187274889
+      dark_dragon_baby_happy_10: -8246061807157048692
+      dark_dragon_baby_happy_11: 3587591709704035722
+      dark_dragon_baby_happy_12: -327151687761571095
+      dark_dragon_baby_happy_13: -5747793133446825464
+      dark_dragon_baby_happy_14: -4669331372497365516
+      dark_dragon_baby_happy_15: 3831583121726501887
+      dark_dragon_baby_happy_16: -8125011160954625980
+      dark_dragon_baby_happy_17: 7114577117975623047
+      dark_dragon_baby_happy_18: 2648769956480224744
+      dark_dragon_baby_happy_19: -8395995413318897321
+      dark_dragon_baby_happy_2: 8027292149030220821
+      dark_dragon_baby_happy_20: -5370846096440260477
+      dark_dragon_baby_happy_21: -3510512870527134139
+      dark_dragon_baby_happy_22: 847427517577662228
+      dark_dragon_baby_happy_23: 8426832016063876111
+      dark_dragon_baby_happy_24: 3076277533789169243
+      dark_dragon_baby_happy_25: 3595153823882359086
+      dark_dragon_baby_happy_26: -5618285331803584160
+      dark_dragon_baby_happy_27: -6199104527817672461
+      dark_dragon_baby_happy_28: -3362237390216182686
+      dark_dragon_baby_happy_29: 1832140367060021965
+      dark_dragon_baby_happy_3: 4547934548612901902
+      dark_dragon_baby_happy_30: 8169700191129823149
+      dark_dragon_baby_happy_31: 3227515594696474006
+      dark_dragon_baby_happy_32: 2470810776900715729
+      dark_dragon_baby_happy_33: 1522496158361524099
+      dark_dragon_baby_happy_34: -8795031648427525789
+      dark_dragon_baby_happy_35: -231019446078123969
+      dark_dragon_baby_happy_36: 8695957933069542147
+      dark_dragon_baby_happy_37: -2354305485207137021
+      dark_dragon_baby_happy_38: -8363161343062749043
+      dark_dragon_baby_happy_39: 5730737272124713883
+      dark_dragon_baby_happy_4: 3910003166908800494
+      dark_dragon_baby_happy_40: 5123227950166347639
+      dark_dragon_baby_happy_41: -798702130075359074
+      dark_dragon_baby_happy_42: 277089894191074633
+      dark_dragon_baby_happy_43: -4450650831841471930
+      dark_dragon_baby_happy_44: 172775576738817252
+      dark_dragon_baby_happy_45: 6295945987258785747
+      dark_dragon_baby_happy_46: -2678480237108474523
+      dark_dragon_baby_happy_47: 3238492340991184119
+      dark_dragon_baby_happy_48: -8633160426007039453
+      dark_dragon_baby_happy_49: -334731726578065008
+      dark_dragon_baby_happy_5: 7873741311809442169
+      dark_dragon_baby_happy_50: -5716891966439276114
+      dark_dragon_baby_happy_51: 2017598610936945704
+      dark_dragon_baby_happy_52: -3850786207001182962
+      dark_dragon_baby_happy_53: -5488242194470860847
+      dark_dragon_baby_happy_54: -2497651765758473784
+      dark_dragon_baby_happy_55: 1029518982903459369
+      dark_dragon_baby_happy_56: 422075765150273343
+      dark_dragon_baby_happy_57: -9096260748421399319
+      dark_dragon_baby_happy_58: 1374844922726701551
+      dark_dragon_baby_happy_59: -2453513850233272029
+      dark_dragon_baby_happy_6: -2071747303361790204
+      dark_dragon_baby_happy_60: 5784787494511696007
+      dark_dragon_baby_happy_61: 1669571145462790941
+      dark_dragon_baby_happy_62: 2728742524703477286
+      dark_dragon_baby_happy_63: -2458148147528728593
+      dark_dragon_baby_happy_64: -8205308451863600218
+      dark_dragon_baby_happy_65: 2056598736618610030
+      dark_dragon_baby_happy_66: 626026159510872288
+      dark_dragon_baby_happy_67: -1375934525707992578
+      dark_dragon_baby_happy_68: -298854765890896385
+      dark_dragon_baby_happy_69: -3186226307791118053
+      dark_dragon_baby_happy_7: 444937507286149403
+      dark_dragon_baby_happy_70: -2907562855341304055
+      dark_dragon_baby_happy_71: 8525364477741726312
+      dark_dragon_baby_happy_72: 2101918387831909780
+      dark_dragon_baby_happy_73: -2727780354353176711
+      dark_dragon_baby_happy_74: -1880416262915377116
+      dark_dragon_baby_happy_75: 22700822873282526
+      dark_dragon_baby_happy_76: 5623215857142988690
+      dark_dragon_baby_happy_77: -60741460084783546
+      dark_dragon_baby_happy_78: 5300371844778518885
+      dark_dragon_baby_happy_79: -1727903574856533921
+      dark_dragon_baby_happy_8: 5984775072936598769
+      dark_dragon_baby_happy_80: -6219336753447567730
+      dark_dragon_baby_happy_9: 5580592428465032809
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

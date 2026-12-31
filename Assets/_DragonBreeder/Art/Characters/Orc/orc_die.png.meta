@@ -1,0 +1,578 @@
+fileFormatVersion: 2
+guid: db9a598cd817c1e4f8902696545795c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8707388218596773255
+    second: orc_die_0
+  - first:
+      213: 8967187049186739652
+    second: orc_die_1
+  - first:
+      213: 3820040732276409906
+    second: orc_die_2
+  - first:
+      213: 4607211850993345188
+    second: orc_die_3
+  - first:
+      213: -7067623920371493659
+    second: orc_die_4
+  - first:
+      213: 2792230701580056400
+    second: orc_die_5
+  - first:
+      213: -662392001560462215
+    second: orc_die_6
+  - first:
+      213: 1536322352107375577
+    second: orc_die_7
+  - first:
+      213: 1201654618247193690
+    second: orc_die_8
+  - first:
+      213: 1193590638688801516
+    second: orc_die_9
+  - first:
+      213: 502815499095623226
+    second: orc_die_10
+  - first:
+      213: -4410733615707706555
+    second: orc_die_11
+  - first:
+      213: -4405332762279942541
+    second: orc_die_12
+  - first:
+      213: -2921268838490422024
+    second: orc_die_13
+  - first:
+      213: -1570602079087015583
+    second: orc_die_14
+  - first:
+      213: -8542564098172852878
+    second: orc_die_15
+  - first:
+      213: 6924783826170635823
+    second: orc_die_16
+  - first:
+      213: 1698281651853580156
+    second: orc_die_17
+  - first:
+      213: 6997019509491548390
+    second: orc_die_18
+  - first:
+      213: 492591858958129711
+    second: orc_die_19
+  - first:
+      213: -7351206103915990235
+    second: orc_die_20
+  - first:
+      213: 3804953636638849179
+    second: orc_die_21
+  - first:
+      213: 2625318607105939013
+    second: orc_die_22
+  - first:
+      213: 4434457260591931044
+    second: orc_die_23
+  - first:
+      213: -328673271378831775
+    second: orc_die_24
+  - first:
+      213: 2773871917858699804
+    second: orc_die_25
+  - first:
+      213: -7656159800981609329
+    second: orc_die_26
+  - first:
+      213: 1228981998407531324
+    second: orc_die_27
+  - first:
+      213: -1882044202375876051
+    second: orc_die_28
+  - first:
+      213: -9057409034265526180
+    second: orc_die_29
+  - first:
+      213: 4725633412493340485
+    second: orc_die_30
+  - first:
+      213: 4304737398433601865
+    second: orc_die_31
+  - first:
+      213: 3672049130066744343
+    second: orc_die_32
+  - first:
+      213: 7397513457815254277
+    second: orc_die_33
+  - first:
+      213: 5904910663665031485
+    second: orc_die_34
+  - first:
+      213: 2310503636299619869
+    second: orc_die_35
+  - first:
+      213: -5673734606278414038
+    second: orc_die_36
+  - first:
+      213: -3057750115842625449
+    second: orc_die_37
+  - first:
+      213: -7128806509646383910
+    second: orc_die_38
+  - first:
+      213: 7204774311797798257
+    second: orc_die_39
+  - first:
+      213: 1327818298734629428
+    second: orc_die_40
+  - first:
+      213: -2105424275926745363
+    second: orc_die_41
+  - first:
+      213: 6499825588428048110
+    second: orc_die_42
+  - first:
+      213: 8736542767789323443
+    second: orc_die_43
+  - first:
+      213: -7615668398281942041
+    second: orc_die_44
+  - first:
+      213: 6888857300000029224
+    second: orc_die_45
+  - first:
+      213: 8675145234525260248
+    second: orc_die_46
+  - first:
+      213: 5130215188051029779
+    second: orc_die_47
+  - first:
+      213: 7753459061641348822
+    second: orc_die_48
+  - first:
+      213: 1800336321283286556
+    second: orc_die_49
+  - first:
+      213: 4635932619464543882
+    second: orc_die_50
+  - first:
+      213: 7158677305622119232
+    second: orc_die_51
+  - first:
+      213: 4783220290784437848
+    second: orc_die_52
+  - first:
+      213: 6710485729289167720
+    second: orc_die_53
+  - first:
+      213: 6251250746033829182
+    second: orc_die_54
+  - first:
+      213: -9104495987311105833
+    second: orc_die_55
+  - first:
+      213: 8552696655129644485
+    second: orc_die_56
+  - first:
+      213: -4221264553589719697
+    second: orc_die_57
+  - first:
+      213: -1668947294367465742
+    second: orc_die_58
+  - first:
+      213: -5445151770433718223
+    second: orc_die_59
+  - first:
+      213: 3131637522956653223
+    second: orc_die_60
+  - first:
+      213: -4462221688078085512
+    second: orc_die_61
+  - first:
+      213: 714372321993505347
+    second: orc_die_62
+  - first:
+      213: 5445829977997488659
+    second: orc_die_63
+  - first:
+      213: 6419850123361650323
+    second: orc_die_64
+  - first:
+      213: 1355814287669188848
+    second: orc_die_65
+  - first:
+      213: -7631278862476230984
+    second: orc_die_66
+  - first:
+      213: 9135524483304093971
+    second: orc_die_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: orc_die_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dc1ea737bd6d870800000000000000
+      internalID: 8707388218596773255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_die_1
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5424d6c19d17c70800000000000000
+      internalID: 8967187049186739652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_die_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236cbda7ec2830530800000000000000
+      internalID: 3820040732276409906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_die_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2ad67b4ca10ff30800000000000000
+      internalID: 4607211850993345188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_die_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e414348d71caed90800000000000000
+      internalID: -7067623920371493659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_die_5
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0577e9a770fffb620800000000000000
+      internalID: 2792230701580056400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_die_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97cbdecebf5bec6f0800000000000000
+      internalID: -662392001560462215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: orc_die_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db4ad91a0d125510800000000000000
+      internalID: 1536322352107375577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      orc_die_0: 8707388218596773255
+      orc_die_1: 8967187049186739652
+      orc_die_10: 502815499095623226
+      orc_die_11: -4410733615707706555
+      orc_die_12: -4405332762279942541
+      orc_die_13: -2921268838490422024
+      orc_die_14: -1570602079087015583
+      orc_die_15: -8542564098172852878
+      orc_die_16: 6924783826170635823
+      orc_die_17: 1698281651853580156
+      orc_die_18: 6997019509491548390
+      orc_die_19: 492591858958129711
+      orc_die_2: 3820040732276409906
+      orc_die_20: -7351206103915990235
+      orc_die_21: 3804953636638849179
+      orc_die_22: 2625318607105939013
+      orc_die_23: 4434457260591931044
+      orc_die_24: -328673271378831775
+      orc_die_25: 2773871917858699804
+      orc_die_26: -7656159800981609329
+      orc_die_27: 1228981998407531324
+      orc_die_28: -1882044202375876051
+      orc_die_29: -9057409034265526180
+      orc_die_3: 4607211850993345188
+      orc_die_30: 4725633412493340485
+      orc_die_31: 4304737398433601865
+      orc_die_32: 3672049130066744343
+      orc_die_33: 7397513457815254277
+      orc_die_34: 5904910663665031485
+      orc_die_35: 2310503636299619869
+      orc_die_36: -5673734606278414038
+      orc_die_37: -3057750115842625449
+      orc_die_38: -7128806509646383910
+      orc_die_39: 7204774311797798257
+      orc_die_4: -7067623920371493659
+      orc_die_40: 1327818298734629428
+      orc_die_41: -2105424275926745363
+      orc_die_42: 6499825588428048110
+      orc_die_43: 8736542767789323443
+      orc_die_44: -7615668398281942041
+      orc_die_45: 6888857300000029224
+      orc_die_46: 8675145234525260248
+      orc_die_47: 5130215188051029779
+      orc_die_48: 7753459061641348822
+      orc_die_49: 1800336321283286556
+      orc_die_5: 2792230701580056400
+      orc_die_50: 4635932619464543882
+      orc_die_51: 7158677305622119232
+      orc_die_52: 4783220290784437848
+      orc_die_53: 6710485729289167720
+      orc_die_54: 6251250746033829182
+      orc_die_55: -9104495987311105833
+      orc_die_56: 8552696655129644485
+      orc_die_57: -4221264553589719697
+      orc_die_58: -1668947294367465742
+      orc_die_59: -5445151770433718223
+      orc_die_6: -662392001560462215
+      orc_die_60: 3131637522956653223
+      orc_die_61: -4462221688078085512
+      orc_die_62: 714372321993505347
+      orc_die_63: 5445829977997488659
+      orc_die_64: 6419850123361650323
+      orc_die_65: 1355814287669188848
+      orc_die_66: -7631278862476230984
+      orc_die_67: 9135524483304093971
+      orc_die_7: 1536322352107375577
+      orc_die_8: 1201654618247193690
+      orc_die_9: 1193590638688801516
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
